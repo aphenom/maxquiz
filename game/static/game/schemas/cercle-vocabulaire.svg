@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" width="400" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<circle cx="180.0" cy="140.0" r="105.0" stroke="#221A12" stroke-width="2.5" fill="none"/>
+<circle cx="180.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="180.0" y="130.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+<line x1="180.0" y1="140.0" x2="260.4" y2="72.5" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<text x="198.2" y="98.3" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">rayon</text>
+<line x1="75.0" y1="140.0" x2="285.0" y2="140.0" stroke="#0B9A5C" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="75.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="63.0" y="145.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="285.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="297.0" y="145.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<text x="232.0" y="160.0" font-family="DejaVu Sans" font-size="12.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">diamètre [AB]</text>
+<line x1="81.3" y1="175.9" x2="232.5" y2="230.9" stroke="#2F6FB5" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="81.3" cy="175.9" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="69.3" y="185.9" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="232.5" cy="230.9" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="244.5" y="242.9" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">D</text>
+<text x="150.9" y="225.4" font-family="DejaVu Sans" font-size="12.5" fill="#2F6FB5" text-anchor="middle" font-weight="bold">corde [CD]</text>
+<text x="320.0" y="40.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">cercle C(O ; r)</text>
+<text x="320.0" y="60.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">diamètre = 2 × rayon</text>
+</svg>

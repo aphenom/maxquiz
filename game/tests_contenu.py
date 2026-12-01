@@ -87,11 +87,12 @@ class ContenuTests(TestCase):
                                        "Physique-Chimie", "SVT"])
 
     def test_contenu_6eme_complet(self):
-        self._college("6eme", "6ème", ["Anglais", "EDHC", "Français", "Histoire-Géographie", "Physique-Chimie", "SVT"])
+        self._college("6eme", "6ème", ["Anglais", "EDHC", "Français", "Histoire-Géographie", "Mathématiques",
+                                       "Physique-Chimie", "SVT"])
 
     def test_contenu_5eme_complet(self):
         self._college("5eme", "5ème", ["Anglais", "EDHC", "Français", "Histoire-Géographie", "Mathématiques",
-                                       "Physique-Chimie"])
+                                       "Physique-Chimie", "SVT"])
 
     def test_contenu_terminale_complet(self):
         self.assertEqual(self._contenu_complet("terminale"), {"Tle A", "Tle C", "Tle D"})

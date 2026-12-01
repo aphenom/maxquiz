@@ -12,6 +12,7 @@ Cours et quiz originaux MaxQuiz, visibles par tous les élèves de la classe con
 | Anglais | 8 chapitres + Révision BEPC | 112 |
 | Histoire-Géographie | 9 chapitres + Révision BEPC | 123 |
 | Français | 7 chapitres + Révision BEPC | 80 |
+| EDHC | 14 leçons (droits, démocratie, entrepreneuriat, santé, environnement) + Révision BEPC | 152 |
 
 Chaque chapitre comprend :
 - une **fiche de cours** affichée dans l'application. Elle contient l'essentiel, la méthode, un exemple corrigé, les pièges à éviter et ce qui tombe au BEPC ;
@@ -43,7 +44,7 @@ Les questions marquées d'un schéma l'affichent pendant la partie (voir « Sch�
 | EDHC | 8 chapitres + Révision de l'année | 91 |
 | Français | Texte explicatif, dialogue argumentatif, compte rendu, lettre officielle, résumé, pronoms, modes, subordonnées, orthographe + Révision | 110 |
 | Anglais | 6 unités (School life … Communication and technology) + Révision | 70 |
-| Histoire-Géographie | 8 leçons d'histoire (peuples de Côte d'Ivoire, contacts avec l'Europe, traite, Révolution française, révolution industrielle, pénétration française) + Révision | 91 |
+| Histoire-Géographie | 8 leçons d'histoire (peuples de Côte d'Ivoire, contacts avec l'Europe, traite, Révolution française, révolution industrielle, pénétration française) + 5 de géographie (déconcentration, décentralisation, CEDEAO, Union européenne) + 2 révisions | 153 |
 | SVT | 9 chapitres (puberté, fécondation, roches, sols, maladies liées à l'eau, traitement de l'eau) + Révision | 102 |
 
 ## Ce qui est livré : 5ème (dossier `5eme/`)
@@ -56,11 +57,13 @@ Les questions marquées d'un schéma l'affichent pendant la partie (voir « Sch�
 | Français | Portrait, poème en vers libres, compte rendu, GN, adjectif, pronoms, verbe et voix passive, orthographe + Révision | 100 |
 | Anglais | 6 unités (At school … Food, drinks and health) + Révision | 70 |
 | Histoire-Géographie | 5 leçons d'histoire + 5 de géographie + Révision | 113 |
+| SVT | 9 chapitres (croissance des insectes et des mollusques, champignons, appareils buccaux, criquet, moustique, lutte contre les insectes) + Révision | 102 |
 
 ## Ce qui est livré : 6ème (dossier `6eme/`)
 
 | Matière | Chapitres | Questions |
 | --- | --- | --- |
+| Mathématiques | 13 chapitres (entiers, droites, relatifs, segments, cercles, fractions, angles, triangles, proportionnalité, symétrie centrale, parallélogramme, statistiques, solides) + Révision | 142 |
 | Physique-Chimie | 7 chapitres (grandeurs, longueurs, aires, volumes, masse, temps, température) + Révision | 83 |
 | EDHC | 7 chapitres + Révision de l'année | 81 |
 | Français | Récit, description, phrase, groupe nominal, verbe, discours rapporté, adverbes, lettre, orthographe + Révision | 110 |

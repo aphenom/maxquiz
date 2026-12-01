@@ -1345,6 +1345,146 @@ def profil_sol():
     return s
 
 
+# ============================================================ Maths 6ème
+@schema
+def cercle_vocabulaire():
+    s = S(400, 280)
+    O = (180, 140); r = 105
+    s.circle(*O, r, c=ENCRE, w=2.5)
+    s.dot(*O, "O", dx=0, dy=-10)
+    # rayon
+    R = (O[0] + r * math.cos(math.radians(40)), O[1] - r * math.sin(math.radians(40)))
+    s.line(*O, *R, c=ORANGE, w=2.5)
+    s.text((O[0] + R[0]) / 2 - 22, (O[1] + R[1]) / 2 - 8, "rayon", 13, c=ORANGE, bold=True)
+    # diamètre
+    s.line(O[0] - r, O[1], O[0] + r, O[1], c=VERT, w=2.5)
+    s.dot(O[0] - r, O[1], "A", dx=-12, dy=5); s.dot(O[0] + r, O[1], "B", dx=12, dy=5)
+    s.text(O[0] + 52, O[1] + 20, "diamètre [AB]", 12.5, c=VERT, bold=True)
+    # corde
+    C1 = (O[0] + r * math.cos(math.radians(200)), O[1] - r * math.sin(math.radians(200)))
+    C2 = (O[0] + r * math.cos(math.radians(300)), O[1] - r * math.sin(math.radians(300)))
+    s.line(*C1, *C2, c=BLEU, w=2.5)
+    s.dot(*C1, "C", dx=-12, dy=10); s.dot(*C2, "D", dx=12, dy=12)
+    s.text((C1[0] + C2[0]) / 2 - 6, (C1[1] + C2[1]) / 2 + 22, "corde [CD]", 12.5, c=BLEU, bold=True)
+    s.text(320, 40, "cercle C(O ; r)", 13, c=ENCRE, bold=True)
+    s.text(320, 60, "diamètre = 2 × rayon", 12, c=BRUN)
+    return s
+
+
+@schema
+def droites_perp_paral():
+    s = S(460, 220)
+    # perpendiculaires
+    s.line(30, 150, 200, 150, c=ENCRE, w=2.5); s.text(205, 146, "(D)", 13, anchor="start", bold=True)
+    s.line(110, 30, 110, 195, c=ORANGE, w=2.5); s.text(118, 40, "(L)", 13, c=ORANGE, anchor="start", bold=True)
+    s.right_angle((110, 150), (200, 150), (110, 30), s=13)
+    s.text(115, 214, "(L) ⊥ (D)", 14, bold=True)
+    # parallèles
+    s.line(260, 70, 440, 40, c=ENCRE, w=2.5); s.text(440, 32, "(D)", 13, anchor="end", bold=True)
+    s.line(260, 150, 440, 120, c=VERT, w=2.5); s.text(440, 112, "(L)", 13, c=VERT, anchor="end", bold=True)
+    s.text(350, 214, "(L) // (D)", 14, bold=True)
+    s.text(350, 190, "elles ne se coupent jamais", 11.5, c=BRUN)
+    return s
+
+
+# ============================================================ Géographie 4ème
+@schema
+def administration_ci():
+    s = S(460, 320)
+    niveaux = [("Région", "préfet de région", ORANGE), ("Département", "préfet", ORANGE),
+               ("Sous-préfecture", "sous-préfet", ORANGE), ("Village", "chef de village + conseil", VERT)]
+    for k, (n, chef, col) in enumerate(niveaux):
+        y = 20 + k * 72; w = 300 - k * 30; x = 230 - w / 2
+        s.rect(x, y, w, 46, c=col, sw=2, fill="#FFF6EC" if col == ORANGE else "#E8F6EE", r=8)
+        s.text(230, y + 20, n, 14, bold=True)
+        s.text(230, y + 37, chef, 11.5, c=BRUN)
+        if k < 3:
+            s.arrow(230, y + 48, 230, y + 70, c=GRIS, w=2, head=8)
+    s.text(230, 312, "Circonscriptions administratives (déconcentration)", 12, c=VERT, bold=True)
+    return s
+
+
+# ============================================================ SVT 5ème
+@schema
+def champignon_chapeau():
+    s = S(420, 320)
+    s.rect(2, 220, 416, 96, c="none", sw=0, fill="#EADFCE")
+    s.path("M110,120 Q200,20 290,120 Z", c=BRUN, w=2.5, fill="#C9A27A")
+    for k in range(9):
+        x = 122 + k * 20
+        s.line(x, 120, 200 + (x - 200) * 0.55, 138, c=BRUN, w=1.2)
+    s.path("M110,120 Q200,150 290,120", c=BRUN, w=2)
+    s.rect(186, 130, 28, 92, c=BRUN, sw=2, fill="#EFE3D2", r=6)
+    s.rect(180, 156, 40, 8, c=BRUN, sw=1.5, fill="#E2D2BC", r=3)
+    for d in ("M200,222 q-30,20 -70,30 q-20,6 -40,24", "M200,222 q10,30 60,40 q30,8 50,30",
+              "M200,222 q-5,40 -20,70", "M200,222 q35,10 90,8"):
+        s.path(d, c="#F5F0E6", w=2.5)
+        s.path(d, c=GRIS, w=1)
+    for x, y in [(150, 175), (165, 190), (240, 182)]:
+        s.circle(x, y, 2.5, c=ORANGE, w=1, fill=ORANGE)
+    s.text(300, 60, "chapeau", 13, anchor="start", bold=True); s.line(296, 64, 262, 82, c=GRIS, w=1)
+    s.text(300, 140, "lamelles (spores)", 12.5, anchor="start", bold=True, c=ORANGE)
+    s.line(296, 136, 262, 130, c=GRIS, w=1)
+    s.text(60, 165, "anneau", 12.5, anchor="end", bold=True); s.line(64, 162, 180, 160, c=GRIS, w=1)
+    s.text(60, 200, "pied", 12.5, anchor="end", bold=True); s.line(64, 196, 186, 196, c=GRIS, w=1)
+    s.text(330, 290, "mycélium", 13, anchor="start", bold=True, c=BRUN)
+    s.text(210, 312, "partie souterraine", 11, c=BRUN)
+    return s
+
+
+@schema
+def moisissures_boites():
+    s = S(480, 230)
+    boites = [("A", "gélose + sels minéraux", False), ("B", "gélose + sucre", False),
+              ("C", "gélose + sels + sucre", True)]
+    for k, (n, lab, pousse) in enumerate(boites):
+        cx = 85 + k * 155
+        s.ellipse(cx, 100, 62, 26, c=GRIS, w=2, fill="#F3EFE6")
+        s.ellipse(cx, 96, 56, 21, c=GRIS, w=1, fill="#E9E1C8")
+        if pousse:
+            for dx, dy, r in [(-22, -4, 10), (4, 2, 13), (24, -6, 8), (-6, -10, 7)]:
+                s.circle(cx + dx, 96 + dy, r, c=VERT, w=1, fill="#7DBE8F")
+        s.text(cx, 40, f"Boîte {n}", 13, bold=True)
+        s.text(cx, 150, lab, 11, c=BRUN)
+        s.text(cx, 175, "développement" if pousse else "rien", 12.5, c=VERT if pousse else ROUGE, bold=True)
+    s.text(240, 215, "La moisissure a besoin d'aliments minéraux ET organiques", 12, c=ENCRE, bold=True)
+    return s
+
+
+@schema
+def cycle_moustique():
+    s = S(460, 300)
+    s.rect(2, 170, 456, 126, c="none", sw=0, fill="#CFE5F7")
+    s.text(440, 290, "eau", 12, c=BLEU, anchor="end", bold=True)
+    s.text(440, 30, "air", 12, c=GRIS, anchor="end", bold=True)
+    s.line(2, 170, 458, 170, c=BLEU, w=2)
+    # œufs
+    for k in range(5):
+        s.ellipse(60 + k * 8, 168, 3, 6, c=ENCRE, w=1, fill=BRUN)
+    s.text(40, 200, "1. œufs", 13, bold=True)
+    # larve
+    s.path("M170,215 q10,-8 20,0 q10,8 20,0 q10,-8 20,0", c=BRUN, w=4)
+    s.line(232, 215, 240, 172, c=BRUN, w=1.5)
+    s.text(200, 250, "2. larve", 13, bold=True)
+    # nymphe
+    s.path("M330,190 q20,-18 30,2 q4,18 -14,24 q-12,4 -16,-8", c=BRUN, w=2.5, fill="#9A8F84")
+    s.text(345, 250, "3. nymphe", 13, bold=True)
+    # adulte
+    s.ellipse(250, 80, 26, 5, c=ENCRE, w=1.5, fill=BRUN)
+    s.ellipse(238, 68, 16, 7, c=GRIS, w=1, fill="#FFFFFF")
+    s.ellipse(258, 68, 16, 7, c=GRIS, w=1, fill="#FFFFFF")
+    s.line(224, 80, 206, 84, c=ENCRE, w=1.5)
+    for dx in (-10, 0, 10):
+        s.line(250 + dx, 84, 244 + dx * 1.6, 104, c=ENCRE, w=1)
+    s.text(250, 40, "4. adulte (vit dans l'air)", 13, bold=True)
+    s.arrow(110, 175, 160, 205, c=ORANGE)
+    s.arrow(245, 215, 318, 205, c=ORANGE)
+    s.arrow(350, 175, 285, 95, c=ORANGE)
+    s.arrow(215, 82, 100, 150, c=ORANGE, dash="6,4")
+    s.text(120, 105, "la femelle pond", 11.5, c=ORANGE, bold=True)
+    return s
+
+
 # ============================================================ EDHC
 @schema
 def drapeau_ci():
