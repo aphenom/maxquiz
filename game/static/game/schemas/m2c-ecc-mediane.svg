@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="418" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="60.0" y1="250.0" x2="385.0" y2="250.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="254.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">0</text>
+<line x1="60.0" y1="200.0" x2="385.0" y2="200.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="204.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">10</text>
+<line x1="60.0" y1="150.0" x2="385.0" y2="150.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="154.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">20</text>
+<line x1="60.0" y1="100.0" x2="385.0" y2="100.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="104.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">30</text>
+<line x1="60.0" y1="50.0" x2="385.0" y2="50.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="54.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">40</text>
+<text x="60.0" y="268.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">0</text>
+<text x="165.0" y="268.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">10</text>
+<text x="270.0" y="268.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">20</text>
+<text x="375.0" y="268.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">30</text>
+<line x1="60.0" y1="250.0" x2="405.0" y2="250.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="405.0,250.0 397.6,253.1 397.6,246.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="60.0" y1="250.0" x2="60.0" y2="28.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60.0,28.0 63.1,35.4 56.9,35.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<polyline points="60.0,250.0 165.0,190.0 270.0,100.0 375.0,50.0" stroke="#F2790F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<circle cx="60.0" cy="250.0" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="165.0" cy="190.0" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="270.0" cy="100.0" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="375.0" cy="50.0" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<line x1="60.0" y1="150.0" x2="211.7" y2="150.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="211.7" y1="150.0" x2="211.7" y2="250.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<text x="66.0" y="143.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">N/2 = 20</text>
+<text x="215.7" y="242.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">Me ≈ 14,4</text>
+<text x="367.0" y="54.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="end" font-weight="bold">40</text>
+<text x="262.0" y="100.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="end" font-weight="bold">30</text>
+<text x="161.0" y="180.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="end" font-weight="bold">12</text>
+<text x="230.0" y="26.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">Polygone des effectifs cumulés croissants</text>
+</svg>

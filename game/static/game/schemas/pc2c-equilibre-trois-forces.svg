@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 270" width="440" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="40.0,240.0 400.0,240.0 400.0,32.2" stroke="#221A12" stroke-width="2" fill="#F7F1E6" stroke-linejoin="round"/>
+<line x1="224.2" y1="99.0" x2="345.4" y2="29.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<rect x="341.4" y="13.0" width="8.0" height="32.0" rx="0" stroke="#6E6152" stroke-width="0" fill="#6E6152"/>
+<circle cx="198.2" cy="114.0" r="30.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="198.2" cy="114.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<line x1="198.2" y1="114.0" x2="198.2" y2="199.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<polygon points="198.2,199.0 194.3,189.8 202.1,189.8" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="184.2" y="194.0" font-family="DejaVu Sans" font-size="16" fill="#F2790F" text-anchor="middle" font-weight="bold">P</text>
+<line x1="213.2" y1="140.0" x2="173.2" y2="70.7" stroke="#0B9A5C" stroke-width="3" stroke-linecap="round"/>
+<polygon points="173.2,70.7 181.2,76.7 174.4,80.6" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="159.2" y="74.7" font-family="DejaVu Sans" font-size="16" fill="#0B9A5C" text-anchor="middle" font-weight="bold">R</text>
+<line x1="224.2" y1="99.0" x2="284.8" y2="64.0" stroke="#2F6FB5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="284.8,64.0 278.8,72.0 274.9,65.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="271.5" y="96.0" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="middle" font-weight="bold">T</text>
+<path d="M80.0,240.0 A40,40 0 0,0 74.6,220.0" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91.2" y="231.3" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">α</text>
+<text x="220.0" y="262.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Les trois droites d'action se coupent au centre</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="378" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<circle cx="190.0" cy="150.0" r="110.0" stroke="#221A12" stroke-width="2" fill="none"/>
+<path d="M99.9,213.1 A110,110 0 0,0 280.1,213.1" stroke="#0B9A5C" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="152.4" y1="46.6" x2="99.9" y2="213.1" stroke="#2F6FB5" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="152.4" y1="46.6" x2="280.1" y2="213.1" stroke="#2F6FB5" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190.0" y1="150.0" x2="99.9" y2="213.1" stroke="#F2790F" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="190.0" y1="150.0" x2="280.1" y2="213.1" stroke="#F2790F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M143.4,75.2 A30,30 0 0,0 170.6,70.4" stroke="#2F6FB5" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170.3,163.8 A24,24 0 0,0 209.7,163.8" stroke="#F2790F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="160.4" y="98.6" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="middle" font-weight="bold">α</text>
+<text x="190.0" y="194.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">2α</text>
+<circle cx="190.0" cy="150.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="204.0" y="144.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="99.9" cy="213.1" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="85.9" y="223.1" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="280.1" cy="213.1" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="294.1" y="223.1" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="152.4" cy="46.6" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="144.4" y="36.6" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">M</text>
+<text x="190.0" y="290.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">angle inscrit AMB = ½ angle au centre AOB</text>
+</svg>

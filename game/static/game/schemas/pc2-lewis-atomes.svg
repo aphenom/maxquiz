@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="188" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="42.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="56.9" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="42.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 1</text>
+<text x="117.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="117.0" cy="52.8" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="131.9" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="117.0" cy="87.2" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="102.1" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="117.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 6</text>
+<text x="192.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">N</text>
+<line x1="184.0" y1="52.8" x2="200.0" y2="52.8" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="206.9" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="192.0" cy="87.2" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<circle cx="177.1" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="192.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 7</text>
+<text x="267.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+<line x1="259.0" y1="52.8" x2="275.0" y2="52.8" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="281.9" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<line x1="259.0" y1="87.2" x2="275.0" y2="87.2" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="252.1" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="267.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 8</text>
+<text x="342.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">Cl</text>
+<line x1="334.0" y1="52.8" x2="350.0" y2="52.8" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="364.8" cy="70.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<line x1="334.0" y1="87.2" x2="350.0" y2="87.2" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="319.2" y1="62.0" x2="319.2" y2="78.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<text x="342.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 17</text>
+<text x="417.0" y="77.9" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle" font-weight="bold">Ne</text>
+<line x1="409.0" y1="52.8" x2="425.0" y2="52.8" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="439.8" y1="62.0" x2="439.8" y2="78.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="409.0" y1="87.2" x2="425.0" y2="87.2" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="394.2" y1="62.0" x2="394.2" y2="78.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<text x="417.0" y="132.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Z = 10</text>
+<circle cx="60.0" cy="168.0" r="3.0" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="70.0" y="172.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">électron célibataire</text>
+<line x1="240.0" y1="168.0" x2="256.0" y2="168.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<text x="264.0" y="172.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">doublet d'électrons</text>
+</svg>

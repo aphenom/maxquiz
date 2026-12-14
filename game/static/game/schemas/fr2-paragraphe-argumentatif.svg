@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 300" width="460" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="40.0" y="12.0" width="380.0" height="56.0" rx="8" stroke="#F2790F" stroke-width="2" fill="none"/>
+<text x="230.0" y="35.0" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">1. Idée directrice (argument)</text>
+<text x="230.0" y="55.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">énoncer clairement l'argument</text>
+<line x1="230.0" y1="68.0" x2="230.0" y2="84.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230.0,84.0 227.3,77.6 232.7,77.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="84.0" width="380.0" height="56.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="none"/>
+<text x="230.0" y="107.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">2. Explication</text>
+<text x="230.0" y="127.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">développer, justifier l'argument</text>
+<line x1="230.0" y1="140.0" x2="230.0" y2="156.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230.0,156.0 227.3,149.6 232.7,149.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="156.0" width="380.0" height="56.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="none"/>
+<text x="230.0" y="179.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">3. Illustration (exemple)</text>
+<text x="230.0" y="199.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">fait précis, situation concrète</text>
+<line x1="230.0" y1="212.0" x2="230.0" y2="228.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="230.0,228.0 227.3,221.6 232.7,221.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="228.0" width="380.0" height="56.0" rx="8" stroke="#D23B2F" stroke-width="2" fill="none"/>
+<text x="230.0" y="251.0" font-family="DejaVu Sans" font-size="14" fill="#D23B2F" text-anchor="middle" font-weight="bold">4. Conclusion partielle</text>
+<text x="230.0" y="271.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">bilan ou transition vers l'argument suivant</text>
+</svg>

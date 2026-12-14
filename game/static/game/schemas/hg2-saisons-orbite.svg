@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="318" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<ellipse cx="250.0" cy="172.0" rx="185.0" ry="85.0" stroke="#9A8F84" stroke-width="1.5" fill="none" stroke-dasharray="5,4"/>
+<circle cx="250.0" cy="172.0" r="26.0" stroke="#F2790F" stroke-width="2" fill="#F5C431"/>
+<text x="250.0" y="177.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle" font-weight="bold">Soleil</text>
+<circle cx="435.0" cy="172.0" r="13.0" stroke="#2F6FB5" stroke-width="2" fill="#E8F1FB"/>
+<line x1="427.1" y1="153.6" x2="442.9" y2="190.4" stroke="#2F6FB5" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="65.0" cy="172.0" r="13.0" stroke="#2F6FB5" stroke-width="2" fill="#E8F1FB"/>
+<line x1="57.1" y1="153.6" x2="72.9" y2="190.4" stroke="#2F6FB5" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="250.0" cy="257.0" r="13.0" stroke="#2F6FB5" stroke-width="2" fill="#E8F1FB"/>
+<line x1="242.1" y1="238.6" x2="257.9" y2="275.4" stroke="#2F6FB5" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="250.0" cy="87.0" r="13.0" stroke="#2F6FB5" stroke-width="2" fill="#E8F1FB"/>
+<line x1="242.1" y1="68.6" x2="257.9" y2="105.4" stroke="#2F6FB5" stroke-width="1.5" stroke-linecap="round"/>
+<text x="435.0" y="124.0" font-family="DejaVu Sans" font-size="11.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">21 juin</text>
+<text x="435.0" y="138.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">solstice</text>
+<text x="65.0" y="124.0" font-family="DejaVu Sans" font-size="11.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">21 déc.</text>
+<text x="65.0" y="138.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">solstice</text>
+<text x="250.0" y="63.0" font-family="DejaVu Sans" font-size="11.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">23 sept. : équinoxe</text>
+<text x="250.0" y="291.0" font-family="DejaVu Sans" font-size="11.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">21 mars : équinoxe</text>
+<text x="250.0" y="24.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle" font-weight="bold">La révolution de la Terre et les saisons</text>
+<text x="250.0" y="308.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">1 tour en 365 j 6 h · axe incliné d'environ 23°26'</text>
+</svg>

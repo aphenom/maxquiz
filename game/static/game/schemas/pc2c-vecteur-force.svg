@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 240" width="440" height="240" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="238" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="40.0" y1="195.0" x2="380.0" y2="25.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="90.0" y1="170.0" x2="290.0" y2="70.0" stroke="#F2790F" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="290.0,70.0 280.9,80.6 276.0,70.9" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<circle cx="90.0" cy="170.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="86.0" y="194.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<text x="200.0" y="106.0" font-family="DejaVu Sans" font-size="18" fill="#F2790F" text-anchor="middle" font-weight="bold">F</text>
+<text x="250.0" y="44.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle" font-style="italic">droite d'action</text>
+<text x="235.0" y="160.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• point d'application : A</text>
+<text x="235.0" y="178.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• droite d'action : pointillés</text>
+<text x="235.0" y="196.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• sens : celui de la flèche</text>
+<text x="235.0" y="214.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• intensité : longueur (échelle)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 320" width="440" height="320" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="318" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="0.0" y="230.0" width="440.0" height="90.0" rx="0" stroke="#6E6152" stroke-width="0" fill="#EFE6D8"/>
+<line x1="150.0" y1="230.0" x2="150.0" y2="70.0" stroke="#0B9A5C" stroke-width="8" stroke-linecap="round"/>
+<line x1="150.0" y1="180.0" x2="114.0" y2="165.0" stroke="#0B9A5C" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="90.0" cy="158.0" rx="32.0" ry="12.0" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8"/>
+<line x1="150.0" y1="160.0" x2="186.0" y2="145.0" stroke="#0B9A5C" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="210.0" cy="138.0" rx="32.0" ry="12.0" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8"/>
+<line x1="150.0" y1="110.0" x2="120.0" y2="95.0" stroke="#0B9A5C" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="100.0" cy="88.0" rx="32.0" ry="12.0" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8"/>
+<line x1="150.0" y1="90.0" x2="183.0" y2="75.0" stroke="#0B9A5C" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="205.0" cy="68.0" rx="32.0" ry="12.0" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8"/>
+<path d="M150,232 Q125.0,260 100,300" stroke="#6E6152" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,232 Q140.0,260 130,300" stroke="#6E6152" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,232 Q160.0,260 170,300" stroke="#6E6152" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,232 Q177.5,260 205,300" stroke="#6E6152" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="165.0" y1="280.0" x2="165.0" y2="90.0" stroke="#2F6FB5" stroke-width="3" stroke-linecap="round"/>
+<polygon points="165.0,90.0 168.5,98.3 161.5,98.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="180.0" y="180.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">sève brute</text>
+<text x="180.0" y="195.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start">dans le xylème</text>
+<path d="M205,100 q6,-8 0,-16 q-6,-8 0,-16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M95,120 q6,-8 0,-16 q-6,-8 0,-16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210,165 q6,-8 0,-16 q-6,-8 0,-16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="260.0" y="75.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="start">transpiration (stomates)</text>
+<text x="260.0" y="90.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="start" font-weight="bold">→ aspiration foliaire</text>
+<text x="260.0" y="290.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="start">absorption (poils absorbants)</text>
+<text x="260.0" y="305.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="start" font-weight="bold">→ poussée racinaire</text>
+<line x1="255.0" y1="300.0" x2="200.0" y2="285.0" stroke="#6E6152" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="200.0,285.0 206.9,284.1 205.5,289.3" stroke="#6E6152" stroke-width="1" fill="#6E6152" stroke-linejoin="round"/>
+</svg>

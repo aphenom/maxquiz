@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200" width="500" height="200" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="198" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="12.0" y="64.0" width="108.0" height="58.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="#FFFFFF"/>
+<text x="66.0" y="88.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">1. Collecter</text>
+<text x="66.0" y="107.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">les sources</text>
+<line x1="122.0" y1="93.0" x2="136.0" y2="93.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<polygon points="136.0,93.0 128.6,96.1 128.6,89.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="138.0" y="64.0" width="108.0" height="58.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="192.0" y="88.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">2. Critique</text>
+<text x="192.0" y="107.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">externe</text>
+<line x1="248.0" y1="93.0" x2="262.0" y2="93.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<polygon points="262.0,93.0 254.6,96.1 254.6,89.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="264.0" y="64.0" width="108.0" height="58.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="318.0" y="88.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">3. Critique</text>
+<text x="318.0" y="107.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">interne</text>
+<line x1="374.0" y1="93.0" x2="388.0" y2="93.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<polygon points="388.0,93.0 380.6,96.1 380.6,89.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="390.0" y="64.0" width="108.0" height="58.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="#FFFFFF"/>
+<text x="444.0" y="88.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">4. Interpréter</text>
+<text x="444.0" y="107.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">et écrire</text>
+<text x="192.0" y="146.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle" font-weight="bold">authenticité :</text>
+<text x="192.0" y="161.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">auteur, date,</text>
+<text x="192.0" y="176.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">origine</text>
+<text x="318.0" y="146.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle" font-weight="bold">contenu :</text>
+<text x="318.0" y="161.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">cohérence,</text>
+<text x="318.0" y="176.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">confrontation</text>
+<text x="250.0" y="36.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">La démarche de l'historien</text>
+</svg>

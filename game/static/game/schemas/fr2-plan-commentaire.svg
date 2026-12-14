@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" width="500" height="330" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="328" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="20.0" y="10.0" width="460.0" height="50.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="none"/>
+<text x="250.0" y="31.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">INTRODUCTION (un seul paragraphe)</text>
+<text x="250.0" y="50.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">amorce · présentation du texte · idée générale · annonce du plan</text>
+<rect x="20.0" y="80.0" width="220.0" height="150.0" rx="8" stroke="#F2790F" stroke-width="2" fill="none"/>
+<text x="130.0" y="102.0" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">1er centre d'intérêt</text>
+<text x="130.0" y="128.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">phrase introductive</text>
+<text x="130.0" y="150.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">paragraphes : idée + indices</text>
+<text x="130.0" y="168.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">textuels + effets de sens</text>
+<text x="130.0" y="192.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">bilan partiel</text>
+<text x="130.0" y="214.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle" font-style="italic">+ transition</text>
+<rect x="260.0" y="80.0" width="220.0" height="150.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="none"/>
+<text x="370.0" y="102.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">2e centre d'intérêt</text>
+<text x="370.0" y="128.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">phrase introductive</text>
+<text x="370.0" y="150.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">paragraphes : idée + indices</text>
+<text x="370.0" y="168.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">textuels + effets de sens</text>
+<text x="370.0" y="192.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">bilan partiel</text>
+<line x1="240.0" y1="214.0" x2="258.0" y2="214.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="258.0,214.0 251.6,216.7 251.6,211.3" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="250.0" y="252.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">DÉVELOPPEMENT</text>
+<rect x="20.0" y="268.0" width="460.0" height="50.0" rx="8" stroke="#D23B2F" stroke-width="2" fill="none"/>
+<text x="250.0" y="289.0" font-family="DejaVu Sans" font-size="14" fill="#D23B2F" text-anchor="middle" font-weight="bold">CONCLUSION</text>
+<text x="250.0" y="308.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">bilan des centres d'intérêt · ouverture</text>
+</svg>

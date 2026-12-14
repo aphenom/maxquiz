@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 200" width="470" height="200" font-family="DejaVu Sans">
+<rect x="1" y="1" width="468" height="198" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<path d="M20,80 Q85,190 150,80" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="85.0" cy="120.0" r="12.0" stroke="#F2790F" stroke-width="2" fill="#FBD9B8"/>
+<text x="85.0" y="178.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">stable</text>
+<path d="M170,160 Q235,50 300,160" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="235.0" cy="93.0" r="12.0" stroke="#F2790F" stroke-width="2" fill="#FBD9B8"/>
+<text x="235.0" y="178.0" font-family="DejaVu Sans" font-size="14" fill="#D23B2F" text-anchor="middle" font-weight="bold">instable</text>
+<line x1="320.0" y1="140.0" x2="455.0" y2="140.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="387.0" cy="128.0" r="12.0" stroke="#F2790F" stroke-width="2" fill="#FBD9B8"/>
+<circle cx="427.0" cy="128.0" r="12.0" stroke="#F2790F" stroke-width="1.5" fill="none" stroke-dasharray="3,3"/>
+<line x1="402.0" y1="110.0" x2="416.0" y2="110.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="416.0,110.0 410.5,112.3 410.5,107.7" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="387.0" y="178.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">indifférent</text>
+<text x="235.0" y="22.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Une bille légèrement écartée de sa position d'équilibre</text>
+</svg>

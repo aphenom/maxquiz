@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" width="480" height="230" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="228" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="15.0" y="40.0" width="145.0" height="150.0" rx="12" stroke="#F2790F" stroke-width="2.5" fill="#FDE3CC"/>
+<text x="87.0" y="72.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">Énergétiques</text>
+<text x="87.0" y="120.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">riz, igname, manioc,</text>
+<text x="87.0" y="138.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">huile, sucre, banane</text>
+<rect x="170.0" y="40.0" width="145.0" height="150.0" rx="12" stroke="#D23B2F" stroke-width="2.5" fill="#F8DCD9"/>
+<text x="242.0" y="72.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">Bâtisseurs</text>
+<text x="242.0" y="120.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">poisson, viande, œufs,</text>
+<text x="242.0" y="138.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">lait, haricot, arachide</text>
+<rect x="325.0" y="40.0" width="145.0" height="150.0" rx="12" stroke="#0B9A5C" stroke-width="2.5" fill="#E2F4EB"/>
+<text x="397.0" y="72.0" font-family="DejaVu Sans" font-size="15" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Protecteurs</text>
+<text x="397.0" y="120.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">fruits, légumes,</text>
+<text x="397.0" y="138.0" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="middle">feuilles, gombo, eau</text>
+<text x="240.0" y="24.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Les trois groupes d'aliments</text>
+<text x="240.0" y="215.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">Repas équilibré = un aliment de chaque groupe</text>
+</svg>

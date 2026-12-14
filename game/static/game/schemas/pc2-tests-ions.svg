@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 300" width="470" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="468" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<path d="M45.0,90 L45.0,173 A17,17 0 0,0 79.0,173 L79.0,90 Z" stroke="none" stroke-width="0" fill="#D3E2F3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47.0,160 L47.0,173 A15,15 0 0,0 77.0,173 L77.0,160 Z" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45.0,40 L45.0,173 A17,17 0 0,0 79.0,173 L79.0,40" stroke="#221A12" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54.0" cy="150.0" r="2.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<circle cx="58.0" cy="140.0" r="2.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<circle cx="62.0" cy="150.0" r="2.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<circle cx="66.0" cy="140.0" r="2.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<circle cx="70.0" cy="150.0" r="2.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<text x="62.0" y="26.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Cu²⁺</text>
+<text x="62.0" y="216.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">+ soude</text>
+<text x="62.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">précipité</text>
+<text x="62.0" y="256.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">bleu</text>
+<path d="M160.0,90 L160.0,173 A17,17 0 0,0 194.0,173 L194.0,90 Z" stroke="none" stroke-width="0" fill="#E3F0DA" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M162.0,160 L162.0,173 A15,15 0 0,0 192.0,173 L192.0,160 Z" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160.0,40 L160.0,173 A17,17 0 0,0 194.0,173 L194.0,40" stroke="#221A12" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="169.0" cy="150.0" r="2.5" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B"/>
+<circle cx="173.0" cy="140.0" r="2.5" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B"/>
+<circle cx="177.0" cy="150.0" r="2.5" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B"/>
+<circle cx="181.0" cy="140.0" r="2.5" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B"/>
+<circle cx="185.0" cy="150.0" r="2.5" stroke="#7DAF6B" stroke-width="1" fill="#7DAF6B"/>
+<text x="177.0" y="26.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Fe²⁺</text>
+<text x="177.0" y="216.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">+ soude</text>
+<text x="177.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">précipité</text>
+<text x="177.0" y="256.0" font-family="DejaVu Sans" font-size="13" fill="#7DAF6B" text-anchor="middle" font-weight="bold">vert</text>
+<path d="M275.0,90 L275.0,173 A17,17 0 0,0 309.0,173 L309.0,90 Z" stroke="none" stroke-width="0" fill="#F6E0C8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M277.0,160 L277.0,173 A15,15 0 0,0 307.0,173 L307.0,160 Z" stroke="#B5542A" stroke-width="1" fill="#B5542A" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M275.0,40 L275.0,173 A17,17 0 0,0 309.0,173 L309.0,40" stroke="#221A12" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="284.0" cy="150.0" r="2.5" stroke="#B5542A" stroke-width="1" fill="#B5542A"/>
+<circle cx="288.0" cy="140.0" r="2.5" stroke="#B5542A" stroke-width="1" fill="#B5542A"/>
+<circle cx="292.0" cy="150.0" r="2.5" stroke="#B5542A" stroke-width="1" fill="#B5542A"/>
+<circle cx="296.0" cy="140.0" r="2.5" stroke="#B5542A" stroke-width="1" fill="#B5542A"/>
+<circle cx="300.0" cy="150.0" r="2.5" stroke="#B5542A" stroke-width="1" fill="#B5542A"/>
+<text x="292.0" y="26.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Fe³⁺</text>
+<text x="292.0" y="216.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">+ soude</text>
+<text x="292.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">précipité</text>
+<text x="292.0" y="256.0" font-family="DejaVu Sans" font-size="13" fill="#B5542A" text-anchor="middle" font-weight="bold">rouille</text>
+<path d="M390.0,90 L390.0,173 A17,17 0 0,0 424.0,173 L424.0,90 Z" stroke="none" stroke-width="0" fill="#F2F2F2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M392.0,160 L392.0,173 A15,15 0 0,0 422.0,173 L422.0,160 Z" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390.0,40 L390.0,173 A17,17 0 0,0 424.0,173 L424.0,40" stroke="#221A12" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="399.0" cy="150.0" r="2.5" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF"/>
+<circle cx="403.0" cy="140.0" r="2.5" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF"/>
+<circle cx="407.0" cy="150.0" r="2.5" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF"/>
+<circle cx="411.0" cy="140.0" r="2.5" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF"/>
+<circle cx="415.0" cy="150.0" r="2.5" stroke="#9A8F84" stroke-width="1" fill="#FFFFFF"/>
+<text x="407.0" y="26.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Cl⁻</text>
+<text x="407.0" y="216.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">+ nitrate d'argent</text>
+<text x="407.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">précipité</text>
+<text x="407.0" y="256.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">blanc</text>
+<text x="235.0" y="288.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">Quelques gouttes de réactif → précipité caractéristique</text>
+</svg>

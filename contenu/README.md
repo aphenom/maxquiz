@@ -22,6 +22,22 @@ Chaque chapitre comprend :
 Le premier chapitre de chaque matière est ouvert sans abonnement, pour faire découvrir.
 Les questions marquées d'un schéma l'affichent pendant la partie (voir « Schémas et illustrations »).
 
+## Ce qui est livré : Seconde (dossier `seconde/`)
+
+| Matière | Classes | Chapitres | Questions |
+| --- | --- | --- | --- |
+| Mathématiques | 2nde A | 8 chapitres + Révision | 109 |
+| Mathématiques | 2nde C | 15 chapitres + Révision | 192 |
+| Physique-Chimie | 2nde A et C | 9 de chimie communs + 3 de physique (2nde A) + 9 de physique (2nde C) + 2 révisions | 272 |
+| SVT | 2nde A | 9 chapitres + Révision | 117 |
+| SVT | 2nde C | 14 chapitres + Révision | 175 |
+| Français | 2nde A et C | 12 chapitres (points de langue, versification, résumé, commentaire composé…) + Révision | 149 |
+| Anglais | 2nde A et C | 9 unités + Révision | 120 |
+| Histoire-Géographie | 2nde A et C | 14 leçons d'histoire et de géographie + Révision | 167 |
+
+La 2nde A reçoit aussi la Physique-Chimie et les SVT (migration `0039_seconde_a_sciences`).
+Schémas propres à ce lot : `contenu/schemas_lots/*.py` (chargés par `contenu/schemas.py`).
+
 ## Ce qui est livré : Terminale (dossier `terminale/`)
 
 | Matière | Classes | Chapitres | Questions |
@@ -93,6 +109,10 @@ maxquiz import_cours contenu/5eme/cours.xlsx --fiches contenu/5eme/fiches
 # 6ème
 maxquiz import_questions contenu/6eme/quiz.xlsx --shared
 maxquiz import_cours contenu/6eme/cours.xlsx --fiches contenu/6eme/fiches
+
+# Seconde
+maxquiz import_questions contenu/seconde/quiz.xlsx --shared
+maxquiz import_cours contenu/seconde/cours.xlsx --fiches contenu/seconde/fiches
 
 # Terminale
 maxquiz import_questions contenu/terminale/quiz.xlsx --shared

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="150.0" y="31.0" width="140.0" height="52.0" rx="10" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<text x="220.0" y="53.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Atmosphère</text>
+<text x="220.0" y="72.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">air</text>
+<rect x="275.0" y="119.0" width="140.0" height="52.0" rx="10" stroke="#2F6FB5" stroke-width="2" fill="#CFE3F7"/>
+<text x="345.0" y="141.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Hydrosphère</text>
+<text x="345.0" y="160.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">eau</text>
+<rect x="150.0" y="207.0" width="140.0" height="52.0" rx="10" stroke="#6E6152" stroke-width="2" fill="#EADFCE"/>
+<text x="220.0" y="229.0" font-family="DejaVu Sans" font-size="14" fill="#6E6152" text-anchor="middle" font-weight="bold">Lithosphère</text>
+<text x="220.0" y="248.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">roches, sols</text>
+<rect x="25.0" y="119.0" width="140.0" height="52.0" rx="10" stroke="#0B9A5C" stroke-width="2" fill="#E2F4EB"/>
+<text x="95.0" y="141.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Biosphère</text>
+<text x="95.0" y="160.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">êtres vivants</text>
+<line x1="220.0" y1="126.5" x2="220.0" y2="92.2" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="246.2" y1="145.0" x2="272.5" y2="145.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="220.0" y1="163.5" x2="220.0" y2="197.8" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="193.8" y1="145.0" x2="167.5" y2="145.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="220.0" cy="145.0" r="38.0" stroke="#F2790F" stroke-width="2" fill="#FDE3CC"/>
+<text x="220.0" y="149.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle" font-weight="bold">échanges</text>
+</svg>

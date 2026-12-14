@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" width="380" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="378" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<circle cx="190.0" cy="170.0" r="90.0" stroke="#EADFCE" stroke-width="1.5" fill="none" stroke-dasharray="4,4"/>
+<line x1="190.0" y1="170.0" x2="278.6" y2="154.4" stroke="#2F6FB5" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="190.0" y1="170.0" x2="174.4" y2="81.4" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M223.5,164.1 A34,34 0 0,0 184.1,136.5" stroke="#0B9A5C" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="188.8" y1="136.0" x2="184.1" y2="136.5" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="184.1,136.5 191.1,132.6 191.7,138.8" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="220.0" y="132.0" font-family="DejaVu Sans" font-size="16" fill="#0B9A5C" text-anchor="middle" font-weight="bold">θ</text>
+<circle cx="190.0" cy="170.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="184.0" y="188.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+<circle cx="278.6" cy="154.4" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="292.6" y="160.4" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="174.4" cy="81.4" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="190.4" y="75.4" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">M′</text>
+<text x="190.0" y="26.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">OM′ = OM  et  (OM⃗ , OM′⃗) = θ</text>
+</svg>

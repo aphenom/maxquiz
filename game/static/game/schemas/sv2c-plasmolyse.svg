@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 230" width="440" height="230" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="228" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="40.0" y="50.0" width="150.0" height="110.0" rx="4" stroke="#0B9A5C" stroke-width="4" fill="#FFFFFF"/>
+<rect x="46.0" y="56.0" width="138.0" height="98.0" rx="4" stroke="#221A12" stroke-width="1.2" fill="#F1FAF4"/>
+<rect x="54.0" y="64.0" width="122.0" height="82.0" rx="14" stroke="#2F6FB5" stroke-width="1.5" fill="#C7B3E0"/>
+<text x="115.0" y="35.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Turgescence</text>
+<text x="115.0" y="185.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">eau pure (hypotonique)</text>
+<rect x="255.0" y="50.0" width="150.0" height="110.0" rx="4" stroke="#0B9A5C" stroke-width="4" fill="#FFFFFF"/>
+<rect x="285.0" y="75.0" width="90.0" height="60.0" rx="18" stroke="#221A12" stroke-width="1.2" fill="#F1FAF4"/>
+<rect x="295.0" y="83.0" width="70.0" height="44.0" rx="14" stroke="#2F6FB5" stroke-width="1.5" fill="#8E6BBF"/>
+<text x="330.0" y="35.0" font-family="DejaVu Sans" font-size="14" fill="#D23B2F" text-anchor="middle" font-weight="bold">Plasmolyse</text>
+<text x="330.0" y="185.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">eau salée (hypertonique)</text>
+<line x1="205.0" y1="105.0" x2="245.0" y2="105.0" stroke="#D23B2F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="245.0,105.0 235.8,108.9 235.8,101.1" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<text x="220.0" y="215.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">La vacuole perd son eau en milieu plus concentré</text>
+</svg>

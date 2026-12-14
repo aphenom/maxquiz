@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="338" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="101.5,292.0 140.0,284.0 178.5,270.0 206.0,264.0 250.0,260.0 294.0,258.0 332.5,262.0 354.5,264.0 343.5,228.0 338.0,188.0 360.0,148.0 365.5,88.0 316.0,72.0 261.0,80.0 211.5,52.0 173.0,60.0 134.5,56.0 96.0,52.0 63.0,64.0 74.0,92.0 46.5,136.0 79.5,148.0 46.5,164.0 57.5,192.0 96.0,236.0" stroke="#221A12" stroke-width="2" fill="#E2F4EB" stroke-linejoin="round"/>
+<polygon points="101.5,292.0 140.0,284.0 162.0,278.0 151.0,228.0 140.0,168.0 129.0,108.0 118.0,54.0 96.0,52.0 63.0,64.0 74.0,92.0 46.5,136.0 79.5,148.0 46.5,164.0 57.5,192.0 96.0,236.0" stroke="#221A12" stroke-width="1" fill="#FDE3CC" stroke-linejoin="round"/>
+<polygon points="206.0,264.0 250.0,260.0 294.0,258.0 332.5,262.0 354.5,264.0 349.0,248.0 294.0,246.0 239.0,250.0" stroke="#6E6152" stroke-width="1" fill="#F5C431" stroke-linejoin="round"/>
+<polygon points="101.5,292.0 140.0,284.0 178.5,270.0 206.0,264.0 250.0,260.0 294.0,258.0 332.5,262.0 354.5,264.0 343.5,228.0 338.0,188.0 360.0,148.0 365.5,88.0 316.0,72.0 261.0,80.0 211.5,52.0 173.0,60.0 134.5,56.0 96.0,52.0 63.0,64.0 74.0,92.0 46.5,136.0 79.5,148.0 46.5,164.0 57.5,192.0 96.0,236.0" stroke="#221A12" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="162.0" y1="278.0" x2="118.0" y2="54.0" stroke="#D23B2F" stroke-width="3" stroke-linecap="round" stroke-dasharray="8,5"/>
+<text x="87.8" y="180.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">archéen</text>
+<text x="244.5" y="148.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">birimien</text>
+<text x="244.5" y="164.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle">(protérozoïque)</text>
+<text x="159.8" y="216.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="start" font-weight="bold">faille de Sassandra</text>
+<text x="283.0" y="294.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle" font-weight="bold">bassin sédimentaire côtier</text>
+<text x="220.0" y="22.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Côte d'Ivoire : schéma géologique simplifié</text>
+</svg>

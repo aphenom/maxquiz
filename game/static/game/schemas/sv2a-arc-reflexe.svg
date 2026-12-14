@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 260" width="500" height="260" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="258" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<ellipse cx="390.0" cy="120.0" rx="70.0" ry="55.0" stroke="#6E6152" stroke-width="2" fill="#F7F1E6"/>
+<path d="M370,90 Q390,115 370,150 M410,90 Q390,115 410,150" stroke="#9A8F84" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="390.0" y="195.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">moelle épinière</text>
+<text x="390.0" y="212.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">(centre nerveux)</text>
+<rect x="20.0" y="40.0" width="84.0" height="34.0" rx="8" stroke="#D23B2F" stroke-width="2" fill="#F8DCD9"/>
+<text x="62.0" y="62.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">récepteur</text>
+<text x="62.0" y="92.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle">(peau)</text>
+<ellipse cx="70.0" cy="185.0" rx="48.0" ry="24.0" stroke="#F2790F" stroke-width="2" fill="#FDE3CC"/>
+<text x="70.0" y="190.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">muscle</text>
+<path d="M100,57 Q250,40 375,100" stroke="#2F6FB5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="360.0" y1="90.0" x2="375.0" y2="100.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="375.0,100.0 365.2,98.1 369.5,91.7" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="235.0" y="30.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">neurone sensitif</text>
+<path d="M405,135 Q260,200 118,185" stroke="#0B9A5C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="134.0" y1="187.0" x2="118.0" y2="185.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="118.0,185.0 127.6,182.3 126.7,190.0" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="250.0" y="225.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">neurone moteur</text>
+<text x="70.0" y="245.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">effecteur</text>
+</svg>

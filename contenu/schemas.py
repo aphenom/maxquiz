@@ -137,7 +137,9 @@ SCHEMAS = {}
 
 
 def schema(fn):
-    SCHEMAS[fn.__name__.replace("_", "-")] = fn
+    nom = fn.__name__.replace("_", "-")
+    assert nom not in SCHEMAS, f"schéma « {nom} » défini deux fois"
+    SCHEMAS[nom] = fn
     return fn
 
 
@@ -1527,6 +1529,23 @@ def panneaux_routiers():
         s.text(x, 150, t, 12, c=BRUN, bold=True)
     s.text(250, 190, "Rond rouge : interdit · rond bleu : obligatoire · triangle : danger", 12, c=ENCRE)
     return s
+
+
+def _charger_lots():
+    """Schémas rangés par lot dans contenu/schemas_lots/*.py : chaque fichier est exécuté
+    ici, avec S, schema, les couleurs et math déjà disponibles."""
+    dossier = os.path.join(HERE, "schemas_lots")
+    for nom in sorted(os.listdir(dossier)) if os.path.isdir(dossier) else []:
+        if nom.endswith(".py") and not nom.startswith("_"):
+            avant = set(SCHEMAS)
+            chemin = os.path.join(dossier, nom)
+            with open(chemin, encoding="utf-8") as f:
+                code = f.read()
+            exec(compile(code, chemin, "exec"), globals())
+            assert len(SCHEMAS) > len(avant) or not code.strip(), f"{nom} : aucun schéma"
+
+
+_charger_lots()
 
 
 def main():

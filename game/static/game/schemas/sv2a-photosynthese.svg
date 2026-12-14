@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" width="480" height="260" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="258" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<path d="M120,200 Q160,60 330,70 Q300,200 120,200 Z" stroke="#0B9A5C" stroke-width="2.5" fill="#BFE6CF" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M120,200 Q220,140 330,70" stroke="#0B9A5C" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="235.0" y="150.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">chlorophylle</text>
+<circle cx="50.0" cy="45.0" r="22.0" stroke="#F5C431" stroke-width="2" fill="#FBE79A"/>
+<line x1="76.0" y1="58.0" x2="170.0" y2="100.0" stroke="#F5C431" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="170.0,100.0 160.0,99.8 163.2,92.7" stroke="#F5C431" stroke-width="1" fill="#F5C431" stroke-linejoin="round"/>
+<text x="50.0" y="90.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle" font-weight="bold">lumière</text>
+<line x1="420.0" y1="45.0" x2="320.0" y2="95.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="320.0,95.0 326.5,87.4 330.0,94.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="425.0" y="38.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="end" font-weight="bold">CO₂ (air)</text>
+<line x1="60.0" y1="240.0" x2="140.0" y2="195.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="140.0,195.0 133.9,202.9 130.1,196.1" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="20.0" y="255.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">eau + sels minéraux (sol)</text>
+<line x1="300.0" y1="170.0" x2="410.0" y2="200.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="410.0,200.0 400.1,201.3 402.1,193.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="415.0" y="205.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="start" font-weight="bold">O₂</text>
+<line x1="260.0" y1="185.0" x2="330.0" y2="240.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="330.0,240.0 320.4,237.4 325.2,231.2" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="335.0" y="248.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="start" font-weight="bold">matière organique</text>
+</svg>

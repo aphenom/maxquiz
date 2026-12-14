@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="40.0" y1="260.0" x2="40.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="80.0" y1="260.0" x2="80.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="120.0" y1="260.0" x2="120.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="160.0" y1="260.0" x2="160.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="200.0" y1="260.0" x2="200.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="240.0" y1="260.0" x2="240.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="280.0" y1="260.0" x2="280.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="320.0" y1="260.0" x2="320.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="360.0" y1="260.0" x2="360.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="260.0" x2="360.0" y2="260.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="220.0" x2="360.0" y2="220.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="180.0" x2="360.0" y2="180.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="140.0" x2="360.0" y2="140.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="100.0" x2="360.0" y2="100.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="60.0" x2="360.0" y2="60.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="40.0" y1="20.0" x2="360.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="32.0" y1="140.0" x2="374.0" y2="140.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="374.0,140.0 366.6,143.1 366.6,136.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="200.0" y1="268.0" x2="200.0" y2="6.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="200.0,6.0 203.1,13.4 196.9,13.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="191.0" y="156.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">O</text>
+<text x="240.0" y="156.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<text x="190.0" y="104.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<line x1="80.0" y1="260.0" x2="120.0" y2="260.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="80.0" cy="260.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="120.0" cy="260.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<line x1="120.0" y1="220.0" x2="160.0" y2="220.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="120.0" cy="220.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="160.0" cy="220.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<line x1="160.0" y1="180.0" x2="200.0" y2="180.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="160.0" cy="180.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="200.0" cy="180.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<line x1="200.0" y1="140.0" x2="240.0" y2="140.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="200.0" cy="140.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="240.0" cy="140.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<line x1="240.0" y1="100.0" x2="280.0" y2="100.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="240.0" cy="100.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="280.0" cy="100.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<line x1="280.0" y1="60.0" x2="320.0" y2="60.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="280.0" cy="60.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<circle cx="320.0" cy="60.0" r="4.0" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="356.0" y="44.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="end" font-weight="bold">y = E(x)</text>
+<text x="200.0" y="290.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">• point inclus   ○ point exclu</text>
+</svg>

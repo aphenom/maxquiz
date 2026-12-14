@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 290" width="400" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="60.0,240.0 350.0,240.0 150.0,45.0" stroke="#221A12" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<line x1="60.0" y1="240.0" x2="250.0" y2="142.5" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="350.0" y1="240.0" x2="105.0" y2="142.5" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="150.0" y1="45.0" x2="205.0" y2="240.0" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,4"/>
+<line x1="295.1" y1="196.3" x2="304.9" y2="186.2" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<line x1="195.1" y1="98.8" x2="204.9" y2="88.7" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<line x1="130.0" y1="233.0" x2="130.0" y2="247.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<line x1="135.0" y1="233.0" x2="135.0" y2="247.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<line x1="275.0" y1="233.0" x2="275.0" y2="247.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<line x1="280.0" y1="233.0" x2="280.0" y2="247.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="60.0" cy="240.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="48.0" y="248.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="350.0" cy="240.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="362.0" y="248.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="150.0" cy="45.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="150.0" y="35.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="250.0" cy="142.5" r="3.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<text x="262.0" y="136.5" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">I</text>
+<circle cx="105.0" cy="142.5" r="3.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<text x="93.0" y="138.5" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">J</text>
+<circle cx="205.0" cy="240.0" r="3.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<text x="205.0" y="262.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="186.7" cy="175.0" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="190.7" y="197.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">G</text>
+<text x="200.0" y="280.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">GA⃗ + GB⃗ + GC⃗ = 0⃗   et   AG = (2/3) AI</text>
+</svg>

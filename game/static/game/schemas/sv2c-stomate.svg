@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="248" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<ellipse cx="160.0" cy="125.0" rx="90.0" ry="100.0" stroke="#221A12" stroke-width="1.5" fill="#F1FAF4"/>
+<path d="M160,40 Q85,125 160,210 Q135,125 160,40 Z" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M160,40 Q235,125 160,210 Q185,125 160,40 Z" stroke="#0B9A5C" stroke-width="2" fill="#9AD7B8" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="135.0" cy="125.0" rx="6.0" ry="10.0" stroke="#221A12" stroke-width="1" fill="#E8DDF2"/>
+<ellipse cx="185.0" cy="125.0" rx="6.0" ry="10.0" stroke="#221A12" stroke-width="1" fill="#E8DDF2"/>
+<line x1="162.0" y1="125.0" x2="280.0" y2="70.0" stroke="#221A12" stroke-width="1.2" stroke-linecap="round"/>
+<text x="285.0" y="75.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start" font-weight="bold">ostiole</text>
+<line x1="182.0" y1="155.0" x2="280.0" y2="170.0" stroke="#0B9A5C" stroke-width="1.2" stroke-linecap="round"/>
+<text x="285.0" y="168.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="start" font-weight="bold">cellule de garde</text>
+<text x="285.0" y="183.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="start">(réniforme)</text>
+<text x="200.0" y="240.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Cellules de garde turgescentes → ostiole ouvert</text>
+</svg>
