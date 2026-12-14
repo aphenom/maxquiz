@@ -504,9 +504,10 @@ PROGRESSION = {
     ('2nde C', 'SVT'): [
         ("La structure géologique de la Côte d'Ivoire", 10),
         ("L'altération chimique des roches magmatiques", 10),
-        ('La formation des roches sédimentaires', 11),
+        ('La formation des roches sédimentaires', 10),
         ('La formation des roches métamorphiques', 11),
-        ('Le devenir des roches métamorphiques', 12),
+        ('Le devenir des roches métamorphiques', 11),
+        ('Le sol : formation, constituants et protection', 12),
         ('Les relations entre les êtres vivants dans un écosystème', 12),
         ('Le changement climatique', 1),
         ("L'organisation de la cellule", 1),

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" width="460" height="320" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="318" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<ellipse cx="170.0" cy="150.0" rx="105.0" ry="62.0" stroke="#6E6152" stroke-width="2.5" fill="#E8D7C2"/>
+<text x="170.0" y="140.0" font-family="DejaVu Sans" font-size="14" fill="#6E6152" text-anchor="middle" font-weight="bold">argile + humus</text>
+<text x="170.0" y="160.0" font-family="DejaVu Sans" font-size="11.5" fill="#6E6152" text-anchor="middle">(charges négatives – – –)</text>
+<circle cx="170.0" cy="70.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="170.0" y="75.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">Ca²⁺</text>
+<circle cx="270.0" cy="105.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="270.0" y="110.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">K⁺</text>
+<circle cx="275.0" cy="200.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="275.0" y="205.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">Mg²⁺</text>
+<circle cx="170.0" cy="233.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="170.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">NH₄⁺</text>
+<circle cx="65.0" cy="200.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="65.0" y="205.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">H⁺</text>
+<circle cx="62.0" cy="105.0" r="19.0" stroke="#F2790F" stroke-width="2" fill="#FFF3E6"/>
+<text x="62.0" y="110.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">Na⁺</text>
+<text x="345.0" y="40.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">solution du sol</text>
+<line x1="292.0" y1="100.0" x2="345.0" y2="75.0" stroke="#2F6FB5" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="345.0,75.0 339.7,81.0 337.0,75.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="345.0" y1="85.0" x2="295.0" y2="112.0" stroke="#2F6FB5" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="295.0,112.0 300.0,105.8 303.0,111.2" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="345.0" y="125.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="middle">échange</text>
+<text x="345.0" y="140.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="middle">d'ions</text>
+<rect x="303.0" y="218.0" width="150.0" height="48.0" rx="8" stroke="#9A8F84" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="378.0" y="238.0" font-family="DejaVu Sans" font-size="11.5" fill="#D23B2F" text-anchor="middle" font-weight="bold">NO₃⁻ (anions) :</text>
+<text x="378.0" y="256.0" font-family="DejaVu Sans" font-size="11.5" fill="#D23B2F" text-anchor="middle">non retenus → lessivés</text>
+<text x="230.0" y="288.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Les cations sont retenus puis cédés aux racines</text>
+<text x="230.0" y="310.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Complexe argilo-humique (CAH)</text>
+</svg>

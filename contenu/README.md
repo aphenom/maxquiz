@@ -30,7 +30,7 @@ Les questions marquées d'un schéma l'affichent pendant la partie (voir « Sch�
 | Mathématiques | 2nde C | 15 chapitres + Révision | 192 |
 | Physique-Chimie | 2nde A et C | 10 de chimie communs (dont le pH) + dosage et transistor (2nde C) + 7 de physique (2nde A, dont l'électricité) + 9 de physique (2nde C) + 2 révisions | 359 |
 | SVT | 2nde A | 9 chapitres + Révision | 117 |
-| SVT | 2nde C | 14 chapitres + Révision | 175 |
+| SVT | 2nde C | 15 chapitres (dont le sol) + Révision | 192 |
 | Français | 2nde A et C | 12 chapitres (points de langue, versification, résumé, commentaire composé…) + Révision | 149 |
 | Anglais | 2nde A et C | 9 unités + Révision | 120 |
 | Histoire-Géographie | 2nde A et C | 14 leçons d'histoire et de géographie + Révision | 167 |

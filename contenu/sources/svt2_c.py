@@ -296,6 +296,73 @@ questions=[
  "Seule la taille des morceaux change."),
 ]),
 dict(
+nom="Le sol : formation, constituants et protection",
+fiche="""## Le profil du sol
+• Le sol est la couche superficielle et meuble de la croûte terrestre, issue de l'altération de la roche-mère et de l'apport de matière organique.
+• Une coupe verticale (profil pédologique) montre des couches appelées horizons :
+• litière (feuilles mortes) ; horizon A, sombre et riche en humus ; horizon B, d'accumulation (argiles, oxydes de fer) ; horizon C, roche-mère altérée ; puis la roche-mère saine.
+[[schema:profil-sol|Profil d'un sol et ses horizons]]
+
+## Les constituants du sol
+• Fraction minérale (issue de l'altération) : graviers (> 2 mm), sables (2 mm à 50 µm), limons (50 à 2 µm), argiles (< 2 µm).
+• Fraction organique : litière, puis humus formé par la décomposition de la matière organique par les décomposeurs.
+• Eau et air dans les pores ; êtres vivants (vers de terre, termites, champignons, bactéries).
+• Texture : proportions de sable, limon et argile, mesurées par l'analyse granulométrique et lues sur le triangle des textures.
+[[schema:sv2c-triangle-textures|Triangle des textures simplifié]]
+
+## Les propriétés du sol
+• Porosité : part du volume du sol occupée par les vides (eau + air).
+• Perméabilité : facilité avec laquelle l'eau traverse le sol. Sol sableux : très perméable, retient peu l'eau. Sol argileux : peu perméable, retient beaucoup d'eau.
+• Complexe argilo-humique (CAH) : argiles et humus, chargés négativement, liés par des ions Ca²⁺. Il retient les cations (Ca²⁺, K⁺, Mg²⁺, NH₄⁺) et les échange contre des ions H⁺ libérés par les racines.
+• Les nitrates (NO₃⁻), anions, ne sont pratiquement pas retenus : la pluie les entraîne en profondeur (lessivage).
+[[schema:sv2c-complexe-argilo-humique|Le complexe argilo-humique retient les cations]]
+• pH : acide (< 6,5), neutre (6,5 à 7,5), basique (> 7,5). Le chaulage (apport de calcaire) corrige l'acidité.
+
+## Formation et sols de Côte d'Ivoire
+• Formation : altération de la roche-mère + humification de la matière organique + migration des éléments vers le bas.
+• Sous climat chaud et humide, l'altération est intense : la silice et les bases partent, le fer et l'aluminium restent. Ce sont les sols ferrallitiques, rouges ou ocre et acides, les plus répandus en Côte d'Ivoire.
+• On trouve aussi des sols ferrugineux tropicaux dans l'extrême nord, plus sec, des sols hydromorphes dans les bas-fonds et des sols sableux sur le littoral. Le fer durci forme parfois des cuirasses latéritiques.
+
+## Dégradation et protection
+• Dégradation : érosion par la pluie sur sol nu, feux de brousse, culture sur brûlis répétée, déforestation, surpâturage, orpaillage clandestin.
+• Protection : jachère, reboisement et agroforesterie, cultures en courbes de niveau, paillage, plantes de couverture, rotation des cultures, engrais organiques (fumier, compost).
+
+## Pièges à éviter
+• L'humus vient de la matière organique, pas de la roche-mère.
+• Argile (< 2 µm) : la plus fine ; elle retient l'eau mais laisse mal passer l'eau et l'air.""",
+questions=[
+(1, "Sur un profil de sol, l'horizon le plus riche en humus est :", "l'horizon A", "l'horizon B", "l'horizon C", "la roche-mère",
+ "L'horizon A, sous la litière, est sombre grâce à l'humus.", "profil-sol"),
+(1, "L'humus provient :", "de la décomposition de la matière organique par les êtres vivants du sol", "de l'altération du quartz", "de la fusion des roches", "de l'accumulation des sables",
+ "Feuilles mortes, cadavres et déjections sont transformés par les décomposeurs."),
+(1, "Parmi les particules minérales du sol, la plus fine est :", "l'argile", "le limon", "le sable", "le gravier",
+ "Argile < 2 µm ; limon de 2 à 50 µm ; sable de 50 µm à 2 mm."),
+(2, "L'horizon C d'un profil correspond :", "à la roche-mère altérée", "à la litière", "à la couche riche en humus", "à la roche-mère saine",
+ "Sous l'horizon B se trouve la roche-mère en voie d'altération (arène sur granite).", "profil-sol"),
+(2, "Une particule minérale de 0,5 mm de diamètre est :", "un sable", "une argile", "un limon", "un gravier",
+ "0,5 mm est compris entre 50 µm (0,05 mm) et 2 mm."),
+(2, "Un sol sableux est :", "très perméable et retient peu l'eau", "peu perméable et retient beaucoup l'eau", "imperméable et toujours engorgé", "riche en humus par nature",
+ "Les gros pores entre les grains de sable laissent l'eau s'écouler rapidement."),
+(2, "D'après le triangle simplifié, le sol X (8 % d'argile, 12 % de limon, 80 % de sable) est :", "sableux", "argileux", "limoneux", "équilibré",
+ "Le sable dépasse largement 50 % et l'argile est faible.", "sv2c-triangle-textures"),
+(2, "Les sols les plus répandus en Côte d'Ivoire sont :", "les sols ferrallitiques", "les sols volcaniques", "les sols calcaires", "les sols salés",
+ "Le climat chaud et humide favorise une altération poussée : la ferrallitisation."),
+(3, "Le complexe argilo-humique retient surtout :", "les cations comme Ca²⁺, K⁺ et Mg²⁺", "les nitrates NO₃⁻", "les grains de sable", "le dioxygène de l'air",
+ "Argiles et humus portent des charges négatives qui attirent les ions positifs.", "sv2c-complexe-argilo-humique"),
+(3, "Après de fortes pluies, un champ perd surtout ses nitrates parce que :", "ces anions ne sont pas retenus par le complexe argilo-humique", "ils sont fixés par le sable", "ils se transforment en humus", "ils sont retenus par les ions Ca²⁺ du complexe",
+ "Le complexe chargé négativement ne retient pratiquement pas les nitrates (anions) : ils sont lessivés."),
+(3, "La couleur rouge des sols ferrallitiques est due surtout :", "aux oxydes de fer accumulés", "à l'humus", "au quartz", "au calcaire",
+ "L'altération intense entraîne la silice et les bases ; le fer oxydé reste et colore le sol."),
+(3, "Un sol de pH 5 est :", "acide", "neutre", "basique", "salé",
+ "pH < 6,5 : sol acide. On peut le corriger par chaulage."),
+(3, "Laquelle de ces pratiques dégrade le sol ?", "les feux de brousse répétés", "la jachère", "le paillage", "l'apport de compost",
+ "Le feu détruit la matière organique et les êtres vivants du sol, et laisse le sol nu face à l'érosion."),
+(4, "Sur une parcelle en pente à Man, les pluies emportent la terre. La mesure la plus adaptée est :", "cultiver selon les courbes de niveau et couvrir le sol", "brûler les résidus de récolte", "labourer dans le sens de la pente", "supprimer les arbres de la parcelle",
+ "Billons et haies en courbes de niveau freinent le ruissellement ; une couverture végétale protège le sol."),
+(4, "Un planteur apporte du calcaire broyé sur un sol ferrallitique. Le but principal est :", "de réduire l'acidité du sol", "d'augmenter la teneur en sable", "de rendre le sol imperméable", "d'éliminer l'humus",
+ "Le chaulage remonte le pH et apporte des ions Ca²⁺ au complexe argilo-humique."),
+]),
+dict(
 nom="Les relations entre les êtres vivants dans un écosystème",
 fiche="""## L'écosystème
 • Écosystème = biotope (milieu physique : sol, eau, climat) + biocénose (ensemble des êtres vivants).
@@ -843,6 +910,7 @@ fiche="""## Géologie
 • Roches sédimentaires : transport, dépôt (granoclassement), diagenèse (compaction, cimentation). Sable → grès ; galets arrondis → poudingue ; éléments anguleux → brèche.
 • Métamorphisme : transformation à l'état solide (température, pression). Schistosité (schiste), foliation (gneiss). Calcaire → marbre ; grès → quartzite.
 • Devenir : altération en surface ; anatexie en profondeur → migmatite → granite d'anatexie. Cycle des roches.
+• Sol : horizons A (humus), B (accumulation), C (roche altérée) ; sable, limon, argile ; complexe argilo-humique ; sols ferrallitiques dominants ; protection contre l'érosion et les feux.
 
 ## Écologie et climat
 • Écosystème = biotope + biocénose. Relations intraspécifiques (sociétés, communication) et interspécifiques (prédation, parasitisme, symbiose, compétition).
@@ -874,6 +942,10 @@ questions=[
  "Les éléments arrondis donneraient un poudingue."),
 (3, "La transformation d'une argile en schiste puis en gneiss se fait :", "à l'état solide sous l'effet de la température et de la pression", "par fusion complète", "par altération en surface", "par sédimentation",
  "C'est le métamorphisme."),
+(2, "Le complexe argilo-humique du sol est formé :", "d'argiles et d'humus liés par des ions Ca²⁺", "de sables et de graviers", "de quartz et de feldspaths", "de nitrates et de phosphates",
+ "Chargé négativement, il retient les cations utiles aux plantes."),
+(3, "Pour limiter l'érosion d'un champ en pente, on recommande :", "les cultures en courbes de niveau", "les feux de brousse", "le labour dans le sens de la pente", "le maintien du sol nu",
+ "Les cultures en travers de la pente freinent le ruissellement."),
 (2, "Dans un écosystème, les champignons et bactéries du sol qui recyclent la matière morte sont :", "des décomposeurs", "des producteurs", "des consommateurs primaires", "des prédateurs",
  "Ils libèrent les sels minéraux utilisés par les plantes."),
 (2, "Quel gaz à effet de serre est surtout produit par les rizières et l'élevage ?", "le méthane", "le dioxygène", "le diazote", "l'argon",

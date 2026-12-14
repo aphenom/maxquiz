@@ -510,3 +510,59 @@ def sv2c_seve_brute():
     s.text(260, 305, "→ poussée racinaire", 11, c=ROUGE, bold=True, anchor="start")
     s.arrow(255, 300, 200, 285, c=BRUN, w=1.5, head=7)
     return s
+
+
+@schema
+def sv2c_triangle_textures():
+    s = S(460, 350)
+    A, Sb, L = (230, 55), (70, 300), (390, 300)
+
+    def P(a, l, sa):
+        return (a * A[0] + l * L[0] + sa * Sb[0], a * A[1] + l * L[1] + sa * Sb[1])
+
+    # zones
+    s.poly([A, P(.4, .6, 0), P(.4, 0, .6)], c=BRUN, w=1, fill="#E8C9A9")
+    s.poly([P(.4, 0, .6), P(0, 0, 1), P(0, .5, .5), P(.4, .1, .5)], c=BRUN, w=1, fill="#F7DE8A")
+    s.poly([P(.4, .6, 0), P(0, 1, 0), P(0, .5, .5), P(.4, .5, .1)], c=BRUN, w=1, fill="#D9ECF7")
+    s.poly([P(.4, .1, .5), P(0, .5, .5), P(.4, .5, .1)], c=BRUN, w=1, fill="#E2F4EB")
+    s.poly([A, Sb, L], c=ENCRE, w=2.5)
+    s.text(A[0], A[1] - 12, "100 % argile", 12, c=ENCRE, bold=True)
+    s.text(Sb[0] - 5, Sb[1] + 20, "100 % sable", 12, c=ENCRE, bold=True)
+    s.text(L[0] + 5, L[1] + 20, "100 % limon", 12, c=ENCRE, bold=True)
+    x, y = P(.6, .2, .2)
+    s.text(x, y + 4, "argileux", 13, c=BRUN, bold=True)
+    x, y = P(.28, .08, .64)
+    s.text(x + 14, y + 12, "sableux", 13, c=BRUN, bold=True)
+    x, y = P(.15, .73, .12)
+    s.text(x - 10, y + 16, "limoneux", 13, c=BLEU, bold=True)
+    x, y = P(.27, .365, .365)
+    s.text(x, y + 2, "équilibré", 10.5, c=VERT, bold=True)
+    x, y = P(.08, .12, .80)
+    s.circle(x, y, 5, c=ROUGE, w=2, fill=ROUGE)
+    s.text(x + 9, y + 5, "X", 13, c=ROUGE, bold=True, anchor="start")
+    s.text(230, 340, "Triangle des textures simplifié", 13, c=VERT, bold=True)
+    return s
+
+
+@schema
+def sv2c_complexe_argilo_humique():
+    s = S(460, 320)
+    s.ellipse(170, 150, 105, 62, c=BRUN, w=2.5, fill="#E8D7C2")
+    s.text(170, 140, "argile + humus", 14, c=BRUN, bold=True)
+    s.text(170, 160, "(charges négatives – – –)", 11.5, c=BRUN)
+    cations = [(170, 70, "Ca²⁺"), (270, 105, "K⁺"), (275, 200, "Mg²⁺"), (170, 233, "NH₄⁺"),
+               (65, 200, "H⁺"), (62, 105, "Na⁺")]
+    for x, y, t in cations:
+        s.circle(x, y, 19, c=ORANGE, w=2, fill="#FFF3E6")
+        s.text(x, y + 5, t, 12, c=ORANGE, bold=True)
+    s.text(345, 40, "solution du sol", 12, c=BLEU, bold=True)
+    s.arrow(292, 100, 345, 75, c=BLEU, w=1.8, head=8)
+    s.arrow(345, 85, 295, 112, c=BLEU, w=1.8, head=8)
+    s.text(345, 125, "échange", 11, c=BLEU, anchor="middle")
+    s.text(345, 140, "d'ions", 11, c=BLEU, anchor="middle")
+    s.rect(303, 218, 150, 48, c=GRIS, sw=1.5, fill="#FFFFFF", r=8)
+    s.text(378, 238, "NO₃⁻ (anions) :", 11.5, c=ROUGE, bold=True)
+    s.text(378, 256, "non retenus → lessivés", 11.5, c=ROUGE)
+    s.text(230, 288, "Les cations sont retenus puis cédés aux racines", 12, c=ENCRE)
+    s.text(230, 310, "Complexe argilo-humique (CAH)", 13, c=VERT, bold=True)
+    return s

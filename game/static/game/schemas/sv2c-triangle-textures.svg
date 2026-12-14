@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 350" width="460" height="350" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="348" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="230.0,55.0 326.0,202.0 134.0,202.0" stroke="#6E6152" stroke-width="1" fill="#E8C9A9" stroke-linejoin="round"/>
+<polygon points="134.0,202.0 70.0,300.0 230.0,300.0 166.0,202.0" stroke="#6E6152" stroke-width="1" fill="#F7DE8A" stroke-linejoin="round"/>
+<polygon points="326.0,202.0 390.0,300.0 230.0,300.0 294.0,202.0" stroke="#6E6152" stroke-width="1" fill="#D9ECF7" stroke-linejoin="round"/>
+<polygon points="166.0,202.0 230.0,300.0 294.0,202.0" stroke="#6E6152" stroke-width="1" fill="#E2F4EB" stroke-linejoin="round"/>
+<polygon points="230.0,55.0 70.0,300.0 390.0,300.0" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<text x="230.0" y="43.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">100 % argile</text>
+<text x="65.0" y="320.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">100 % sable</text>
+<text x="395.0" y="320.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">100 % limon</text>
+<text x="230.0" y="157.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">argileux</text>
+<text x="154.4" y="243.4" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">sableux</text>
+<text x="317.6" y="279.2" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">limoneux</text>
+<text x="230.0" y="235.8" font-family="DejaVu Sans" font-size="10.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">équilibré</text>
+<circle cx="121.2" cy="280.4" r="5.0" stroke="#D23B2F" stroke-width="2" fill="#D23B2F"/>
+<text x="130.2" y="285.4" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="start" font-weight="bold">X</text>
+<text x="230.0" y="340.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Triangle des textures simplifié</text>
+</svg>
