@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="40.0" y1="215.0" x2="370.0" y2="215.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="370.0,215.0 362.6,218.1 362.6,211.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="200.0" y1="245.0" x2="200.0" y2="25.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="200.0,25.0 203.1,32.4 196.9,32.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="370.0" y="235.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="end" font-weight="bold">U (V)</text>
+<text x="208.0" y="32.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start" font-weight="bold">I (mA)</text>
+<polyline points="200.0,215.0 272.0,215.0 272.0,215.0 272.7,213.1 273.4,210.5 274.2,207.7 274.9,204.8 275.6,201.6 276.3,198.3 277.0,194.9 277.8,191.5 278.5,187.9 279.2,184.2 279.9,180.5 280.6,176.7 281.4,172.9 282.1,168.9 282.8,165.0 283.5,160.9 284.2,156.8 285.0,152.7 285.7,148.5 286.4,144.3 287.1,140.1 287.8,135.8 288.6,131.4 289.3,127.0 290.0,122.6 290.7,118.2 291.4,113.7 292.2,109.2 292.9,104.6 293.6,100.0 294.3,95.4 295.0,90.8 295.8,86.1 296.5,81.4 297.2,76.7 297.9,71.9 298.6,67.1 299.4,62.3 300.1,57.5 300.8,52.6" stroke="#F2790F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<line x1="40.0" y1="215.0" x2="200.0" y2="215.0" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<line x1="272.0" y1="211.0" x2="272.0" y2="219.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="272.0" y="235.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">0,6</text>
+<text x="312.0" y="120.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="start" font-weight="bold">sens</text>
+<text x="312.0" y="136.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="start" font-weight="bold">passant</text>
+<text x="110.0" y="203.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">diode bloquée : I = 0</text>
+<text x="200.0" y="262.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">Caractéristique d'une diode (tension de seuil ≈ 0,6 V)</text>
+</svg>

@@ -757,6 +757,7 @@ fiche="""## L'élément chimique et l'atome
 
 ## Tests d'ions
 • Soude : Cu²⁺ bleu, Fe²⁺ vert, Fe³⁺ rouille. Nitrate d'argent : Cl⁻ blanc noircissant. Chlorure de baryum : SO₄²⁻ blanc. Acide : CO₃²⁻ (gaz qui trouble l'eau de chaux).
+• pH : à 25 °C, acide si pH < 7, neutre si pH = 7, basique si pH > 7 ; mesure au papier pH ou au pH-mètre ; BBT jaune / vert / bleu ; diluer rapproche le pH de 7.
 
 ## Conseils
 • Toujours écrire la formule littérale, puis convertir (g, L), puis calculer avec l'unité.
@@ -786,5 +787,9 @@ questions=[
  "n = 0,1 mol ; C = 0,1 / 0,5 = 0,2 mol/L ; Na₂SO₄ libère 2 Na⁺ : [Na⁺] = 0,4 mol/L."),
 (4, "La combustion de 0,2 mol de méthane (CH₄ + 2 O₂ → CO₂ + 2 H₂O) produit une masse d'eau de (M(H₂O) = 18 g/mol) :", "7,2 g", "3,6 g", "0,4 g", "14,4 g",
  "n(H₂O) = 2 × 0,2 = 0,4 mol ; m = 0,4 × 18 = 7,2 g."),
+(2, "Le vinaigre a un pH d'environ 3 et l'eau de Javel un pH d'environ 12. On peut dire que :", "le vinaigre est acide et l'eau de Javel basique", "le vinaigre est basique et l'eau de Javel acide", "les deux solutions sont neutres", "les deux solutions sont acides",
+ "pH < 7 : acide ; pH > 7 : basique."),
+(3, "Quelques gouttes de BBT dans une eau minérale de pH 7,0 lui donnent une teinte :", "verte", "jaune", "bleue", "rose",
+ "Le BBT est vert dans sa zone de virage, entre pH 6,0 et 7,6."),
 ]),
 ]

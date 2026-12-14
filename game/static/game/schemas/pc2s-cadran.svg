@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" font-family="DejaVu Sans">
+<rect x="1" y="1" width="418" height="258" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="30.0" y="20.0" width="360.0" height="225.0" rx="12" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<polyline points="80.1,130.0 82.8,125.5 85.6,121.1 88.6,116.8 91.8,112.7 95.1,108.6 98.5,104.6 102.1,100.8 105.8,97.1 109.6,93.5 113.6,90.1 117.7,86.8 121.8,83.6 126.1,80.6 130.5,77.8 135.0,75.1 139.6,72.6 144.2,70.2 149.0,68.0 153.8,65.9 158.7,64.0 163.6,62.3 168.7,60.8 173.7,59.5 178.8,58.3 184.0,57.3 189.1,56.5 194.3,55.8 199.5,55.4 204.8,55.1 210.0,55.0 215.2,55.1 220.5,55.4 225.7,55.8 230.9,56.5 236.0,57.3 241.2,58.3 246.3,59.5 251.3,60.8 256.4,62.3 261.3,64.0 266.2,65.9 271.0,68.0 275.8,70.2 280.4,72.6 285.0,75.1 289.5,77.8 293.9,80.6 298.2,83.6 302.3,86.8 306.4,90.1 310.4,93.5 314.2,97.1 317.9,100.8 321.5,104.6 324.9,108.6 328.2,112.7 331.4,116.8 334.4,121.1 337.2,125.5 339.9,130.0" stroke="#221A12" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<line x1="80.1" y1="130.0" x2="92.2" y2="137.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="66.2" y="126.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">0</text>
+<line x1="88.6" y1="116.8" x2="94.3" y2="120.9" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="98.5" y1="104.6" x2="108.9" y2="114.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="109.6" y1="93.5" x2="114.3" y2="98.7" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="121.8" y1="83.6" x2="130.1" y2="95.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="112.4" y="74.7" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">20</text>
+<line x1="135.0" y1="75.1" x2="138.5" y2="81.2" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="149.0" y1="68.0" x2="154.7" y2="80.8" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="163.6" y1="62.3" x2="165.8" y2="69.0" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="178.8" y1="58.3" x2="181.7" y2="72.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.5" y="46.6" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">40</text>
+<line x1="194.3" y1="55.8" x2="195.1" y2="62.8" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="210.0" y1="55.0" x2="210.0" y2="69.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="225.7" y1="55.8" x2="224.9" y2="62.8" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="241.2" y1="58.3" x2="238.3" y2="72.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="244.5" y="46.6" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">60</text>
+<line x1="256.4" y1="62.3" x2="254.2" y2="69.0" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="271.0" y1="68.0" x2="265.3" y2="80.8" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="285.0" y1="75.1" x2="281.5" y2="81.2" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="298.2" y1="83.6" x2="289.9" y2="95.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="307.6" y="74.7" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">80</text>
+<line x1="310.4" y1="93.5" x2="305.7" y2="98.7" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="321.5" y1="104.6" x2="311.1" y2="114.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="331.4" y1="116.8" x2="325.7" y2="120.9" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<line x1="339.9" y1="130.0" x2="327.8" y2="137.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="353.8" y="126.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">100</text>
+<line x1="210.0" y1="205.0" x2="180.1" y2="64.1" stroke="#D23B2F" stroke-width="3" stroke-linecap="round"/>
+<circle cx="210.0" cy="205.0" r="7.0" stroke="#221A12" stroke-width="2" fill="#221A12"/>
+<text x="345.0" y="196.0" font-family="DejaVu Sans" font-size="22" fill="#2F6FB5" text-anchor="middle" font-weight="bold">A</text>
+<text x="210.0" y="234.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">calibre : 300 mA ; échelle de 100 divisions</text>
+</svg>
