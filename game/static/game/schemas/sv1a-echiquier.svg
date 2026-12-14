@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="220.0" y="24.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Croisement Aa × Aa (A dominant, a récessif)</text>
+<text x="240.0" y="44.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">gamètes du père</text>
+<text x="70.0" y="165.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">gamètes</text>
+<text x="70.0" y="181.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">de la mère</text>
+<text x="195.0" y="64.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">A  (1/2)</text>
+<text x="124.0" y="120.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">A</text>
+<text x="285.0" y="64.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">a  (1/2)</text>
+<text x="124.0" y="210.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">a</text>
+<rect x="150.0" y="70.0" width="90.0" height="90.0" rx="0" stroke="#221A12" stroke-width="2" fill="#E2F4EB"/>
+<text x="195.0" y="115.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">AA</text>
+<text x="195.0" y="135.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">[A]</text>
+<rect x="240.0" y="70.0" width="90.0" height="90.0" rx="0" stroke="#221A12" stroke-width="2" fill="#E2F4EB"/>
+<text x="285.0" y="115.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">Aa</text>
+<text x="285.0" y="135.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">[A]</text>
+<rect x="150.0" y="160.0" width="90.0" height="90.0" rx="0" stroke="#221A12" stroke-width="2" fill="#E2F4EB"/>
+<text x="195.0" y="205.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">Aa</text>
+<text x="195.0" y="225.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">[A]</text>
+<rect x="240.0" y="160.0" width="90.0" height="90.0" rx="0" stroke="#221A12" stroke-width="2" fill="#FDE3CC"/>
+<text x="285.0" y="205.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">aa</text>
+<text x="285.0" y="225.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">[a]</text>
+<text x="220.0" y="270.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">Résultat : 3/4 [A] et 1/4 [a]</text>
+</svg>

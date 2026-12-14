@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" width="520" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="518" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<ellipse cx="420.0" cy="130.0" rx="70.0" ry="56.0" stroke="#6E6152" stroke-width="2" fill="#F7F1E6"/>
+<path d="M398,98 Q420,128 398,162 M442,98 Q420,128 442,162" stroke="#9A8F84" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420.0" y="208.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">3. centre nerveux</text>
+<text x="420.0" y="225.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">(moelle épinière)</text>
+<path d="M400,105 Q418,132 430,160" stroke="#9A8F84" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 3"/>
+<rect x="18.0" y="40.0" width="110.0" height="36.0" rx="8" stroke="#D23B2F" stroke-width="2" fill="#F8DCD9"/>
+<text x="73.0" y="63.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="middle" font-weight="bold">1. récepteur</text>
+<text x="73.0" y="94.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle">(peau)</text>
+<ellipse cx="78.0" cy="200.0" rx="60.0" ry="26.0" stroke="#F2790F" stroke-width="2" fill="#FDE3CC"/>
+<text x="78.0" y="205.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">5. effecteur</text>
+<text x="78.0" y="245.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle">(muscle)</text>
+<path d="M128,58 Q270,40 400,105" stroke="#2F6FB5" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="385.0" y1="96.0" x2="400.0" y2="105.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="400.0,105.0 390.1,103.6 394.1,96.9" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="255.0" y="32.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">2. fibre sensitive (influx sensitif)</text>
+<path d="M430,160 Q290,230 140,203" stroke="#0B9A5C" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="156.0" y1="206.0" x2="140.0" y2="203.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="140.0,203.0 149.8,200.9 148.3,208.5" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="300.0" y="250.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="middle" font-weight="bold">4. fibre motrice (influx moteur)</text>
+</svg>

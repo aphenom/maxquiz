@@ -113,6 +113,17 @@ class ContenuTests(TestCase):
             libres = Lesson.objects.filter(space__isnull=True, shared_level_name=niveau, free_preview=True)
             self.assertEqual(libres.values("shared_subject_name").distinct().count(), libres.count(), niveau)
 
+    def test_contenu_premiere(self):
+        self.assertEqual(self._contenu_complet("premiere"), {"1ère A", "1ère C", "1ère D"})
+        attendu = {"1ère A": {"Français", "Histoire-Géographie", "Mathématiques", "Physique-Chimie", "SVT"},
+                   "1ère C": {"Français", "Histoire-Géographie"}, "1ère D": {"Français", "Histoire-Géographie"}}
+        for niveau, matieres in attendu.items():
+            vues = set(Lesson.objects.filter(space__isnull=True, shared_level_name=niveau)
+                       .values_list("shared_subject_name", flat=True))
+            self.assertEqual(vues, matieres, niveau)
+            libres = Lesson.objects.filter(space__isnull=True, shared_level_name=niveau, free_preview=True)
+            self.assertEqual(libres.values("shared_subject_name").distinct().count(), libres.count(), niveau)
+
     def test_schemas_dans_les_fiches_et_les_quiz(self):
         """Les schémas cités par les fiches et les questions existent, s'affichent et s'importent."""
         import re
@@ -122,7 +133,7 @@ class ContenuTests(TestCase):
         self.assertNotIn("schemas/../x", html)                            # nom de schéma invalide : texte simple
         dossier = os.path.join(ROOT, "game", "static", "game", "schemas")
         cites = set()
-        for niveau in ("3eme", "4eme", "5eme", "6eme", "seconde", "terminale"):
+        for niveau in ("3eme", "4eme", "5eme", "6eme", "seconde", "premiere", "terminale"):
             base = os.path.join(ROOT, "contenu", niveau)
             for f, col in (("quiz.xlsx", 11), ("cours.xlsx", 4)):
                 ws = openpyxl.load_workbook(os.path.join(base, f), read_only=True).worksheets[0]

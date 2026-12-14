@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="518" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="260.0" y="22.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">Réflexe conditionnel de Pavlov</text>
+<ellipse cx="330.0" cy="100.0" rx="165.0" ry="58.0" stroke="#6E6152" stroke-width="2" fill="#F7F1E6"/>
+<text x="330.0" y="58.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle" font-style="italic">cortex cérébral</text>
+<rect x="195.0" y="80.0" width="100.0" height="40.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<text x="245.0" y="97.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">aire</text>
+<text x="245.0" y="112.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">visuelle</text>
+<rect x="370.0" y="80.0" width="110.0" height="40.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="#E2F4EB"/>
+<text x="425.0" y="97.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">aire</text>
+<text x="425.0" y="112.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">gustative</text>
+<line x1="295.0" y1="100.0" x2="368.0" y2="100.0" stroke="#D23B2F" stroke-width="3" stroke-linecap="round"/>
+<polygon points="368.0,100.0 358.8,103.9 358.8,96.1" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<text x="332.0" y="142.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle" font-weight="bold">nouvelle liaison</text>
+<circle cx="50.0" cy="70.0" r="18.0" stroke="#F2790F" stroke-width="2" fill="#FDE3CC"/>
+<text x="50.0" y="104.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">lumière</text>
+<text x="50.0" y="119.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle">(excitant</text>
+<text x="50.0" y="133.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle">conditionnel)</text>
+<line x1="72.0" y1="72.0" x2="193.0" y2="98.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="193.0,98.0 184.2,99.7 185.6,92.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="130.0" y="72.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle">œil</text>
+<rect x="240.0" y="200.0" width="130.0" height="40.0" rx="8" stroke="#6E6152" stroke-width="2" fill="#F7F1E6"/>
+<text x="305.0" y="217.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle" font-weight="bold">bulbe rachidien</text>
+<text x="305.0" y="232.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">(centre salivaire)</text>
+<line x1="420.0" y1="122.0" x2="350.0" y2="198.0" stroke="#D23B2F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="350.0,198.0 353.0,189.5 358.2,194.3" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<rect x="18.0" y="205.0" width="90.0" height="32.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FDE3CC"/>
+<text x="63.0" y="226.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">viande</text>
+<text x="63.0" y="255.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle">(excitant absolu)</text>
+<line x1="108.0" y1="221.0" x2="238.0" y2="221.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="238.0,221.0 229.7,224.5 229.7,217.5" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="173.0" y="212.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle">langue</text>
+<rect x="390.0" y="235.0" width="120.0" height="36.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="#E2F4EB"/>
+<text x="450.0" y="258.0" font-family="DejaVu Sans" font-size="11" fill="#0B9A5C" text-anchor="middle" font-weight="bold">glandes salivaires</text>
+<line x1="370.0" y1="230.0" x2="388.0" y2="245.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="388.0,245.0 379.4,242.4 383.9,237.0" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="372.0" y="272.0" font-family="DejaVu Sans" font-size="11" fill="#0B9A5C" text-anchor="middle">salive</text>
+</svg>

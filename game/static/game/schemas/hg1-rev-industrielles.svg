@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270" width="500" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="250.0" y="28.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Les deux révolutions industrielles</text>
+<rect x="14.0" y="44.0" width="230.0" height="212.0" rx="10" stroke="#2F6FB5" stroke-width="2" fill="#FFFFFF"/>
+<rect x="14.0" y="44.0" width="230.0" height="50.0" rx="10" stroke="#2F6FB5" stroke-width="2" fill="#2F6FB5"/>
+<text x="129.0" y="66.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1re révolution</text>
+<text x="129.0" y="84.0" font-family="DejaVu Sans" font-size="11" fill="#FFFFFF" text-anchor="middle">fin XVIIIe – milieu XIXe</text>
+<text x="129.0" y="128.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Angleterre d'abord</text>
+<text x="129.0" y="162.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">charbon, vapeur</text>
+<text x="129.0" y="196.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">textile, sidérurgie</text>
+<text x="129.0" y="230.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">chemin de fer</text>
+<rect x="256.0" y="44.0" width="230.0" height="212.0" rx="10" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<rect x="256.0" y="44.0" width="230.0" height="50.0" rx="10" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="371.0" y="66.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2e révolution</text>
+<text x="371.0" y="84.0" font-family="DejaVu Sans" font-size="11" fill="#FFFFFF" text-anchor="middle">fin XIXe – début XXe</text>
+<text x="371.0" y="128.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Allemagne, États-Unis</text>
+<text x="371.0" y="162.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">électricité, pétrole</text>
+<text x="371.0" y="196.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">acier, chimie, automobile</text>
+<text x="371.0" y="230.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">taylorisme, grandes firmes</text>
+</svg>

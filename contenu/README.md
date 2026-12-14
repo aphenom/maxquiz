@@ -22,6 +22,19 @@ Chaque chapitre comprend :
 Le premier chapitre de chaque matière est ouvert sans abonnement, pour faire découvrir.
 Les questions marquées d'un schéma l'affichent pendant la partie (voir « Schémas et illustrations »).
 
+## Ce qui est livré : Première (dossier `premiere/`)
+
+| Matière | Classes | Chapitres | Questions |
+| --- | --- | --- | --- |
+| Mathématiques | 1ère A | 7 chapitres + Révision | 104 |
+| Physique-Chimie | 1ère A | 16 chapitres (électricité, énergie, chimie organique, oxydoréduction) + Révision | 197 |
+| SVT | 1ère A | 7 chapitres + Révision | 89 |
+| Français | 1ère A, C et D | 16 chapitres (lecture méthodique, œuvres, langue, méthodes) + Révision | 203 |
+| Histoire-Géographie | 1ère A, C et D | 8 leçons d'histoire + 8 de géographie + Révision | 202 |
+
+La 1ère A reçoit aussi la Physique-Chimie et les SVT (migration `0040_premiere_a_sciences`).
+Restent à produire : Anglais et Philosophie (1ère A), Maths, Physique-Chimie, SVT et Anglais (1ère C et D).
+
 ## Ce qui est livré : Seconde (dossier `seconde/`)
 
 | Matière | Classes | Chapitres | Questions |
@@ -109,6 +122,10 @@ maxquiz import_cours contenu/5eme/cours.xlsx --fiches contenu/5eme/fiches
 # 6ème
 maxquiz import_questions contenu/6eme/quiz.xlsx --shared
 maxquiz import_cours contenu/6eme/cours.xlsx --fiches contenu/6eme/fiches
+
+# Première
+maxquiz import_questions contenu/premiere/quiz.xlsx --shared
+maxquiz import_cours contenu/premiere/cours.xlsx --fiches contenu/premiere/fiches
 
 # Seconde
 maxquiz import_questions contenu/seconde/quiz.xlsx --shared

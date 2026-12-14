@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" width="500" height="330" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="328" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="250.0" y="24.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">L'administration coloniale française (AOF)</text>
+<rect x="110.0" y="40.0" width="280.0" height="28.0" rx="6" stroke="#D23B2F" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="59.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">Ministre des Colonies (Paris)</text>
+<line x1="250.0" y1="68.0" x2="250.0" y2="80.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,80.0 247.7,74.5 252.3,74.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="80.0" width="280.0" height="28.0" rx="6" stroke="#D23B2F" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="99.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">Gouverneur général de l'AOF (Dakar)</text>
+<line x1="250.0" y1="108.0" x2="250.0" y2="120.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,120.0 247.7,114.5 252.3,114.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="120.0" width="280.0" height="28.0" rx="6" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="139.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Lieutenant-gouverneur (une colonie)</text>
+<line x1="250.0" y1="148.0" x2="250.0" y2="160.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,160.0 247.7,154.5 252.3,154.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="160.0" width="280.0" height="28.0" rx="6" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="179.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Commandant de cercle</text>
+<line x1="250.0" y1="188.0" x2="250.0" y2="200.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,200.0 247.7,194.5 252.3,194.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="200.0" width="280.0" height="28.0" rx="6" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="219.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Chef de subdivision</text>
+<line x1="250.0" y1="228.0" x2="250.0" y2="240.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,240.0 247.7,234.5 252.3,234.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="240.0" width="280.0" height="28.0" rx="6" stroke="#0B9A5C" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="259.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Chef de canton</text>
+<line x1="250.0" y1="268.0" x2="250.0" y2="280.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="250.0,280.0 247.7,274.5 252.3,274.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="110.0" y="280.0" width="280.0" height="28.0" rx="6" stroke="#0B9A5C" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="299.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Chef de village</text>
+<text x="400.0" y="66.0" font-family="DejaVu Sans" font-size="10.5" fill="#D23B2F" text-anchor="start" font-style="italic">Européens</text>
+<text x="400.0" y="300.0" font-family="DejaVu Sans" font-size="10.5" fill="#0B9A5C" text-anchor="start" font-style="italic">Africains</text>
+<text x="400.0" y="314.0" font-family="DejaVu Sans" font-size="10.5" fill="#0B9A5C" text-anchor="start" font-style="italic">(auxiliaires)</text>
+</svg>

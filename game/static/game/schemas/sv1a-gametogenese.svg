@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 312" width="540" height="312" font-family="DejaVu Sans">
+<rect x="1" y="1" width="538" height="310" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="140.0" y="24.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Spermatogenèse (testicule)</text>
+<text x="400.0" y="24.0" font-family="DejaVu Sans" font-size="14" fill="#D23B2F" text-anchor="middle" font-weight="bold">Ovogenèse (ovaire)</text>
+<text x="270.0" y="62.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">multiplication</text>
+<text x="270.0" y="122.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">accroissement</text>
+<text x="270.0" y="192.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">maturation</text>
+<text x="270.0" y="208.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">(méiose)</text>
+<text x="270.0" y="250.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">différenciation</text>
+<text x="270.0" y="264.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle" font-style="italic">(mâle seulement)</text>
+<circle cx="140.0" cy="60.0" r="15.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<text x="140.0" y="92.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="middle">spermatogonie (2n)</text>
+<line x1="140.0" y1="96.0" x2="140.0" y2="108.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="140.0,108.0 137.7,102.5 142.3,102.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="140.0" cy="128.0" r="20.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<text x="140.0" y="163.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="middle">spermatocyte I (2n)</text>
+<line x1="140.0" y1="167.0" x2="80.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="80.0,190.0 84.3,185.8 86.0,190.2" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="80.0" cy="200.0" r="9.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<circle cx="80.0" cy="248.0" r="5.0" stroke="#2F6FB5" stroke-width="1.5" fill="#2F6FB5"/>
+<path d="M80,253 q-6,10 0,18 q6,8 0,16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="80.0" y1="211.0" x2="80.0" y2="240.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<polygon points="80.0,240.0 78.1,235.4 81.9,235.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<line x1="140.0" y1="167.0" x2="120.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="120.0,190.0 121.9,184.3 125.4,187.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="120.0" cy="200.0" r="9.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<circle cx="120.0" cy="248.0" r="5.0" stroke="#2F6FB5" stroke-width="1.5" fill="#2F6FB5"/>
+<path d="M120,253 q-6,10 0,18 q6,8 0,16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="120.0" y1="211.0" x2="120.0" y2="240.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<polygon points="120.0,240.0 118.1,235.4 121.9,235.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<line x1="140.0" y1="167.0" x2="160.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="160.0,190.0 154.6,187.4 158.1,184.3" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="160.0" cy="200.0" r="9.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<circle cx="160.0" cy="248.0" r="5.0" stroke="#2F6FB5" stroke-width="1.5" fill="#2F6FB5"/>
+<path d="M160,253 q-6,10 0,18 q6,8 0,16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="160.0" y1="211.0" x2="160.0" y2="240.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<polygon points="160.0,240.0 158.1,235.4 161.9,235.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<line x1="140.0" y1="167.0" x2="200.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="200.0,190.0 194.0,190.2 195.7,185.8" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="200.0" cy="200.0" r="9.0" stroke="#2F6FB5" stroke-width="2" fill="#DCE8F6"/>
+<circle cx="200.0" cy="248.0" r="5.0" stroke="#2F6FB5" stroke-width="1.5" fill="#2F6FB5"/>
+<path d="M200,253 q-6,10 0,18 q6,8 0,16" stroke="#2F6FB5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="200.0" y1="211.0" x2="200.0" y2="240.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<polygon points="200.0,240.0 198.1,235.4 201.9,235.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="140.0" y="228.0" font-family="DejaVu Sans" font-size="11" fill="#2F6FB5" text-anchor="middle">spermatides (n)</text>
+<text x="140.0" y="302.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">4 spermatozoïdes (n)</text>
+<circle cx="400.0" cy="60.0" r="15.0" stroke="#D23B2F" stroke-width="2" fill="#F8DCD9"/>
+<text x="400.0" y="92.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle">ovogonie (2n)</text>
+<line x1="400.0" y1="96.0" x2="400.0" y2="106.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="400.0,106.0 397.7,100.5 402.3,100.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="400.0" cy="130.0" r="24.0" stroke="#D23B2F" stroke-width="2" fill="#F8DCD9"/>
+<text x="400.0" y="168.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle">ovocyte I (2n)</text>
+<line x1="400.0" y1="172.0" x2="380.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="380.0,190.0 382.5,184.6 385.7,188.0" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<line x1="400.0" y1="172.0" x2="470.0" y2="190.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="470.0,190.0 464.1,190.9 465.2,186.4" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<circle cx="375.0" cy="210.0" r="20.0" stroke="#D23B2F" stroke-width="2" fill="#F8DCD9"/>
+<circle cx="475.0" cy="198.0" r="6.0" stroke="#D23B2F" stroke-width="1.5" fill="#F8DCD9"/>
+<text x="490.0" y="216.0" font-family="DejaVu Sans" font-size="10" fill="#D23B2F" text-anchor="middle">globule polaire</text>
+<text x="375.0" y="244.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle">ovocyte II (n)</text>
+<line x1="375.0" y1="250.0" x2="375.0" y2="262.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="375.0,262.0 372.7,256.5 377.3,256.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="375.0" y="278.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">ovule (n) : 1 seul gamète</text>
+<text x="375.0" y="294.0" font-family="DejaVu Sans" font-size="10" fill="#D23B2F" text-anchor="middle">(division II achevée à la fécondation)</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="40.0,240.0 400.0,240.0 400.0,90.0" stroke="#221A12" stroke-width="2" fill="#EFE6D6" stroke-linejoin="round"/>
+<polygon points="150.8,193.8 206.2,170.8 190.8,133.8 135.4,156.9" stroke="#221A12" stroke-width="2" fill="#BFD9F2" stroke-linejoin="round"/>
+<line x1="170.8" y1="163.8" x2="267.7" y2="123.5" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5,4"/>
+<line x1="170.8" y1="163.8" x2="228.4" y2="88.4" stroke="#F2790F" stroke-width="3" stroke-linecap="round"/>
+<polygon points="228.4,88.4 225.9,98.0 219.8,93.3" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="236.4" y="86.4" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="start" font-weight="bold">F</text>
+<path d="M202.2,150.8 A34,34 0 0,0 191.4,136.8" stroke="#0B9A5C" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="208.0" y="140.2" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">α</text>
+<line x1="170.8" y1="163.8" x2="170.8" y2="233.8" stroke="#D23B2F" stroke-width="3" stroke-linecap="round"/>
+<polygon points="170.8,233.8 166.9,224.6 174.7,224.6" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<text x="180.8" y="233.8" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="start" font-weight="bold">P</text>
+<circle cx="95.4" cy="216.9" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="91.4" y="206.9" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="344.6" cy="113.1" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="340.6" y="103.1" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<line x1="103.8" y1="237.2" x2="353.1" y2="133.4" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="353.1,133.4 346.1,140.5 343.1,133.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="285.0" y="205.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-style="italic">déplacement AB</text>
+<line x1="95.4" y1="216.9" x2="412.0" y2="216.9" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,3"/>
+<line x1="344.6" y1="113.1" x2="412.0" y2="113.1" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3,3"/>
+<line x1="412.0" y1="216.9" x2="412.0" y2="113.1" stroke="#6E6152" stroke-width="1.2" stroke-linecap="round"/>
+<polygon points="412.0,113.1 414.3,118.6 409.7,118.6" stroke="#6E6152" stroke-width="1" fill="#6E6152" stroke-linejoin="round"/>
+<text x="420.0" y="170.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="start" font-weight="bold">h</text>
+<text x="30.0" y="36.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="start" font-weight="bold">W(F) = F × AB × cos α</text>
+<text x="30.0" y="60.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="start">W(P) = − m × g × h (le solide monte)</text>
+</svg>

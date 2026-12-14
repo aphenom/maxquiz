@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="358" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="84.9,310.5 111.4,298.3 145.8,285.7 167.3,280.2 191.2,278.1 233.2,273.5 244.1,275.2 264.7,278.6 278.1,279.4 273.1,258.4 266.8,231.1 275.2,199.6 284.4,161.8 292.0,149.2 296.2,119.8 287.8,90.4 266.8,77.8 247.9,75.7 220.6,88.3 201.7,84.1 170.2,56.8 140.8,48.4 117.7,61.0 94.6,56.8 79.9,54.7 63.1,65.2 56.8,94.6 69.4,124.0 56.8,149.2 46.3,174.4 52.6,195.4 75.7,220.6 88.3,247.9 82.0,287.8" stroke="#6E6152" stroke-width="2" fill="#F7F1E6" stroke-linejoin="round"/>
+<ellipse cx="174.4" cy="193.3" rx="10.0" ry="14.0" stroke="#2F6FB5" stroke-width="1.5" fill="#BFDDF5"/>
+<text x="160.4" y="189.3" font-family="DejaVu Sans" font-size="10.5" fill="#2F6FB5" text-anchor="end" font-weight="bold">Kossou</text>
+<text x="160.4" y="202.3" font-family="DejaVu Sans" font-size="10" fill="#2F6FB5" text-anchor="end">(AVB)</text>
+<circle cx="232.4" cy="269.7" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="238.4" y="264.7" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="start">Abidjan</text>
+<circle cx="122.3" cy="294.1" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="128.3" y="289.1" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="start">San-Pédro</text>
+<circle cx="179.4" cy="207.2" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="185.4" y="202.2" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="start">Yamoussoukro</text>
+<circle cx="189.9" cy="170.6" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="195.9" y="165.6" font-family="DejaVu Sans" font-size="11" fill="#221A12" text-anchor="start">Bouaké</text>
+<text x="128.3" y="304.1" font-family="DejaVu Sans" font-size="10" fill="#F2790F" text-anchor="start" font-weight="bold">port (ARSO)</text>
+<text x="238.4" y="250.7" font-family="DejaVu Sans" font-size="10" fill="#F2790F" text-anchor="start" font-weight="bold">port (1951)</text>
+<text x="173.4" y="221.2" font-family="DejaVu Sans" font-size="10" fill="#D23B2F" text-anchor="middle" font-weight="bold">capitale politique (1983)</text>
+<text x="94.6" y="258.4" font-family="DejaVu Sans" font-size="11" fill="#0B9A5C" text-anchor="middle" font-weight="bold" font-style="italic">Sud-Ouest</text>
+<text x="174.4" y="327.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-style="italic">Océan Atlantique</text>
+<text x="200.0" y="22.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">Quelques grandes réalisations d'aménagement</text>
+</svg>

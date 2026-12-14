@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 260" width="610" height="260" font-family="DejaVu Sans">
+<rect x="1" y="1" width="608" height="258" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="10.0" y="12.0" width="190.0" height="200.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="none"/>
+<text x="105.0" y="40.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Focalisation zéro</text>
+<text x="105.0" y="72.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-style="italic">narrateur omniscient</text>
+<text x="105.0" y="110.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">il sait TOUT :</text>
+<text x="105.0" y="130.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">pensées, passé, avenir</text>
+<rect x="18.0" y="160.0" width="174.0" height="32.0" rx="6" stroke="#2F6FB5" stroke-width="1.5" fill="none"/>
+<text x="105.0" y="181.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">narrateur en sait plus</text>
+<rect x="208.0" y="12.0" width="190.0" height="200.0" rx="8" stroke="#F2790F" stroke-width="2" fill="none"/>
+<text x="303.0" y="40.0" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">Focalisation interne</text>
+<text x="303.0" y="72.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-style="italic">à travers un personnage</text>
+<text x="303.0" y="110.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">seulement ce que</text>
+<text x="303.0" y="130.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">CE personnage perçoit</text>
+<rect x="216.0" y="160.0" width="174.0" height="32.0" rx="6" stroke="#F2790F" stroke-width="1.5" fill="none"/>
+<text x="303.0" y="181.0" font-family="DejaVu Sans" font-size="12" fill="#F2790F" text-anchor="middle" font-weight="bold">narrateur en sait autant</text>
+<rect x="406.0" y="12.0" width="190.0" height="200.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="none"/>
+<text x="501.0" y="40.0" font-family="DejaVu Sans" font-size="14" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Focalisation externe</text>
+<text x="501.0" y="72.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-style="italic">comme une caméra</text>
+<text x="501.0" y="110.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">gestes et paroles</text>
+<text x="501.0" y="130.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">visibles, sans pensées</text>
+<rect x="414.0" y="160.0" width="174.0" height="32.0" rx="6" stroke="#0B9A5C" stroke-width="1.5" fill="none"/>
+<text x="501.0" y="181.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">narrateur en sait moins</text>
+<text x="305.0" y="245.0" font-family="DejaVu Sans" font-size="13" fill="#9A8F84" text-anchor="middle" font-style="italic">Question à se poser : qui voit ? que sait le narrateur ?</text>
+</svg>

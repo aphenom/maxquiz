@@ -21,7 +21,7 @@ LYCEE_CD = ["Mathématiques", "Physique-Chimie", "SVT", "Français", "Anglais", 
 CLASSES = [
     ("6ème", COLLEGE), ("5ème", COLLEGE), ("4ème", COLLEGE), ("3ème", COLLEGE),
     ("2nde A", LYCEE_A + ["Physique-Chimie", "SVT"]), ("2nde C", LYCEE_CD),
-    ("1ère A", LYCEE_A + ["Philosophie"]), ("1ère C", LYCEE_CD), ("1ère D", LYCEE_CD),
+    ("1ère A", LYCEE_A + ["Philosophie", "Physique-Chimie", "SVT"]), ("1ère C", LYCEE_CD), ("1ère D", LYCEE_CD),
     ("Tle A", LYCEE_A + ["Philosophie"]), ("Tle C", LYCEE_CD + ["Philosophie"]),
     ("Tle D", LYCEE_CD + ["Philosophie"]),
 ]

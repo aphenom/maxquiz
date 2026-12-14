@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 440" width="540" height="440" font-family="DejaVu Sans">
+<rect x="1" y="1" width="538" height="438" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="105.4" y1="40.0" x2="105.4" y2="400.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="105.4" y="420.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle">J1</text>
+<line x1="197.5" y1="40.0" x2="197.5" y2="400.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="197.5" y="420.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle">J7</text>
+<line x1="305.0" y1="40.0" x2="305.0" y2="400.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="305.0" y="420.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle">J14</text>
+<line x1="412.5" y1="40.0" x2="412.5" y2="400.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="412.5" y="420.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle">J21</text>
+<line x1="520.0" y1="40.0" x2="520.0" y2="400.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="520.0" y="420.0" font-family="DejaVu Sans" font-size="11" fill="#9A8F84" text-anchor="middle">J28</text>
+<line x1="305.0" y1="40.0" x2="305.0" y2="400.0" stroke="#D23B2F" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<text x="305.0" y="434.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="middle" font-weight="bold">ovulation</text>
+<text x="45.0" y="70.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">FSH</text>
+<text x="45.0" y="86.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">LH</text>
+<line x1="90.0" y1="120.0" x2="520.0" y2="120.0" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<path d="M105.35714285714286,100 Q166.78571428571428,88 228.21428571428572,98 L281.9642857142857,96 L305.0,70 L328.0357142857143,98 Q427.85714285714283,108 520.0,100" stroke="#2F6FB5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M105.35714285714286,105 L281.9642857142857,102 L305.0,35 L328.0357142857143,100 Q427.85714285714283,104 520.0,108" stroke="#D23B2F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="343.4" y="48.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="start">pic de LH</text>
+<text x="45.0" y="165.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle" font-weight="bold">ovaire</text>
+<circle cx="136.1" cy="160.0" r="6.0" stroke="#6E6152" stroke-width="1.5" fill="#F7F1E6"/>
+<circle cx="197.5" cy="160.0" r="9.0" stroke="#6E6152" stroke-width="1.5" fill="#F7F1E6"/>
+<circle cx="258.9" cy="160.0" r="13.0" stroke="#6E6152" stroke-width="1.5" fill="#F7F1E6"/>
+<circle cx="305.0" cy="160.0" r="14.0" stroke="#6E6152" stroke-width="1.5" fill="#F7F1E6" stroke-dasharray="3 2"/>
+<circle cx="319.0" cy="148.0" r="4.0" stroke="#D23B2F" stroke-width="1" fill="#D23B2F"/>
+<circle cx="381.8" cy="160.0" r="13.0" stroke="#F2790F" stroke-width="1.5" fill="#FFE7A8"/>
+<circle cx="458.6" cy="160.0" r="11.0" stroke="#F2790F" stroke-width="1.5" fill="#FFE7A8"/>
+<circle cx="509.2" cy="160.0" r="6.0" stroke="#9A8F84" stroke-width="1.5" fill="#EEEEEE"/>
+<text x="197.5" y="190.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle" font-weight="bold">phase folliculaire</text>
+<text x="412.5" y="190.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle" font-weight="bold">phase lutéale (corps jaune)</text>
+<text x="45.0" y="232.0" font-family="DejaVu Sans" font-size="11" fill="#0B9A5C" text-anchor="middle" font-weight="bold">œstradiol</text>
+<text x="45.0" y="248.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle" font-weight="bold">progest.</text>
+<line x1="90.0" y1="290.0" x2="520.0" y2="290.0" stroke="#221A12" stroke-width="1" stroke-linecap="round"/>
+<path d="M105.35714285714286,280 Q228.21428571428572,276 289.6428571428571,215 L320.3571428571429,265 Q412.5,235 489.2857142857143,270 L520.0,280" stroke="#0B9A5C" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M105.35714285714286,285 L305.0,283 Q412.5,210 504.64285714285717,280 L520.0,285" stroke="#F2790F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="45.0" y="360.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="middle" font-weight="bold">utérus</text>
+<path d="M105.35714285714286,390 L105.35714285714286,365 L166.78571428571428,382 Q305.0,360 412.5,332 L504.64285714285717,332 L520.0,365 L520.0,390 Z" stroke="#D23B2F" stroke-width="1.5" fill="#F8DCD9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="136.1" y="356.0" font-family="DejaVu Sans" font-size="10" fill="#D23B2F" text-anchor="middle" font-weight="bold">règles</text>
+<text x="458.6" y="324.0" font-family="DejaVu Sans" font-size="10" fill="#D23B2F" text-anchor="middle" font-weight="bold">dentelle utérine</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="398" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="40.0" y="10.0" width="420.0" height="60.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="none"/>
+<text x="250.0" y="35.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">1. Situation du texte</text>
+<text x="250.0" y="56.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">auteur, œuvre, place de l'extrait</text>
+<line x1="250.0" y1="70.0" x2="250.0" y2="88.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="250.0,88.0 247.3,81.6 252.7,81.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="88.0" width="420.0" height="60.0" rx="8" stroke="#0B9A5C" stroke-width="2" fill="none"/>
+<text x="250.0" y="113.0" font-family="DejaVu Sans" font-size="15" fill="#0B9A5C" text-anchor="middle" font-weight="bold">2. Lecture expressive</text>
+<text x="250.0" y="134.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">lire à haute voix, ton juste</text>
+<line x1="250.0" y1="148.0" x2="250.0" y2="166.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="250.0,166.0 247.3,159.6 252.7,159.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="166.0" width="420.0" height="60.0" rx="8" stroke="#F2790F" stroke-width="2" fill="none"/>
+<text x="250.0" y="191.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">3. Hypothèse générale</text>
+<text x="250.0" y="212.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">thème + genre/type + tonalité</text>
+<line x1="250.0" y1="226.0" x2="250.0" y2="244.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="250.0,244.0 247.3,237.6 252.7,237.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="244.0" width="420.0" height="60.0" rx="8" stroke="#D23B2F" stroke-width="2" fill="none"/>
+<text x="250.0" y="269.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">4. Vérification par axes</text>
+<text x="250.0" y="290.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">entrées → repérages → analyses → interprétations</text>
+<line x1="250.0" y1="304.0" x2="250.0" y2="322.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="250.0,322.0 247.3,315.6 252.7,315.6" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="40.0" y="322.0" width="420.0" height="60.0" rx="8" stroke="#6E6152" stroke-width="2" fill="none"/>
+<text x="250.0" y="347.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">5. Bilan final</text>
+<text x="250.0" y="368.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">hypothèse confirmée ou nuancée + jugement</text>
+</svg>

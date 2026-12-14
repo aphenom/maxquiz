@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 290" width="520" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="518" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="10.0" y="10.0" width="240.0" height="270.0" rx="8" stroke="#2F6FB5" stroke-width="2" fill="none"/>
+<text x="130.0" y="36.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Plan explicatif</text>
+<text x="130.0" y="58.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle" font-style="italic">expliquez, justifiez, montrez</text>
+<rect x="30.0" y="80.0" width="200.0" height="44.0" rx="6" stroke="#2F6FB5" stroke-width="1.5" fill="none"/>
+<text x="130.0" y="107.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">Partie 1 : 1er aspect</text>
+<rect x="30.0" y="142.0" width="200.0" height="44.0" rx="6" stroke="#2F6FB5" stroke-width="1.5" fill="none"/>
+<text x="130.0" y="169.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">Partie 2 : 2e aspect</text>
+<rect x="30.0" y="204.0" width="200.0" height="44.0" rx="6" stroke="#2F6FB5" stroke-width="1.5" fill="none"/>
+<text x="130.0" y="231.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">(Partie 3 : 3e aspect)</text>
+<rect x="270.0" y="10.0" width="240.0" height="270.0" rx="8" stroke="#F2790F" stroke-width="2" fill="none"/>
+<text x="390.0" y="36.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">Plan dialectique</text>
+<text x="390.0" y="58.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle" font-style="italic">discutez, appréciez…</text>
+<rect x="290.0" y="80.0" width="200.0" height="44.0" rx="6" stroke="#0B9A5C" stroke-width="1.5" fill="none"/>
+<text x="390.0" y="107.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">Thèse (oui, car…)</text>
+<line x1="390.0" y1="124.0" x2="390.0" y2="140.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="390.0,140.0 387.7,134.5 392.3,134.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<text x="390.0" y="153.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle" font-style="italic">transition</text>
+<line x1="390.0" y1="160.0" x2="390.0" y2="176.0" stroke="#9A8F84" stroke-width="2" stroke-linecap="round"/>
+<polygon points="390.0,176.0 387.7,170.5 392.3,170.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84" stroke-linejoin="round"/>
+<rect x="290.0" y="178.0" width="200.0" height="44.0" rx="6" stroke="#D23B2F" stroke-width="1.5" fill="none"/>
+<text x="390.0" y="205.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">Antithèse (mais…)</text>
+<text x="390.0" y="254.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">→ conclusion : bilan + avis</text>
+</svg>

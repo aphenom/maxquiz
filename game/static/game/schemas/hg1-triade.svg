@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="240.0" y="24.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">La Triade, cœur de la mondialisation</text>
+<line x1="100.0" y1="100.0" x2="380.0" y2="100.0" stroke="#F2790F" stroke-width="5" stroke-linecap="round"/>
+<line x1="100.0" y1="100.0" x2="240.0" y2="230.0" stroke="#F2790F" stroke-width="5" stroke-linecap="round"/>
+<line x1="380.0" y1="100.0" x2="240.0" y2="230.0" stroke="#F2790F" stroke-width="5" stroke-linecap="round"/>
+<circle cx="100.0" cy="100.0" r="44.0" stroke="#2F6FB5" stroke-width="2.5" fill="#E8F1FB"/>
+<text x="100.0" y="98.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Amérique</text>
+<text x="100.0" y="114.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">du Nord</text>
+<circle cx="380.0" cy="100.0" r="44.0" stroke="#2F6FB5" stroke-width="2.5" fill="#E8F1FB"/>
+<text x="380.0" y="98.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Union</text>
+<text x="380.0" y="114.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">européenne</text>
+<circle cx="240.0" cy="230.0" r="44.0" stroke="#2F6FB5" stroke-width="2.5" fill="#E8F1FB"/>
+<text x="240.0" y="228.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">Asie</text>
+<text x="240.0" y="244.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="middle" font-weight="bold">orientale</text>
+<text x="240.0" y="74.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">flux de marchandises,</text>
+<text x="240.0" y="88.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle">capitaux, informations</text>
+<text x="36.0" y="220.0" font-family="DejaVu Sans" font-size="11" fill="#D23B2F" text-anchor="start" font-weight="bold">Afrique :</text>
+<text x="36.0" y="236.0" font-family="DejaVu Sans" font-size="10.5" fill="#D23B2F" text-anchor="start">faible part</text>
+<text x="36.0" y="250.0" font-family="DejaVu Sans" font-size="10.5" fill="#D23B2F" text-anchor="start">des échanges</text>
+</svg>

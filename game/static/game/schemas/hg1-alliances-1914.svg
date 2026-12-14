@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 230" width="500" height="230" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="228" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="250.0" y="26.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Les deux blocs d'alliances en 1914</text>
+<rect x="20.0" y="44.0" width="210.0" height="150.0" rx="10" stroke="#D23B2F" stroke-width="2.5" fill="#FFFFFF"/>
+<text x="125.0" y="70.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="middle" font-weight="bold">TRIPLE ALLIANCE</text>
+<text x="125.0" y="88.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">(Triplice, 1882)</text>
+<text x="125.0" y="120.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">Allemagne</text>
+<text x="125.0" y="144.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">Autriche-Hongrie</text>
+<text x="125.0" y="168.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">Italie*</text>
+<rect x="270.0" y="44.0" width="210.0" height="150.0" rx="10" stroke="#2F6FB5" stroke-width="2.5" fill="#FFFFFF"/>
+<text x="375.0" y="70.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="middle" font-weight="bold">TRIPLE ENTENTE</text>
+<text x="375.0" y="88.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">(1907)</text>
+<text x="375.0" y="120.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">France</text>
+<text x="375.0" y="144.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">Royaume-Uni</text>
+<text x="375.0" y="168.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle">Russie</text>
+<text x="250.0" y="122.0" font-family="DejaVu Sans" font-size="22" fill="#221A12" text-anchor="middle">⟷</text>
+<text x="250.0" y="216.0" font-family="DejaVu Sans" font-size="10.5" fill="#6E6152" text-anchor="middle" font-style="italic">* L'Italie reste neutre en 1914 puis rejoint l'Entente en 1915.</text>
+</svg>

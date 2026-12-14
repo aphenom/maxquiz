@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" width="500" height="330" font-family="DejaVu Sans">
+<rect x="1" y="1" width="498" height="328" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="42.0" y="170.0" width="146.0" height="118.0" rx="0" stroke="none" stroke-width="0" fill="#ECECEC"/>
+<polyline points="40.0,140.0 40.0,290.0 190.0,290.0 190.0,140.0" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<rect x="312.0" y="170.0" width="146.0" height="118.0" rx="0" stroke="none" stroke-width="0" fill="#BFD9F2"/>
+<polyline points="310.0,140.0 310.0,290.0 460.0,290.0 460.0,140.0" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<path d="M150,215 L150,124 L350,124 L350,215" stroke="#D9C9A0" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,215 L150,124 L350,124 L350,215" stroke="#6E6152" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250.0" y="111.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle" font-weight="bold">pont salin (K⁺ ; NO₃⁻)</text>
+<rect x="95.0" y="100.0" width="16.0" height="150.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#9A9A9A"/>
+<rect x="389.0" y="100.0" width="16.0" height="150.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#C8743A"/>
+<polyline points="103.0,100.0 103.0,50.0 234.0,50.0" stroke="#221A12" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<polyline points="266.0,50.0 397.0,50.0 397.0,100.0" stroke="#221A12" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="234.0" y="42.0" width="32.0" height="16.0" rx="0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="250.0" y="84.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">résistor R</text>
+<line x1="130.0" y1="36.0" x2="190.0" y2="36.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="190.0,36.0 182.6,39.1 182.6,32.9" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="160.0" y="28.0" font-family="DejaVu Sans" font-size="11" fill="#F2790F" text-anchor="middle" font-weight="bold">électrons</text>
+<line x1="370.0" y1="36.0" x2="310.0" y2="36.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round"/>
+<polygon points="310.0,36.0 317.4,32.9 317.4,39.1" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="340.0" y="28.0" font-family="DejaVu Sans" font-size="11" fill="#0B9A5C" text-anchor="middle" font-weight="bold">courant I</text>
+<text x="115.0" y="274.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Zn²⁺ + SO₄²⁻</text>
+<text x="385.0" y="274.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Cu²⁺ + SO₄²⁻</text>
+<text x="115.0" y="312.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">zinc : pôle −</text>
+<text x="385.0" y="312.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">cuivre : pôle +</text>
+</svg>

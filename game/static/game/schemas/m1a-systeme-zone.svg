@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" width="400" height="340" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="338" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="30.0" y1="320.0" x2="30.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="60.0" y1="320.0" x2="60.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="90.0" y1="320.0" x2="90.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="120.0" y1="320.0" x2="120.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.0" y1="320.0" x2="150.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="180.0" y1="320.0" x2="180.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="210.0" y1="320.0" x2="210.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="240.0" y1="320.0" x2="240.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.0" y1="320.0" x2="270.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="300.0" y1="320.0" x2="300.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="330.0" y1="320.0" x2="330.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="320.0" x2="330.0" y2="320.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="290.0" x2="330.0" y2="290.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="260.0" x2="330.0" y2="260.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="230.0" x2="330.0" y2="230.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="200.0" x2="330.0" y2="200.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="170.0" x2="330.0" y2="170.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="140.0" x2="330.0" y2="140.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="110.0" x2="330.0" y2="110.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="80.0" x2="330.0" y2="80.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="50.0" x2="330.0" y2="50.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="20.0" x2="330.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.0" y1="290.0" x2="344.0" y2="290.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="344.0,290.0 336.6,293.1 336.6,286.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="60.0" y1="328.0" x2="60.0" y2="6.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60.0,6.0 63.1,13.4 56.9,13.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="51.0" y="306.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">O</text>
+<text x="90.0" y="306.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<text x="50.0" y="264.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<polygon points="60.0,290.0 150.0,290.0 120.0,200.0 60.0,170.0" stroke="#0B9A5C" stroke-width="1" fill="#CFEBDD" stroke-linejoin="round"/>
+<line x1="45.0" y1="162.5" x2="330.0" y2="305.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="63.0" y1="29.0" x2="156.0" y2="308.0" stroke="#2F6FB5" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="120.0" cy="200.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="128.0" y="194.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start" font-weight="bold">(2 ; 3)</text>
+<text x="330.0" y="263.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="end" font-weight="bold">x + 2y = 8</text>
+<text x="78.0" y="35.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">3x + y = 9</text>
+<text x="93.0" y="251.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">zone</text>
+<text x="93.0" y="272.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="middle" font-weight="bold">solution</text>
+</svg>

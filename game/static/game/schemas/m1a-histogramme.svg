@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" width="420" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="418" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="60.0" y1="220.0" x2="380.0" y2="220.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="224.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">0</text>
+<line x1="60.0" y1="180.0" x2="380.0" y2="180.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="184.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">2</text>
+<line x1="60.0" y1="140.0" x2="380.0" y2="140.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="144.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">4</text>
+<line x1="60.0" y1="100.0" x2="380.0" y2="100.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="104.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">6</text>
+<line x1="60.0" y1="60.0" x2="380.0" y2="60.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<text x="52.0" y="64.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">8</text>
+<rect x="60.0" y="140.0" width="80.0" height="80.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#FDE3CC"/>
+<rect x="140.0" y="60.0" width="80.0" height="160.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#F9C08F"/>
+<rect x="220.0" y="100.0" width="80.0" height="120.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#FDE3CC"/>
+<rect x="300.0" y="180.0" width="80.0" height="40.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#FDE3CC"/>
+<text x="60.0" y="237.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">0</text>
+<text x="140.0" y="237.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">10</text>
+<text x="220.0" y="237.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">20</text>
+<text x="300.0" y="237.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">30</text>
+<text x="380.0" y="237.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">40</text>
+<line x1="60.0" y1="220.0" x2="402.0" y2="220.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="402.0,220.0 394.6,223.1 394.6,216.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="60.0" y1="220.0" x2="60.0" y2="28.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60.0,28.0 63.1,35.4 56.9,35.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="66.0" y="22.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">effectif</text>
+<text x="410.0" y="258.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="end">durée du trajet (min)</text>
+</svg>
