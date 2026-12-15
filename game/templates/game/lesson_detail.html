@@ -23,14 +23,14 @@
   {% if lesson.video_id %}<div style="margin-top:12px">{% include "game/_yt.html" with vid=lesson.video_id title=lesson.title %}</div>{% endif %}
   {% if lesson.summary %}<div class="card fiche" style="margin-top:12px">{{ lesson.summary|fiche }}</div>{% endif %}
   {% if lesson.has_pdf %}
-  <div class="card" style="margin-top:12px">
+  <div class="card" data-tuto="pdf" style="margin-top:12px">
     <p style="margin:0 0 8px;font-weight:700">Fiche de cours{% if page %} · voir page {{ page }}{% endif %}</p>
     <iframe src="{% url 'lesson_pdf' space.slug lesson.id %}{% if page %}#page={{ page }}{% endif %}" title="Fiche PDF : {{ lesson.title }}"
             style="width:100%;height:60vh;border:1px solid var(--sable);border-radius:10px;background:#fff" loading="lazy"></iframe>
     <a class="btn encre" href="{% url 'lesson_pdf' space.slug lesson.id %}" target="_blank" rel="noopener" style="margin-top:8px">Ouvrir le PDF</a>
   </div>
   {% endif %}
-  <details class="card" style="margin-top:12px">
+  <details class="card" data-tuto="signaler" style="margin-top:12px">
     <summary style="cursor:pointer;font-weight:700;color:var(--brun)">⚑ Signaler une erreur dans ce cours</summary>
     <form method="post" action="{% url 'signaler' %}" style="margin-top:10px">
       {% csrf_token %}

@@ -201,7 +201,7 @@ body.dash .bell{right:max(12px,calc(50% - 550px + 12px))}
 <body class="{% block bodyclass %}{% endblock %}"{% if unread_notifs is not None %} data-mq-auth="1"{% endif %}>
 <div class="band"></div>
 {% if unread_notifs is not None %}
-<a class="bell{% if unread_notifs %} has-new{% endif %}" href="{% url 'notifications' %}" aria-label="Notifications{% if unread_notifs %} : {{ unread_notifs }} non lue{{ unread_notifs|pluralize }}{% endif %}">
+<a class="bell{% if unread_notifs %} has-new{% endif %}" data-tuto="cloche" href="{% url 'notifications' %}" aria-label="Notifications{% if unread_notifs %} : {{ unread_notifs }} non lue{{ unread_notifs|pluralize }}{% endif %}">
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
   {% if unread_notifs %}<span class="badge">{% if unread_notifs > 9 %}9+{% else %}{{ unread_notifs }}{% endif %}</span>{% endif %}
 </a>
@@ -226,14 +226,14 @@ body.dash .bell{right:max(12px,calc(50% - 550px + 12px))}
 {% with ns=nav_space %}
 {% if ns and ns.members_only %}
 <nav class="tabbar" aria-label="Navigation élève">
-  <a class="tab {% if tab == 'home' %}on{% endif %}" href="{% url 'space_home' ns.slug %}"{% if tab == 'home' %} aria-current="page"{% endif %}>
+  <a class="tab {% if tab == 'home' %}on{% endif %}" data-tuto="onglet-accueil" href="{% url 'space_home' ns.slug %}"{% if tab == 'home' %} aria-current="page"{% endif %}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Accueil</a>
-  <a class="tab {% if tab == 'lessons' %}on{% endif %}" href="{% url 'lessons_list' ns.slug %}"{% if tab == 'lessons' %} aria-current="page"{% endif %}>
+  <a class="tab {% if tab == 'lessons' %}on{% endif %}" data-tuto="onglet-reviser" href="{% url 'lessons_list' ns.slug %}"{% if tab == 'lessons' %} aria-current="page"{% endif %}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 7h6"/></svg>Réviser</a>
-  <a class="tab {% if tab == 'sessions' %}on{% endif %}" href="{% url 'sessions_list' ns.slug %}"{% if tab == 'sessions' %} aria-current="page"{% endif %}>
+  <a class="tab {% if tab == 'sessions' %}on{% endif %}" data-tuto="onglet-seances" href="{% url 'sessions_list' ns.slug %}"{% if tab == 'sessions' %} aria-current="page"{% endif %}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>Séances</a>
   {% if ns.kind == "catalog" %}
-  <a class="tab {% if tab == 'me' or tab == 'account' %}on{% endif %}" href="{% url 'student_me' %}"{% if tab == 'me' %} aria-current="page"{% endif %}>
+  <a class="tab {% if tab == 'me' or tab == 'account' %}on{% endif %}" data-tuto="onglet-moi" href="{% url 'student_me' %}"{% if tab == 'me' %} aria-current="page"{% endif %}>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Moi</a>
   {% else %}
   <a class="tab {% if tab == 'account' %}on{% endif %}" href="{% url 'account_home' %}"{% if tab == 'account' %} aria-current="page"{% endif %}>
@@ -282,6 +282,34 @@ body.dash .bell{right:max(12px,calc(50% - 550px + 12px))}
 </script>
 {% endif %}
 {% block js %}{% endblock %}
+{% if tutoriels_json %}
+{{ tutoriels_json|json_script:"mqTutos" }}
+<style>
+.mqt-voile{position:fixed;inset:0;z-index:9990;background:transparent;cursor:pointer}
+.mqt-voile.mqt-sombre{background:rgba(26,20,14,.62)}
+.mqt-spot{position:fixed;z-index:9991;border-radius:14px;box-shadow:0 0 0 3px var(--or,#E8A33D),0 0 0 9999px rgba(26,20,14,.62);pointer-events:none;transition:all .25s ease}
+.mqt-bulle{position:fixed;z-index:9992;width:min(360px,calc(100vw - 20px));background:var(--ivoire,#FFF9EF);color:var(--encre,#2B2118);border-radius:16px;padding:16px 16px 12px;box-shadow:0 12px 40px rgba(0,0,0,.35);outline:none}
+.mqt-bulle.mqt-mobile{left:10px!important;right:10px!important;width:auto}
+.mqt-bulle.mqt-centre{top:50%!important;left:50%!important;right:auto!important;transform:translate(-50%,-50%);width:min(380px,calc(100vw - 24px))}
+.mqt-compte{margin:0;font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--orange,#D9682B)}
+.mqt-titre{margin:4px 0 6px;font-size:18px;line-height:1.25}
+.mqt-texte{margin:0;font-size:15px;line-height:1.45}
+.mqt-img{display:block;max-width:100%;max-height:180px;margin:6px auto 8px;border-radius:10px}
+.mqt-actions{display:flex;gap:8px;align-items:center;margin-top:12px}
+.mqt-actions button{font:inherit;font-weight:700;border-radius:10px;min-height:44px;cursor:pointer}
+.mqt-passer{background:none;border:0;color:var(--brun,#6B5B4B);margin-right:auto;padding:0 6px}
+.mqt-prec{background:var(--sable,#EADFCE);border:0;color:var(--encre,#2B2118);width:44px;font-size:22px!important}
+.mqt-suiv{background:var(--vert,#0E8A5A);border:0;color:#fff;padding:0 16px;margin-left:auto}
+.mqt-prec+.mqt-suiv{margin-left:0}
+.mqt-aide{position:fixed;left:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:900;width:42px;height:42px;border-radius:50%;border:2px solid var(--sable,#EADFCE);background:var(--ivoire,#FFF9EF);color:var(--encre,#2B2118);font-family:inherit;font-weight:800;font-size:19px;line-height:1;box-shadow:0 3px 12px rgba(0,0,0,.18);cursor:pointer}
+.mqt-menu{position:fixed;left:12px;bottom:calc(134px + env(safe-area-inset-bottom));z-index:901;background:var(--ivoire,#FFF9EF);border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.25);padding:6px;display:flex;flex-direction:column;min-width:220px}
+.mqt-menu button{font:inherit;text-align:left;background:none;border:0;padding:11px 12px;border-radius:8px;cursor:pointer;color:var(--encre,#2B2118)}
+.mqt-menu button:hover,.mqt-menu button:focus{background:var(--sable,#EADFCE)}
+html.mqt-ouvert .mqt-aide{display:none}
+@media (prefers-reduced-motion:reduce){.mqt-spot{transition:none}}
+</style>
+<script src="{% static 'game/tuto.js' %}" defer></script>
+{% endif %}
 {% if app_banner %}
 <script>
 /* Application MaxQuiz sur le téléphone.

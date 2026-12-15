@@ -4,7 +4,7 @@
 {% block bodyclass %}dash{% endblock %}
 {% block content %}
 {% include "game/_staff_top.html" with subtitle="Cours : vidéos YouTube et fiches PDF" active="lessons" %}
-<form method="post" enctype="multipart/form-data" class="card" style="margin-top:12px">{% csrf_token %}
+<form method="post" enctype="multipart/form-data" class="card" data-tuto="ajout-cours" style="margin-top:12px">{% csrf_token %}
   <input type="hidden" name="action" value="create">
   <p style="margin:0 0 8px;font-weight:700">Publier un cours</p>
   <select name="sub_category_id" required><option value="">Matière…</option>{% for s in subjects %}<option value="{{ s.id }}">{{ s.category.name }} · {{ s.name }}</option>{% endfor %}</select>

@@ -1258,3 +1258,73 @@ class Pouls(models.Model):
     class Meta:
         verbose_name = "Tâche planifiée (dernier passage)"
         verbose_name_plural = "Tâches planifiées (derniers passages)"
+
+
+# --- Tutoriels intégrés (visites guidées) ---------------------------------------
+class Tutorial(models.Model):
+    """Visite guidée affichée dans l'application : à la première utilisation d'une
+    page, puis de nouveau à chaque nouvelle version (nouveauté, changement de
+    fonctionnement). Rejouable à tout moment depuis le bouton « ? » ou la page Aide."""
+    AUDIENCES = [("eleve", "Élèves"), ("ecole", "Enseignants et direction")]
+    KINDS = [("visite", "Visite guidée (découverte d'une page)"),
+             ("nouveautes", "Nouveautés ou changement de fonctionnement")]
+    slug = models.SlugField("Identifiant", max_length=60, unique=True)
+    title = models.CharField("Titre", max_length=120)
+    audience = models.CharField("Public", max_length=10, choices=AUDIENCES, default="eleve")
+    kind = models.CharField("Type", max_length=12, choices=KINDS, default="visite")
+    pages = models.CharField(
+        "Pages", max_length=300,
+        help_text="Noms des pages où ce tutoriel s'affiche, séparés par des virgules "
+                  "(ex. space_home, lessons_list). Mettre * pour toutes les pages de ce public.")
+    version = models.PositiveIntegerField(
+        "Version", default=1,
+        help_text="Augmentez ce nombre (ou utilisez l'action « Republier ») pour que tout le monde le revoie.")
+    auto = models.BooleanField("Afficher automatiquement", default=True,
+                               help_text="Décoché : seulement à la demande (bouton « ? » ou page Aide).")
+    active = models.BooleanField("Publié", default=True)
+    order = models.PositiveIntegerField("Ordre", default=0)
+    updated_at = models.DateTimeField("Modifié le", auto_now=True)
+
+    class Meta:
+        verbose_name = "Tutoriel"
+        ordering = ["audience", "order", "id"]
+
+    def __str__(self):
+        return f"{self.title} (v{self.version})"
+
+    def page_list(self):
+        return [p.strip() for p in self.pages.split(",") if p.strip()]
+
+
+class TutorialStep(models.Model):
+    tutorial = models.ForeignKey(Tutorial, on_delete=models.CASCADE, related_name="steps")
+    order = models.PositiveIntegerField("Ordre", default=0)
+    title = models.CharField("Titre", max_length=120)
+    text = models.TextField("Texte", max_length=600)
+    target = models.CharField(
+        "Élément à montrer", max_length=200, blank=True, default="",
+        help_text="Sélecteur CSS, ex. [data-tuto=progression] ou #quizList. Vide : bulle au centre de l'écran. "
+                  "Si l'élément n'est pas sur la page, l'étape est sautée.")
+    image = models.CharField("Image (adresse)", max_length=300, blank=True, default="")
+
+    class Meta:
+        verbose_name = "Étape"
+        ordering = ["order", "id"]
+
+    def __str__(self):
+        return self.title
+
+
+class TutorialSeen(models.Model):
+    """Dernière version d'un tutoriel vue (ou passée) par un élève ou un enseignant."""
+    tutorial = models.ForeignKey(Tutorial, on_delete=models.CASCADE, related_name="seen")
+    player = models.ForeignKey("Player", on_delete=models.CASCADE, null=True, blank=True, related_name="+")
+    teacher = models.ForeignKey("Teacher", on_delete=models.CASCADE, null=True, blank=True, related_name="+")
+    version = models.PositiveIntegerField(default=1)
+    seen_at = models.DateTimeField(auto_now=True)
+
+    class Meta:
+        constraints = [
+            models.UniqueConstraint(fields=["tutorial", "player"], name="tuto_vu_par_eleve"),
+            models.UniqueConstraint(fields=["tutorial", "teacher"], name="tuto_vu_par_enseignant"),
+        ]

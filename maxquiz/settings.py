@@ -99,6 +99,7 @@ TEMPLATES = [
                 'game.context_processors.ads',
                 'game.context_processors.app_handoff',
                 'game.context_processors.parrainage',
+                'game.tutoriels.context',
             ],
         },
     },

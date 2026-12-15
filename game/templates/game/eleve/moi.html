@@ -8,7 +8,7 @@
   </div>
   {% include "game/_messages.html" %}
 
-  <div class="card" style="margin-top:14px;padding:0;overflow:hidden">
+  <div class="card" data-tuto="menu-moi" style="margin-top:14px;padding:0;overflow:hidden">
     <a class="row-link" href="{% url 'account_home' %}"><span class="row-ico" aria-hidden="true">📊</span>
       <span style="flex:1"><strong>Mes progrès</strong><br><span class="small">Résultats, points faibles, quiz à faire</span></span>›</a>
     <a class="row-link" href="{% url 'space_subscribe' space.slug %}"><span class="row-ico" aria-hidden="true">{% if store_build %}🎓{% else %}💳{% endif %}</span>

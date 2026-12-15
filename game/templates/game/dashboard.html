@@ -55,7 +55,7 @@
 {% endif %}
 
 {% if tree or orphan_rows %}
-<h2 style="font-size:18px;margin:22px 0 4px">🗂️ Résultats par {{ space.category_label|lower }} / quiz</h2>
+<h2 data-tuto="resultats" style="font-size:18px;margin:22px 0 4px">🗂️ Résultats par {{ space.category_label|lower }} / quiz</h2>
 <p class="small" style="margin:0 0 10px">Participations et complétion, jusqu'au détail de chaque quiz —
   {{ space.category_label_plural|default:"catégories"|lower }} repliées, cliquez pour déplier.</p>
 <div class="dash-grid">

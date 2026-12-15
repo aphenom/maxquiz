@@ -29,7 +29,7 @@
   {% endfor %}
 
   {% if programme %}
-  <div class="card mission" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
+  <div class="card mission" data-tuto="a-faire" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
       <p style="margin:0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--or)">Ton programme du jour · {{ programme_faits }}/{{ programme|length }}</p>
       {% if streak %}<span class="streak" title="Jours de révision d'affilée">🔥 {{ streak }} jour{{ streak|pluralize }}</span>{% endif %}
@@ -61,7 +61,7 @@
   .prog-tx{font-size:13px;opacity:.8}
   .prog-go{font-size:26px;line-height:1;font-weight:800;color:var(--or)}</style>
   {% elif mission %}
-  <div class="card mission" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
+  <div class="card mission" data-tuto="a-faire" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
       <p style="margin:0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--or)">Mission du jour</p>
       {% if streak %}<span class="streak" title="Jours de révision d'affilée">🔥 {{ streak }} jour{{ streak|pluralize }}</span>{% endif %}
@@ -79,7 +79,7 @@
   </div>
   <style>.mission .streak{font-size:13px;font-weight:800;background:rgba(255,255,255,.12);padding:4px 10px;border-radius:99px;white-space:nowrap}</style>
   {% elif next_quiz or new_lesson %}
-  <div class="card" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
+  <div class="card" data-tuto="a-faire" style="margin-top:12px;background:var(--encre);color:var(--ivoire)">
     <p style="margin:0;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--or)">À faire maintenant</p>
     {% if next_quiz %}
     <p style="margin:6px 0 10px;font-size:19px;font-weight:800;line-height:1.25">{{ next_quiz.name }}</p>
@@ -95,7 +95,7 @@
   {% endif %}
 
   {% if matieres %}
-  <div class="card" style="margin-top:12px">
+  <div class="card" data-tuto="progression" style="margin-top:12px">
     <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px">
       <p style="margin:0;font-weight:800">Ma progression dans le programme</p>
       <a class="small" href="{% url 'lessons_list' space.slug %}">Tous les cours ›</a>

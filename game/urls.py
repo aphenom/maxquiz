@@ -8,6 +8,7 @@ from . import views_student as eleve
 from . import views_support as aide_views
 from . import views_sms
 from . import views_incidents
+from . import tutoriels
 from .views_student import jeu_public
 
 urlpatterns = [
@@ -20,6 +21,7 @@ urlpatterns = [
     path("moi/supprimer/", eleve.account_delete, name="account_delete"),
     path("supprimer-mon-compte/", eleve.account_delete_info, name="account_delete_info"),
     path("confidentialite/", eleve.privacy, name="privacy"),
+    path("api/tuto/vu/", tutoriels.tuto_vu, name="tuto_vu"),
     path("aide/", aide_views.aide, name="aide"),
     path("application/", eleve.app_install, name="app_install"),
     path("paiement/jeko/retour/", subs.jeko_return, name="jeko_return"),

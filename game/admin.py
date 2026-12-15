@@ -595,3 +595,38 @@ class IncidentAdmin(admin.ModelAdmin):
 class PoulsAdmin(admin.ModelAdmin):
     list_display = ("nom", "dernier", "valeur")
     readonly_fields = ("nom", "dernier", "valeur")
+
+
+# --- Tutoriels intégrés ------------------------------------------------------------
+from .models import Tutorial, TutorialStep  # noqa: E402
+
+
+class TutorialStepInline(admin.StackedInline):
+    model = TutorialStep
+    extra = 1
+    fields = (("order", "title"), "text", ("target", "image"))
+
+
+@admin.register(Tutorial)
+class TutorialAdmin(admin.ModelAdmin):
+    list_display = ("title", "audience", "kind", "pages", "version", "auto", "active", "nb_etapes", "updated_at")
+    list_filter = ("audience", "kind", "active")
+    list_editable = ("active",)
+    search_fields = ("title", "slug", "pages")
+    prepopulated_fields = {"slug": ("title",)}
+    inlines = [TutorialStepInline]
+    actions = ["republier"]
+    fieldsets = (
+        (None, {"fields": ("title", "slug", "audience", "kind", "pages", ("order", "auto", "active"), "version")}),
+    )
+
+    @admin.display(description="Étapes")
+    def nb_etapes(self, obj):
+        return obj.steps.count()
+
+    @admin.action(description="Republier (version +1) : tout le monde le reverra")
+    def republier(self, request, queryset):
+        for t in queryset:
+            t.version += 1
+            t.save(update_fields=["version", "updated_at"])
+        self.message_user(request, f"{queryset.count()} tutoriel(s) republié(s).")

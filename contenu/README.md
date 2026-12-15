@@ -174,3 +174,20 @@ l'administration (Cours > Mois du programme).
 - **Vidéos** : renseigne la colonne `youtube` de `cours.xlsx` (lien YouTube public ou non répertorié), puis relance `import_cours`.
 
 Avant toute mise en ligne, un professeur de la matière relit chaque chapitre.
+
+
+## Tutoriels intégrés (visites guidées)
+
+Gérés dans l'admin Django, rubrique **Tutoriels** (aucun patch nécessaire) :
+- **Public** : élèves, ou enseignants et direction (tableau de bord, ressources).
+- **Pages** : noms des pages où le tutoriel s'affiche (`space_home`, `lessons_list`, `lesson_detail`,
+  `student_me`, `space_dashboard`, `dashboard_members`, `staff_lessons`…), ou `*` pour toutes les pages du public.
+- **Type** : « Visite guidée » (découverte d'une page) ou « Nouveautés » (passe en premier).
+- **Étapes** : titre, texte, et l'élément à montrer (sélecteur CSS, par exemple `[data-tuto=progression]`,
+  `#quizList`, `.todo`) ; vide = bulle au centre. Une étape dont l'élément est absent de la page est sautée.
+- **Version** : chaque personne voit le tutoriel une fois par version. Pour le remontrer à tout le monde
+  après une nouveauté ou un changement, utilisez l'action « Republier (version +1) ».
+- **Revoir** : bouton « ? » en bas à gauche des pages concernées, page Aide (« Revoir les guides »),
+  ou lien `?tuto=<identifiant>` ajouté à l'adresse de la page.
+- Repères `data-tuto` déjà placés : `onglet-accueil`, `onglet-reviser`, `onglet-seances`, `onglet-moi`,
+  `cloche`, `a-faire`, `progression`, `pdf`, `signaler`, `menu-moi`, `resultats`, `ajout-cours`.

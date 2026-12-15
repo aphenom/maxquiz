@@ -26,6 +26,15 @@
     <p class="small" style="margin:10px 0 0;text-align:center">Réponse en général sous 24 h, du lundi au samedi.</p>
   </div>
 
+  {% if tutoriels_aide %}
+  <h2 style="font-size:18px;margin:20px 0 6px">Revoir les guides</h2>
+  <div class="card" style="padding:0;overflow:hidden">
+    {% for t in tutoriels_aide %}
+    <a class="row-link" href="{{ t.lien }}?tuto={{ t.slug }}" style="display:flex;gap:10px;align-items:center;padding:12px 14px;text-decoration:none;color:inherit{% if not forloop.first %};border-top:1px solid var(--sable){% endif %}">
+      <span aria-hidden="true">🧭</span><span style="flex:1">{{ t.titre }}</span>›</a>
+    {% endfor %}
+  </div>
+  {% endif %}
   <h2 style="font-size:18px;margin:20px 0 6px">Questions fréquentes</h2>
   <div class="card faq">
     <details><summary>Je ne reçois pas le code par SMS</summary>
