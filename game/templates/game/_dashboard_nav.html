@@ -6,7 +6,7 @@ que pour une école ; un client entreprise ne voit que ce qui le concerne.{% end
   <button type="button" class="chip orange dash-burger" id="dash-nav-toggle"
           aria-expanded="false" aria-controls="dash-nav-menu">
     {% if active == "overview" %}Accueil
-    {% elif active == "members" %}Élèves{% elif active == "pins" %}Codes PIN{% elif active == "reports" %}Bilans parents
+    {% elif active == "members" %}Élèves{% elif active == "pins" %}Codes PIN{% elif active == "reports" %}Bilans parents{% elif active == "risque" %}Élèves à risque
     {% elif active == "quizzes" %}Quiz{% elif active == "questions" %}Questions{% elif active == "categories" %}{{ space.category_label_plural }}
     {% elif active == "resources" %}Exercices des profs{% elif active == "lessons" %}Cours
     {% elif active == "sessions" %}Séances{% elif active == "subscriptions" %}Abonnements{% elif active == "shares" %}Reversements{% elif active == "ads" %}Résultats des pubs
@@ -20,6 +20,7 @@ que pour une école ; un client entreprise ne voit que ce qui le concerne.{% end
     <p class="nav-group">Élèves</p>
     <a href="{% url 'dashboard_members' space.slug %}" class="chip {% if active == 'members' %}orange{% endif %}">Liste des élèves</a>
     {% if space.kind != "catalog" %}<a href="{% url 'dashboard_pins' space.slug %}" class="chip {% if active == 'pins' %}orange{% endif %}">Codes PIN</a>{% endif %}
+    <a href="{% url 'dashboard_risque' space.slug %}" class="chip {% if active == 'risque' %}orange{% endif %}">Élèves à risque</a>
     <a href="{% url 'dashboard_reports' space.slug %}" class="chip {% if active == 'reports' %}orange{% endif %}">Bilans parents</a>
     <p class="nav-group">Contenu</p>
     <a href="{% url 'staff_lessons' space.slug %}" class="chip {% if active == 'lessons' %}orange{% endif %}">Cours</a>

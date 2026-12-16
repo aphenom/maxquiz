@@ -257,6 +257,7 @@ def todo_items(space, today=None):
     où le faire. Seules les lignes non nulles sont affichées."""
     from django.urls import reverse
     from .models import LiveSession, Resource, SessionBooking, Subscription
+    from .suivi import eleves_a_risque
     today = today or timezone.localdate()
     slug = space.slug
     rows = [
@@ -272,6 +273,9 @@ def todo_items(space, today=None):
         ("Chapitres en retard de dépôt",
          sum(1 for r in chapter_rhythm(space, space_subjects(space), today) if r["state"] == "late"),
          reverse("school_resources", args=[slug]), "late"),
+        ("Élèves à risque (décrochage ou difficulté)",
+         sum(1 for r in eleves_a_risque(space, today) if r["niveau"] == "élevé"),
+         reverse("dashboard_risque", args=[slug]), "alert"),
         ("Élèves sans code PIN",
          space.members.exclude(external_ref="").filter(pin_hash="").count(),
          reverse("dashboard_pins", args=[slug]), "people"),

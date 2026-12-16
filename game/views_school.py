@@ -13,7 +13,7 @@ from django.utils.text import slugify
 from django.urls import reverse
 
 from .push import direction_of, notify, students_of
-from . import school
+from . import school, suivi
 from .models import Membership, Resource, SubCategory, Teacher, Theme
 from .views import _dashboard_gate, _log_action, _rows_from_upload, _space
 
@@ -257,6 +257,12 @@ def dashboard_reports(request, slug):
         school.month_bounds(year, month)
     except (ValueError, TypeError):
         year, month = default.year, default.month
+    if request.method == "POST" and request.POST.get("action") == "bilan_hebdo":
+        space.parent_weekly_sms = request.POST.get("valeur") == "1"
+        space.save(update_fields=["parent_weekly_sms"])
+        messages.success(request, "Bilan hebdomadaire par SMS activé." if space.parent_weekly_sms
+                         else "Bilan hebdomadaire par SMS désactivé.")
+        return redirect(request.get_full_path())
     rows = school.monthly_report(space, year, month)
     if request.GET.get("export") == "csv":
         resp = HttpResponse(content_type="text/csv; charset=utf-8")
@@ -274,4 +280,36 @@ def dashboard_reports(request, slug):
         "label": f"{school.MONTHS_FR[month - 1]} {year}",
         "active_count": sum(1 for r in rows if r["quizzes"]),
         "no_parent": sum(1 for r in rows if not r["parent_phone"]),
+        "hebdo_exemple": next(iter(suivi.bilan_semaine(space)), None),
+    })
+
+
+def dashboard_risque(request, slug):
+    """Élèves à risque : décrochage, difficulté dans une matière, baisse des résultats."""
+    space = _space(slug)
+    gate = _dashboard_gate(request, space)
+    if gate:
+        return gate
+    from .models import Category
+    classes = list(Category.objects.filter(space=space).order_by("order", "name"))
+    try:
+        classe = int(request.GET.get("classe") or 0)
+    except ValueError:
+        classe = 0
+    rows = suivi.eleves_a_risque(space, category_id=classe or None)
+    if request.GET.get("export") == "csv":
+        resp = HttpResponse(content_type="text/csv; charset=utf-8")
+        resp["Content-Disposition"] = f'attachment; filename="eleves-a-risque-{space.slug}.csv"'
+        resp.write("\ufeff")
+        w = csv.writer(resp, delimiter=";")
+        w.writerow(["Élève", "Matricule", "Classe", "Niveau", "Raisons", "Dernière activité", "Téléphone parent"])
+        for r in rows:
+            m = r["member"]
+            w.writerow([m.full_name, m.external_ref, m.category.name if m.category else "", r["niveau"],
+                        " ; ".join(r["raisons"]), r["derniere"] or "jamais", r["parent_phone"]])
+        return resp
+    return render(request, "game/dashboard_risque.html", {
+        "space": space, "rows": rows, "classes": classes, "classe": classe,
+        "eleves": sum(1 for r in rows if r["niveau"] == "élevé"),
+        "seuils": {"inactif": suivi.INACTIF_JOURS, "matiere": suivi.SEUIL_MATIERE, "baisse": suivi.BAISSE},
     })

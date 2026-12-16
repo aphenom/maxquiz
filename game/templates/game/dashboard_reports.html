@@ -13,6 +13,16 @@
 <div class="card small" style="margin-top:10px">{{ active_count }} élève{{ active_count|pluralize }} actif{{ active_count|pluralize }} en {{ label }} sur {{ rows|length }}.
   {% if no_parent %}<br>⚠️ {{ no_parent }} sans téléphone de parent : ajoute-le dans Membres (colonne « Téléphone du parent » de l'import).{% endif %}
   <br>Clique sur « Envoyer » : WhatsApp s'ouvre avec le message prêt, il ne reste qu'à valider.</div>
+<form method="post" class="card" data-tuto="bilan-hebdo" style="margin-top:10px">{% csrf_token %}
+  <input type="hidden" name="action" value="bilan_hebdo">
+  <input type="hidden" name="valeur" value="{% if space.parent_weekly_sms %}0{% else %}1{% endif %}">
+  <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
+    <span><strong>📩 Bilan hebdomadaire automatique par SMS</strong><br>
+      <span class="small">{% if space.parent_weekly_sms %}Activé : chaque semaine, les parents qui ont un numéro reçoivent un SMS court.{% else %}Désactivé. Une fois activé, chaque parent qui a un numéro reçoit un SMS court par semaine, sans action de votre part.{% endif %}</span></span>
+    <button class="btn {% if space.parent_weekly_sms %}mini{% else %}vert mini{% endif %}" type="submit">{% if space.parent_weekly_sms %}Désactiver{% else %}Activer{% endif %}</button>
+  </div>
+  {% if hebdo_exemple %}<p class="small" style="margin:8px 0 0;color:var(--brun)"><em>Exemple pour {{ hebdo_exemple.member.full_name }} :</em> « {{ hebdo_exemple.message }} »</p>{% endif %}
+</form>
 {% for r in rows %}
 <div class="card" style="padding:12px 14px;margin:8px 0">
   <div style="display:flex;justify-content:space-between;gap:8px;align-items:center">

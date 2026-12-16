@@ -324,6 +324,10 @@ class Space(models.Model):
         help_text="À désactiver pour un usage sans finalité marketing (ex. suivi pédagogique en école) : "
                   "la case à cocher n'est plus proposée aux participants et personne n'est anonymisé dans les exports.")
     # --- Accès et abonnements individuels (accompagnement scolaire) ---
+    parent_weekly_sms = models.BooleanField(
+        "Bilan hebdomadaire des parents par SMS", default=False,
+        help_text="Chaque semaine, un SMS court aux parents qui ont un numéro : jours de révision, quiz, "
+                  "réussite, matière à revoir (commande bilan_hebdo).")
     members_only = models.BooleanField(
         "Réservé aux membres de l'établissement", default=False,
         help_text="Seuls les joueurs reliés à une fiche membre (élève importé par l'établissement) "

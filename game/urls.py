@@ -89,6 +89,7 @@ urlpatterns = [
     path("e/<slug:slug>/tableau-de-bord/codes-pin/", school_views.dashboard_pins, name="dashboard_pins"),
     path("e/<slug:slug>/tableau-de-bord/equipe/", school_views.dashboard_team, name="dashboard_team"),
     path("e/<slug:slug>/tableau-de-bord/bilans/", school_views.dashboard_reports, name="dashboard_reports"),
+    path("e/<slug:slug>/tableau-de-bord/eleves-a-risque/", school_views.dashboard_risque, name="dashboard_risque"),
     path("e/<slug:slug>/tableau-de-bord/abonnements/", subs.dashboard_subscriptions, name="dashboard_subscriptions"),
     path("e/<slug:slug>/tableau-de-bord/reversements/", subs.dashboard_shares, name="dashboard_shares"),
     path("e/<slug:slug>/tableau-de-bord/journal/restaurer/", views.dashboard_restore, name="dashboard_restore"),
