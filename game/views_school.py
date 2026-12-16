@@ -14,6 +14,7 @@ from django.urls import reverse
 
 from .push import direction_of, notify, students_of
 from . import school, suivi
+from .whatsapp import actif as whatsapp_actif
 from .models import Membership, Resource, SubCategory, Teacher, Theme
 from .views import _dashboard_gate, _log_action, _rows_from_upload, _space
 
@@ -263,6 +264,8 @@ def dashboard_reports(request, slug):
         messages.success(request, "Bilan hebdomadaire par SMS activé." if space.parent_weekly_sms
                          else "Bilan hebdomadaire par SMS désactivé.")
         return redirect(request.get_full_path())
+    vue = "semaine" if request.GET.get("vue") == "semaine" else "mois"
+    semaine = suivi.bilan_semaine(space)
     rows = school.monthly_report(space, year, month)
     if request.GET.get("export") == "csv":
         resp = HttpResponse(content_type="text/csv; charset=utf-8")
@@ -280,7 +283,9 @@ def dashboard_reports(request, slug):
         "label": f"{school.MONTHS_FR[month - 1]} {year}",
         "active_count": sum(1 for r in rows if r["quizzes"]),
         "no_parent": sum(1 for r in rows if not r["parent_phone"]),
-        "hebdo_exemple": next(iter(suivi.bilan_semaine(space)), None),
+        "hebdo_exemple": next(iter(semaine), None),
+        "vue": vue, "semaine": semaine if vue == "semaine" else [],
+        "whatsapp_auto": whatsapp_actif(),
     })
 
 

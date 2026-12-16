@@ -136,19 +136,23 @@ def bilan_semaine(space, today=None):
         lignes = rep.get(m.player_id, [])
         p, _ = _pct(lignes)
         if nj:
-            texte = f"MaxQuiz - {prenom}, semaine {periode} : {nj} jour{'s' if nj > 1 else ''} de révision"
+            resume = f"{nj} jour{'s' if nj > 1 else ''} de révision"
             if nq:
-                texte += f", {nq} quiz"
+                resume += f", {nq} quiz"
             if p is not None:
-                texte += f", {p} % de réussite"
-            texte += "."
+                resume += f", {p} % de réussite"
+            conseil = ""
             matieres = sorted([(nom, ok / n) for nom, n, ok in lignes if nom and n >= 4], key=lambda x: x[1])
             if matieres and matieres[0][1] < 0.5:
-                texte += f" À revoir : {matieres[0][0]}."
-            texte += " Bravo, encouragez-le !" if nj >= 3 else " Encouragez-le à réviser plus souvent."
+                conseil = f"À revoir : {matieres[0][0]}. "
+            conseil += "Bravo, encouragez-le !" if nj >= 3 else "Encouragez-le à réviser plus souvent."
+            texte = f"MaxQuiz - {prenom}, semaine {periode} : {resume}. {conseil}"
         else:
-            texte = (f"MaxQuiz - {prenom} n'a pas révisé cette semaine ({periode}). "
-                     f"10 minutes par jour suffisent : encouragez-le !")
+            resume = "aucune révision cette semaine"
+            conseil = "10 minutes par jour suffisent : encouragez-le !"
+            texte = f"MaxQuiz - {prenom} n'a pas révisé cette semaine ({periode}). {conseil}"
+        # Paramètres du modèle WhatsApp : {{1}} prénom, {{2}} période, {{3}} résumé, {{4}} conseil.
         out.append({"member": m, "jours": nj, "quiz": nq, "pct": p, "message": texte[:300],
-                    "parent_phone": m.parent_phone})
+                    "parametres": [prenom, periode, resume, conseil],
+                    "parent_phone": m.parent_phone, "whatsapp": _wa(m.parent_phone, texte[:300])})
     return out

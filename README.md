@@ -551,6 +551,10 @@ Tout se décide côté serveur : un nouveau type de notification ne demande **ja
 1. `python manage.py generer_cles_vapid` → mettre `VAPID_PRIVATE_KEY`, `VAPID_PUBLIC_KEY`, `VAPID_SUBJECT` dans les variables d'environnement de l'hébergement. Ne plus jamais les changer.
 2. Rappels : lancer `python manage.py envoyer_rappels` toutes les 10 minutes (Cron Job Render), ou définir `CRON_TOKEN` et faire appeler `https://<site>/cron/rappels/?token=<CRON_TOKEN>` par un service gratuit comme cron-job.org.
 3. Bilan hebdomadaire des parents (SMS) : lancer `python manage.py bilan_hebdo` une fois par semaine, par exemple le dimanche à 18 h (`0 18 * * 0`). Il n'envoie qu'aux écoles qui l'ont activé (Tableau de bord › Bilans parents) et un seul SMS par parent et par semaine. `--essai` affiche les messages sans rien envoyer.
+4. Bilan par WhatsApp (facultatif, sinon SMS) : dans le gestionnaire WhatsApp de Meta, créer un modèle de catégorie **Service (Utility)**, langue **Français**, nommé par exemple `bilan_hebdo`, avec ce corps :
+   `Bonjour, voici le bilan MaxQuiz de {{1}} pour la semaine {{2}} : {{3}}. {{4}}`
+   Exemples à fournir à Meta : `Aya`, `du 10/12 au 16/12`, `4 jours de révision, 9 quiz, 72 % de réussite`, `À revoir : Mathématiques. Bravo, encouragez-le !`.
+   Une fois le modèle approuvé, mettre dans `$ENVF` : `WHATSAPP_TOKEN` (jeton permanent d'un utilisateur système), `WHATSAPP_PHONE_ID` (identifiant du numéro d'envoi), `WHATSAPP_TEMPLATE_BILAN=bilan_hebdo`, puis redémarrer. Le bilan part alors par WhatsApp ; si Meta refuse un envoi, le SMS prend le relais. `--canal sms` force le SMS.
 
 **APK recommandé : TWA (Trusted Web Activity)**, générée avec PWABuilder ou Bubblewrap à partir de `https://<site>/manifest.webmanifest`. L'APK affiche le site via Chrome : notifications, mises à jour et nouvelles fonctions passent par le site, sans republier l'APK. Après génération, renseigner `ANDROID_PACKAGE_NAME` et `ANDROID_SHA256_FINGERPRINTS` (empreinte du certificat de signature, celle de Google Play si l'app y est publiée) : `/.well-known/assetlinks.json` lie alors l'APK au site (plein écran, sans barre d'adresse).
 

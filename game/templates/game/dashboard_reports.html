@@ -3,8 +3,36 @@
 {% block tabs %}{% endblock %}
 {% block bodyclass %}dash{% endblock %}
 {% block content %}
-{% include "game/_dash_head.html" with subtitle="Bilan mensuel envoyé aux parents" %}
+{% include "game/_dash_head.html" with subtitle="Bilans envoyés aux parents" %}
 {% include "game/_dashboard_nav.html" with active="reports" %}
+<div style="display:flex;gap:8px;margin-top:10px">
+  <a class="chip {% if vue == 'mois' %}orange{% endif %}" href="?mois={{ mois }}">Bilan du mois</a>
+  <a class="chip {% if vue == 'semaine' %}orange{% endif %}" href="?vue=semaine">Bilan de la semaine</a>
+</div>
+<form method="post" class="card" data-tuto="bilan-hebdo" style="margin-top:10px">{% csrf_token %}
+  <input type="hidden" name="action" value="bilan_hebdo">
+  <input type="hidden" name="valeur" value="{% if space.parent_weekly_sms %}0{% else %}1{% endif %}">
+  <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
+    <span><strong>📩 Bilan hebdomadaire automatique</strong><br>
+      <span class="small">{% if space.parent_weekly_sms %}Activé : chaque semaine, les parents qui ont un numéro reçoivent un message court{% else %}Désactivé. Une fois activé, chaque parent qui a un numéro reçoit un message court par semaine, sans action de votre part{% endif %}
+      ({% if whatsapp_auto %}par WhatsApp, ou par SMS si l'envoi WhatsApp échoue{% else %}par SMS{% endif %}).</span></span>
+    <button class="btn {% if space.parent_weekly_sms %}mini{% else %}vert mini{% endif %}" type="submit">{% if space.parent_weekly_sms %}Désactiver{% else %}Activer{% endif %}</button>
+  </div>
+  {% if hebdo_exemple %}<p class="small" style="margin:8px 0 0;color:var(--brun)"><em>Exemple pour {{ hebdo_exemple.member.full_name }} :</em> « {{ hebdo_exemple.message }} »</p>{% endif %}
+</form>
+{% if vue == "semaine" %}
+<div class="card small" style="margin-top:10px">Les 7 derniers jours, pour les {{ semaine|length }} élève{{ semaine|length|pluralize }} qui ont un numéro de parent.
+  « Envoyer » ouvre WhatsApp avec le message prêt. Pour un envoi automatique chaque semaine, activez le bilan hebdomadaire ci-dessus.</div>
+{% for r in semaine %}
+<div class="card" style="padding:12px 14px;margin:8px 0">
+  <div style="display:flex;justify-content:space-between;gap:8px;align-items:center">
+    <span><strong>{{ r.member.full_name }}</strong><br><span class="small">{{ r.jours }} jour{{ r.jours|pluralize }} · {{ r.quiz }} quiz{% if r.pct is not None %} · {{ r.pct }} %{% endif %}</span></span>
+    <a class="btn vert mini" href="{{ r.whatsapp }}" target="_blank" rel="noopener">📲 Envoyer</a>
+  </div>
+  <p class="small" style="margin:6px 0 0;color:var(--brun)">{{ r.message }}</p>
+</div>
+{% empty %}<p class="small">Aucun élève avec un numéro de parent.</p>{% endfor %}
+{% else %}
 <form method="get" class="card" style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap">
   <label class="small" style="font-weight:700">Mois</label>
   <input type="month" name="mois" value="{{ mois }}" style="width:auto" onchange="this.form.submit()">
@@ -13,16 +41,6 @@
 <div class="card small" style="margin-top:10px">{{ active_count }} élève{{ active_count|pluralize }} actif{{ active_count|pluralize }} en {{ label }} sur {{ rows|length }}.
   {% if no_parent %}<br>⚠️ {{ no_parent }} sans téléphone de parent : ajoute-le dans Membres (colonne « Téléphone du parent » de l'import).{% endif %}
   <br>Clique sur « Envoyer » : WhatsApp s'ouvre avec le message prêt, il ne reste qu'à valider.</div>
-<form method="post" class="card" data-tuto="bilan-hebdo" style="margin-top:10px">{% csrf_token %}
-  <input type="hidden" name="action" value="bilan_hebdo">
-  <input type="hidden" name="valeur" value="{% if space.parent_weekly_sms %}0{% else %}1{% endif %}">
-  <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
-    <span><strong>📩 Bilan hebdomadaire automatique par SMS</strong><br>
-      <span class="small">{% if space.parent_weekly_sms %}Activé : chaque semaine, les parents qui ont un numéro reçoivent un SMS court.{% else %}Désactivé. Une fois activé, chaque parent qui a un numéro reçoit un SMS court par semaine, sans action de votre part.{% endif %}</span></span>
-    <button class="btn {% if space.parent_weekly_sms %}mini{% else %}vert mini{% endif %}" type="submit">{% if space.parent_weekly_sms %}Désactiver{% else %}Activer{% endif %}</button>
-  </div>
-  {% if hebdo_exemple %}<p class="small" style="margin:8px 0 0;color:var(--brun)"><em>Exemple pour {{ hebdo_exemple.member.full_name }} :</em> « {{ hebdo_exemple.message }} »</p>{% endif %}
-</form>
 {% for r in rows %}
 <div class="card" style="padding:12px 14px;margin:8px 0">
   <div style="display:flex;justify-content:space-between;gap:8px;align-items:center">
@@ -32,4 +50,5 @@
   <p class="small" style="margin:6px 0 0;color:var(--brun)">{{ r.message }}</p>
 </div>
 {% empty %}<p class="small">Aucun élève inscrit.</p>{% endfor %}
+{% endif %}
 {% endblock %}

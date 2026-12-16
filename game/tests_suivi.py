@@ -114,3 +114,71 @@ class SuiviTests(TestCase):
         self.client.post(url, {"action": "bilan_hebdo", "valeur": "1"})
         self.space.refresh_from_db()
         self.assertTrue(self.space.parent_weekly_sms)
+
+
+class BilanWhatsAppTests(SuiviTests):
+    """Bilan hebdomadaire par WhatsApp, avec repli SMS."""
+
+    WA = dict(WHATSAPP_TOKEN="jeton", WHATSAPP_PHONE_ID="123", WHATSAPP_TEMPLATE_BILAN="bilan_hebdo",
+              SMS_PROVIDER="console")
+
+    def _activer(self):
+        self.space.parent_weekly_sms = True
+        self.space.save()
+
+    def test_envoi_whatsapp_avec_les_parametres_du_modele(self):
+        from unittest import mock
+        self._activer()
+        self.jouer(self.assidu, 1, 8)
+        envoyes = []
+
+        def faux(phone, template, params, **kw):
+            envoyes.append((phone, template, params))
+            return SmsEnvoi.objects.create(phone=phone, kind="bilan", provider="whatsapp", status="sent")
+        with self.settings(**self.WA), mock.patch("game.whatsapp.envoyer_modele", side_effect=faux):
+            call_command("bilan_hebdo", stdout=StringIO())
+        self.assertEqual(len(envoyes), 3)
+        aya = next(e for e in envoyes if e[0] == "0707000001")
+        self.assertEqual(aya[1], "bilan_hebdo")
+        self.assertEqual(aya[2][0], "Aya")
+        self.assertIn("80 % de réussite", aya[2][2])
+        self.assertEqual(SmsEnvoi.objects.filter(provider="console").count(), 0)
+
+    def test_repli_sms_si_whatsapp_echoue(self):
+        from unittest import mock
+        from game.whatsapp import WhatsAppError
+        self._activer()
+        with self.settings(**self.WA), mock.patch("game.whatsapp.envoyer_modele",
+                                                  side_effect=WhatsAppError("pas sur WhatsApp")):
+            call_command("bilan_hebdo", stdout=StringIO())
+        self.assertEqual(SmsEnvoi.objects.filter(kind="bilan", provider="console").count(), 3)
+
+    def test_requete_envoyee_a_meta(self):
+        import json as _json
+        from unittest import mock
+        from game import whatsapp
+        captured = {}
+
+        class Rep:
+            def __enter__(self): return self
+            def __exit__(self, *a): return False
+            def read(self): return b'{"messages":[{"id":"wamid.X"}]}'
+
+        def urlopen(req, timeout=0):
+            captured["url"], captured["body"] = req.full_url, _json.loads(req.data)
+            return Rep()
+        with self.settings(**self.WA), mock.patch("urllib.request.urlopen", side_effect=urlopen):
+            row = whatsapp.envoyer_modele("0707000001", "bilan_hebdo", ["Aya", "du 10/12\nau 16/12", "x", "y"])
+        self.assertEqual(row.resource_id, "wamid.X")
+        self.assertIn("/123/messages", captured["url"])
+        self.assertEqual(captured["body"]["to"], "2250707000001")
+        params = captured["body"]["template"]["components"][0]["parameters"]
+        self.assertEqual(params[1]["text"], "du 10/12 au 16/12")     # pas de retour à la ligne
+
+    def test_vue_semaine_avec_liens_whatsapp(self):
+        s = self.client.session
+        s[f"dash_{self.space.id}"] = self.space.dashboard_code
+        s.save()
+        r = self.client.get(reverse("dashboard_reports", args=[self.space.slug]) + "?vue=semaine")
+        self.assertContains(r, "Bilan de la semaine")
+        self.assertContains(r, "https://wa.me/2250707000002")
