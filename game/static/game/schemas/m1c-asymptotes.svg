@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="318" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="30.0" y1="290.0" x2="30.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="60.0" y1="290.0" x2="60.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="90.0" y1="290.0" x2="90.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="120.0" y1="290.0" x2="120.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="150.0" y1="290.0" x2="150.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="180.0" y1="290.0" x2="180.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="210.0" y1="290.0" x2="210.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="240.0" y1="290.0" x2="240.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="270.0" y1="290.0" x2="270.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="300.0" y1="290.0" x2="300.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="330.0" y1="290.0" x2="330.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="360.0" y1="290.0" x2="360.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="290.0" x2="360.0" y2="290.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="260.0" x2="360.0" y2="260.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="230.0" x2="360.0" y2="230.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="200.0" x2="360.0" y2="200.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="170.0" x2="360.0" y2="170.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="140.0" x2="360.0" y2="140.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="110.0" x2="360.0" y2="110.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="80.0" x2="360.0" y2="80.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="50.0" x2="360.0" y2="50.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="30.0" y1="20.0" x2="360.0" y2="20.0" stroke="#EADFCE" stroke-width="1" stroke-linecap="round"/>
+<line x1="22.0" y1="200.0" x2="374.0" y2="200.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="374.0,200.0 366.6,203.1 366.6,196.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="150.0" y1="298.0" x2="150.0" y2="6.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="150.0,6.0 153.1,13.4 146.9,13.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="141.0" y="216.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">O</text>
+<text x="180.0" y="216.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<text x="140.0" y="174.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="middle">1</text>
+<line x1="180.0" y1="294.0" x2="180.0" y2="16.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round" stroke-dasharray="7,5"/>
+<line x1="30.0" y1="140.0" x2="360.0" y2="140.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round" stroke-dasharray="7,5"/>
+<polyline points="30.0,158.0 31.2,158.2 32.5,158.3 33.7,158.5 35.0,158.6 36.2,158.8 37.5,158.9 38.7,159.1 40.0,159.3 41.2,159.5 42.5,159.6 43.7,159.8 44.9,160.0 46.2,160.2 47.4,160.4 48.7,160.6 49.9,160.8 51.2,161.0 52.4,161.2 53.7,161.4 54.9,161.6 56.1,161.8 57.4,162.0 58.6,162.2 59.9,162.5 61.1,162.7 62.4,163.0 63.6,163.2 64.9,163.4 66.1,163.7 67.4,164.0 68.6,164.2 69.8,164.5 71.1,164.8 72.3,165.1 73.6,165.4 74.8,165.7 76.1,166.0 77.3,166.3 78.6,166.6 79.8,166.9 81.0,167.3 82.3,167.6 83.5,168.0 84.8,168.4 86.0,168.7 87.3,169.1 88.5,169.5 89.8,169.9 91.0,170.3 92.2,170.8 93.5,171.2 94.7,171.7 96.0,172.1 97.2,172.6 98.5,173.1 99.7,173.6 101.0,174.2 102.2,174.7 103.5,175.3 104.7,175.9 105.9,176.5 107.2,177.1 108.4,177.7 109.7,178.4 110.9,179.1 112.2,179.8 113.4,180.5 114.7,181.3 115.9,182.1 117.2,183.0 118.4,183.8 119.6,184.7 120.9,185.7 122.1,186.7 123.4,187.7 124.6,188.8 125.9,189.9 127.1,191.0 128.4,192.3 129.6,193.6 130.8,194.9 132.1,196.4 133.3,197.9 134.6,199.4 135.8,201.1 137.1,202.9 138.3,204.8 139.6,206.8 140.8,208.9 142.1,211.1 143.3,213.6 144.5,216.1 145.8,218.9 147.0,221.9 148.3,225.1 149.5,228.6 150.8,232.4 152.0,236.5 153.3,241.0 154.5,245.9 155.7,251.3 157.0,257.3 158.2,264.1 159.5,271.6 160.7,280.1 162.0,289.8" stroke="#F2790F" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<polyline points="203.0,22.7 204.5,29.9 206.0,36.2 207.5,41.9 209.0,46.9 210.5,51.5 212.0,55.6 213.5,59.4 215.0,62.8 216.5,66.0 218.0,68.9 219.5,71.6 221.0,74.1 222.5,76.4 224.0,78.6 225.4,80.6 226.9,82.5 228.4,84.3 229.9,85.9 231.4,87.5 232.9,89.0 234.4,90.4 235.9,91.7 237.4,93.0 238.9,94.2 240.4,95.3 241.9,96.4 243.4,97.4 244.9,98.4 246.4,99.3 247.9,100.2 249.4,101.1 250.9,101.9 252.4,102.7 253.9,103.4 255.3,104.2 256.8,104.9 258.3,105.5 259.8,106.2 261.3,106.8 262.8,107.4 264.3,108.0 265.8,108.5 267.3,109.1 268.8,109.6 270.3,110.1 271.8,110.6 273.3,111.1 274.8,111.5 276.3,112.0 277.8,112.4 279.3,112.8 280.8,113.2 282.3,113.6 283.8,114.0 285.2,114.3 286.7,114.7 288.2,115.1 289.7,115.4 291.2,115.7 292.7,116.0 294.2,116.4 295.7,116.7 297.2,117.0 298.7,117.3 300.2,117.5 301.7,117.8 303.2,118.1 304.7,118.3 306.2,118.6 307.7,118.9 309.2,119.1 310.7,119.3 312.2,119.6 313.7,119.8 315.2,120.0 316.6,120.2 318.1,120.5 319.6,120.7 321.1,120.9 322.6,121.1 324.1,121.3 325.6,121.5 327.1,121.6 328.6,121.8 330.1,122.0 331.6,122.2 333.1,122.4 334.6,122.5 336.1,122.7 337.6,122.9 339.1,123.0 340.6,123.2 342.1,123.3 343.6,123.5 345.1,123.6 346.5,123.8 348.0,123.9 349.5,124.1 351.0,124.2 352.5,124.4 354.0,124.5 355.5,124.6 357.0,124.7 358.5,124.9 360.0,125.0" stroke="#F2790F" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="186.0" y="236.0" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="start" font-weight="bold">x = 1</text>
+<text x="33.0" y="132.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">y = 2</text>
+<text x="354.0" y="272.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="end" font-weight="bold">y = (2x + 1)/(x − 1)</text>
+</svg>

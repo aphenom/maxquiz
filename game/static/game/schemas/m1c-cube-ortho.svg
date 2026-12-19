@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 320" width="360" height="320" font-family="DejaVu Sans">
+<rect x="1" y="1" width="358" height="318" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="60.0,285.0 285.0,210.0 285.0,60.0 60.0,135.0" stroke="none" stroke-width="0" fill="#FDE3CC" stroke-linejoin="round"/>
+<line x1="60.0" y1="285.0" x2="210.0" y2="285.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="210.0" y1="285.0" x2="285.0" y2="210.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="60.0" y1="135.0" x2="210.0" y2="135.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="210.0" y1="135.0" x2="285.0" y2="60.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="285.0" y1="60.0" x2="135.0" y2="60.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="135.0" y1="60.0" x2="60.0" y2="135.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="60.0" y1="285.0" x2="60.0" y2="135.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="210.0" y1="285.0" x2="210.0" y2="135.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="285.0" y1="210.0" x2="285.0" y2="60.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="60.0" y1="285.0" x2="135.0" y2="210.0" stroke="#9A8F84" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="135.0" y1="210.0" x2="285.0" y2="210.0" stroke="#9A8F84" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="135.0" y1="210.0" x2="135.0" y2="60.0" stroke="#9A8F84" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="6,5"/>
+<text x="48.0" y="301.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">A</text>
+<text x="220.0" y="301.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">B</text>
+<text x="299.0" y="216.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">C</text>
+<text x="121.0" y="206.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">D</text>
+<text x="46.0" y="131.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">E</text>
+<text x="214.0" y="125.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">F</text>
+<text x="299.0" y="56.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">G</text>
+<text x="129.0" y="50.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">H</text>
+<line x1="60.0" y1="285.0" x2="285.0" y2="210.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="60.0" y1="135.0" x2="285.0" y2="60.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<line x1="210.0" y1="285.0" x2="135.0" y2="210.0" stroke="#2F6FB5" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="60.0" y1="285.0" x2="285.0" y2="60.0" stroke="#0B9A5C" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<text x="180.0" y="32.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">(BD) ⊥ plan (ACG)</text>
+</svg>

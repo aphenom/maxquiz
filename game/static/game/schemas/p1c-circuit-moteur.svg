@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 290" width="460" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="70.0" y1="50.0" x2="390.0" y2="50.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="50.0" x2="390.0" y2="230.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="230.0" x2="70.0" y2="230.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="70.0" y1="230.0" x2="70.0" y2="50.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="70.0" cy="140.0" r="26.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="70.0" y="147.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">G</text>
+<text x="102.0" y="146.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start" font-weight="bold">(E, r)</text>
+<text x="76.0" y="104.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="start" font-weight="bold">P</text>
+<text x="76.0" y="186.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">N</text>
+<circle cx="230.0" cy="50.0" r="24.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="230.0" y="57.0" font-family="DejaVu Sans" font-size="18" fill="#221A12" text-anchor="middle" font-weight="bold">M</text>
+<text x="230.0" y="94.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">moteur (E′, r′)</text>
+<rect x="377.0" y="105.0" width="26.0" height="70.0" rx="0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="412.0" y="145.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="start" font-weight="bold">R</text>
+<line x1="250.0" y1="230.0" x2="190.0" y2="230.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="190.0,230.0 200.1,225.7 200.1,234.3" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="220.0" y="252.0" font-family="DejaVu Sans" font-size="16" fill="#F2790F" text-anchor="middle" font-weight="bold" font-style="italic">I</text>
+<line x1="70.0" y1="95.0" x2="70.0" y2="70.0" stroke="#F2790F" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="70.0,70.0 73.9,79.2 66.1,79.2" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="230.0" y="282.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">Pouillet : I = (E − E′) / (r + r′ + R)</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="60.0" y1="235.0" x2="410.0" y2="235.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="410.0,235.0 402.6,238.1 402.6,231.9" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="60.0" y1="235.0" x2="60.0" y2="25.0" stroke="#221A12" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="60.0,25.0 63.1,32.4 56.9,32.4" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="405.0" y="255.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="end" font-weight="bold">t</text>
+<text x="68.0" y="34.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start" font-weight="bold">n(ester) en mol</text>
+<text x="52.0" y="59.0" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">1</text>
+<line x1="56.0" y1="55.0" x2="64.0" y2="55.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="52.0" y="118.4" font-family="DejaVu Sans" font-size="11" fill="#6E6152" text-anchor="end">0,67</text>
+<line x1="60.0" y1="114.4" x2="400.0" y2="114.4" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="60.0" y1="55.0" x2="400.0" y2="55.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="2,5"/>
+<polyline points="60.0,235.0 64.0,228.3 68.0,222.0 72.0,216.0 76.0,210.4 80.0,205.0 84.0,200.0 88.0,195.2 92.0,190.8 96.0,186.5 100.0,182.5 104.0,178.7 108.0,175.1 112.0,171.8 116.0,168.6 120.0,165.6 124.0,162.7 128.0,160.1 132.0,157.5 136.0,155.1 140.0,152.9 144.0,150.7 148.0,148.7 152.0,146.8 156.0,145.0 160.0,143.3 164.0,141.7 168.0,140.2 172.0,138.7 176.0,137.4 180.0,136.1 184.0,134.9 188.0,133.8 192.0,132.7 196.0,131.7 200.0,130.7 204.0,129.8 208.0,129.0 212.0,128.2 216.0,127.4 220.0,126.7 224.0,126.0 228.0,125.3 232.0,124.7 236.0,124.2 240.0,123.6 244.0,123.1 248.0,122.6 252.0,122.2 256.0,121.7 260.0,121.3 264.0,120.9 268.0,120.6 272.0,120.2 276.0,119.9 280.0,119.6 284.0,119.3 288.0,119.0 292.0,118.8 296.0,118.5 300.0,118.3 304.0,118.1 308.0,117.9 312.0,117.7 316.0,117.5 320.0,117.3 324.0,117.2 328.0,117.0 332.0,116.9 336.0,116.7 340.0,116.6 344.0,116.5 348.0,116.4 352.0,116.3 356.0,116.2 360.0,116.1 364.0,116.0 368.0,115.9 372.0,115.8 376.0,115.7 380.0,115.6 384.0,115.6 388.0,115.5 392.0,115.5 396.0,115.4 400.0,115.3" stroke="#F2790F" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="250.0" y="82.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">1 mol d'acide + 1 mol d'alcool primaire</text>
+<text x="250.0" y="104.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">limite : 67 % (équilibre)</text>
+<text x="230.0" y="268.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Réaction lente et limitée</text>
+</svg>

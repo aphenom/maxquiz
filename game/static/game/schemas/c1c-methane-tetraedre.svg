@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="200.0" y1="40.0" x2="110.0" y2="205.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="200.0" y1="40.0" x2="300.0" y2="205.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="110.0" y1="205.0" x2="300.0" y2="205.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="200.0" y1="40.0" x2="245.0" y2="170.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="110.0" y1="205.0" x2="245.0" y2="170.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="300.0" y1="205.0" x2="245.0" y2="170.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="200.0" y1="140.0" x2="200.0" y2="40.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="140.0" x2="110.0" y2="205.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="140.0" x2="300.0" y2="205.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="200.0" y1="140.0" x2="245.0" y2="170.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="200.0" cy="40.0" r="14.0" stroke="#9A8F84" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="200.0" y="46.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="110.0" cy="205.0" r="14.0" stroke="#9A8F84" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="110.0" y="211.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="300.0" cy="205.0" r="14.0" stroke="#9A8F84" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="300.0" y="211.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="245.0" cy="170.0" r="14.0" stroke="#9A8F84" stroke-width="1.5" fill="#FFFFFF"/>
+<text x="245.0" y="176.0" font-family="DejaVu Sans" font-size="15" fill="#6E6152" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="200.0" cy="140.0" r="18.0" stroke="#221A12" stroke-width="2" fill="#E8E8E8"/>
+<text x="200.0" y="146.0" font-family="DejaVu Sans" font-size="17" fill="#221A12" text-anchor="middle" font-weight="bold">C</text>
+<path d="M200.0,110.0 A30,30 0 0,0 175.7,157.6" stroke="#F2790F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150.0" y="112.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="end" font-weight="bold">109°28′</text>
+<text x="285.0" y="60.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="start" font-weight="bold">CH₄ : méthane</text>
+<text x="285.0" y="84.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">carbone tétraédrique</text>
+<text x="285.0" y="104.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">d(C–H) = 110 pm</text>
+<text x="220.0" y="262.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle">Les 4 atomes H occupent les sommets d'un tétraèdre régulier</text>
+</svg>

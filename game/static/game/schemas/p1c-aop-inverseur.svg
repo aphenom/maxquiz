@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 280" width="460" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="220.0,90.0 220.0,190.0 300.0,140.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF" stroke-linejoin="round"/>
+<text x="232.0" y="121.0" font-family="DejaVu Sans" font-size="17" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="232.0" y="171.0" font-family="DejaVu Sans" font-size="17" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="262.0" y="145.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="middle">▷∞</text>
+<line x1="30.0" y1="230.0" x2="420.0" y2="230.0" stroke="#9A8F84" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="216.0" y1="230.0" x2="244.0" y2="230.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="221.0" y1="235.0" x2="239.0" y2="235.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="226.0" y1="240.0" x2="234.0" y2="240.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="40.0" y1="115.0" x2="80.0" y2="115.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="40.0" cy="115.0" r="4.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<rect x="80.0" y="106.0" width="60.0" height="18.0" rx="0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="110.0" y="101.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">R1</text>
+<line x1="140.0" y1="115.0" x2="220.0" y2="115.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="180.0" cy="115.0" r="3.5" stroke="#221A12" stroke-width="2" fill="#221A12"/>
+<text x="176.0" y="135.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="end">N</text>
+<line x1="180.0" y1="115.0" x2="180.0" y2="50.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="180.0" y1="50.0" x2="250.0" y2="50.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<rect x="250.0" y="41.0" width="60.0" height="18.0" rx="0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<text x="280.0" y="36.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">R2</text>
+<line x1="310.0" y1="50.0" x2="360.0" y2="50.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="360.0" y1="50.0" x2="360.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="300.0" y1="140.0" x2="410.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="410.0" cy="140.0" r="4.0" stroke="#221A12" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="360.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="2" fill="#221A12"/>
+<line x1="220.0" y1="165.0" x2="195.0" y2="165.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="195.0" y1="165.0" x2="195.0" y2="230.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="40.0" y1="226.0" x2="40.0" y2="124.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="40.0,124.0 43.5,132.3 36.5,132.3" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="48.0" y="185.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="start" font-weight="bold">ve</text>
+<line x1="410.0" y1="226.0" x2="410.0" y2="149.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="410.0,149.0 413.5,157.3 406.5,157.3" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="402.0" y="195.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="end" font-weight="bold">vs</text>
+<text x="230.0" y="268.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">vs = − (R2 / R1) × ve</text>
+</svg>

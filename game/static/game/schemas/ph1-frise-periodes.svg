@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 270" width="560" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="558" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="280.0" y="24.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">Les quatre périodes de la philosophie</text>
+<rect x="16.0" y="44.0" width="128.0" height="40.0" rx="6" stroke="#2F6FB5" stroke-width="2" fill="#2F6FB5"/>
+<text x="80.0" y="69.0" font-family="DejaVu Sans" font-size="12.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Antiquité</text>
+<text x="80.0" y="112.0" font-family="DejaVu Sans" font-size="10.5" fill="#2F6FB5" text-anchor="middle" font-weight="bold">VIe s. av. – Ve s.</text>
+<line x1="20.0" y1="124.0" x2="140.0" y2="124.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<text x="80.0" y="146.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Protagoras</text>
+<text x="80.0" y="170.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Socrate, Platon</text>
+<text x="80.0" y="194.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Aristote</text>
+<text x="80.0" y="218.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Épicure, stoïciens</text>
+<rect x="152.0" y="44.0" width="128.0" height="40.0" rx="6" stroke="#0B9A5C" stroke-width="2" fill="#0B9A5C"/>
+<text x="216.0" y="60.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Moyen Âge</text>
+<text x="216.0" y="76.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">et Renaissance</text>
+<text x="216.0" y="112.0" font-family="DejaVu Sans" font-size="10.5" fill="#0B9A5C" text-anchor="middle" font-weight="bold">Ve – XVIe s.</text>
+<line x1="156.0" y1="124.0" x2="276.0" y2="124.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<text x="216.0" y="146.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Augustin</text>
+<text x="216.0" y="170.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Averroès</text>
+<text x="216.0" y="194.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Thomas d'Aquin</text>
+<text x="216.0" y="218.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Machiavel, More,</text>
+<text x="216.0" y="242.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Érasme</text>
+<rect x="288.0" y="44.0" width="128.0" height="40.0" rx="6" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="352.0" y="60.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Période</text>
+<text x="352.0" y="76.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">moderne</text>
+<text x="352.0" y="112.0" font-family="DejaVu Sans" font-size="10.5" fill="#F2790F" text-anchor="middle" font-weight="bold">XVIIe – XVIIIe s.</text>
+<line x1="292.0" y1="124.0" x2="412.0" y2="124.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<text x="352.0" y="146.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Descartes</text>
+<text x="352.0" y="170.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Locke</text>
+<text x="352.0" y="194.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Hume</text>
+<text x="352.0" y="218.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Kant</text>
+<rect x="424.0" y="44.0" width="128.0" height="40.0" rx="6" stroke="#D23B2F" stroke-width="2" fill="#D23B2F"/>
+<text x="488.0" y="60.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Période</text>
+<text x="488.0" y="76.0" font-family="DejaVu Sans" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">contemporaine</text>
+<text x="488.0" y="112.0" font-family="DejaVu Sans" font-size="10.5" fill="#D23B2F" text-anchor="middle" font-weight="bold">XIXe s. à nos jours</text>
+<line x1="428.0" y1="124.0" x2="548.0" y2="124.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<text x="488.0" y="146.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Claude Bernard</text>
+<text x="488.0" y="170.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Bachelard</text>
+<text x="488.0" y="194.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Popper</text>
+<text x="488.0" y="218.0" font-family="DejaVu Sans" font-size="11.5" fill="#221A12" text-anchor="middle">Sartre</text>
+<line x1="10.0" y1="92.0" x2="552.0" y2="92.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="552.0,92.0 542.8,95.9 542.8,88.1" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 280" width="340" height="280" font-family="DejaVu Sans">
+<rect x="1" y="1" width="338" height="278" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<circle cx="170.0" cy="140.0" r="105.0" stroke="#221A12" stroke-width="2" fill="none"/>
+<line x1="65.0" y1="140.0" x2="275.0" y2="140.0" stroke="#9A8F84" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="120.7" y1="47.3" x2="65.0" y2="140.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<line x1="120.7" y1="47.3" x2="275.0" y2="140.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polyline points="114.0,58.4 125.2,65.1 131.8,54.0" stroke="#F2790F" stroke-width="1.6" fill="none" stroke-linejoin="round"/>
+<circle cx="65.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="53.0" y="146.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="275.0" cy="140.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="287.0" y="146.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="120.7" cy="47.3" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="114.7" y="37.3" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">M</text>
+<circle cx="170.0" cy="140.0" r="3.5" stroke="#9A8F84" stroke-width="1" fill="#9A8F84"/>
+<text x="170.0" y="272.0" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">(MA⃗ , MB⃗) = π/2 + kπ</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 330" width="380" height="330" font-family="DejaVu Sans">
+<rect x="1" y="1" width="378" height="328" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="45.0" y1="165.0" x2="335.0" y2="165.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="190.0" y1="305.0" x2="190.0" y2="25.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="190.0" cy="165.0" r="120.0" stroke="#221A12" stroke-width="2" fill="none"/>
+<line x1="190.0" y1="165.0" x2="288.3" y2="96.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="288.3" cy="96.2" r="3.5" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5"/>
+<text x="302.3" y="90.2" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">M (x)</text>
+<line x1="190.0" y1="165.0" x2="91.7" y2="96.2" stroke="#0B9A5C" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="91.7" cy="96.2" r="3.5" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C"/>
+<text x="73.7" y="90.2" font-family="DejaVu Sans" font-size="13" fill="#0B9A5C" text-anchor="end" font-weight="bold">(π − x)</text>
+<line x1="190.0" y1="165.0" x2="288.3" y2="233.8" stroke="#F2790F" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="288.3" cy="233.8" r="3.5" stroke="#F2790F" stroke-width="1" fill="#F2790F"/>
+<text x="302.3" y="251.8" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">(−x)</text>
+<line x1="190.0" y1="165.0" x2="91.7" y2="233.8" stroke="#D23B2F" stroke-width="1.6" stroke-linecap="round"/>
+<circle cx="91.7" cy="233.8" r="3.5" stroke="#D23B2F" stroke-width="1" fill="#D23B2F"/>
+<text x="69.7" y="251.8" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">(π + x)</text>
+<path d="M224.0,165.0 A34,34 0 0,0 217.9,145.5" stroke="#2F6FB5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238.0" y="155.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold" font-style="italic">x</text>
+<text x="318.0" y="183.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">1</text>
+<text x="180.0" y="183.0" font-family="DejaVu Sans" font-size="12" fill="#6E6152" text-anchor="middle">O</text>
+</svg>

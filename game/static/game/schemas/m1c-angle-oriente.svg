@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230" font-family="DejaVu Sans">
+<rect x="1" y="1" width="358" height="228" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="70.0" y1="170.0" x2="300.0" y2="170.0" stroke="#2F6FB5" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="300.0,170.0 290.8,173.9 290.8,166.1" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="70.0" y1="170.0" x2="170.4" y2="26.6" stroke="#0B9A5C" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="170.4,26.6 168.3,36.4 161.9,32.0" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<path d="M130.0,167.9 A60,60 0 0,0 106.1,122.1" stroke="#F2790F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="110.1" y1="126.1" x2="106.1" y2="122.1" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="106.1,122.1 114.4,125.5 109.5,130.4" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="290.0" y="192.0" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="middle" font-weight="bold">u⃗</text>
+<text x="186.4" y="32.6" font-family="DejaVu Sans" font-size="16" fill="#0B9A5C" text-anchor="middle" font-weight="bold">v⃗</text>
+<text x="165.0" y="130.0" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="start" font-weight="bold">(u⃗ , v⃗) = π/3 + 2kπ</text>
+<text x="165.0" y="152.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">(sens direct)</text>
+<circle cx="70.0" cy="170.0" r="3.5" stroke="#221A12" stroke-width="1" fill="#221A12"/>
+<text x="58.0" y="186.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+</svg>

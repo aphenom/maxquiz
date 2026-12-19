@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 250" width="480" height="250" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="248" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="85.0,60.0 37.4,87.5 37.4,142.5 85.0,170.0 132.6,142.5 132.6,87.5" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<line x1="85.0" y1="71.0" x2="46.9" y2="93.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="46.9" y1="137.0" x2="85.0" y2="159.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="123.1" y1="137.0" x2="123.1" y2="93.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<text x="170.0" y="122.0" font-family="DejaVu Sans" font-size="22" fill="#9A8F84" text-anchor="middle" font-weight="bold">↔</text>
+<polygon points="255.0,60.0 207.4,87.5 207.4,142.5 255.0,170.0 302.6,142.5 302.6,87.5" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<line x1="216.9" y1="93.0" x2="216.9" y2="137.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="255.0" y1="159.0" x2="293.1" y2="137.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="293.1" y1="93.0" x2="255.0" y2="71.0" stroke="#221A12" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="395.0,60.0 347.4,87.5 347.4,142.5 395.0,170.0 442.6,142.5 442.6,87.5" stroke="#221A12" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+<circle cx="395.0" cy="115.0" r="33.0" stroke="#F2790F" stroke-width="2.5" fill="none"/>
+<text x="170.0" y="210.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="middle" font-weight="bold">formules de Kekulé</text>
+<text x="395.0" y="210.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">électrons délocalisés</text>
+<text x="240.0" y="238.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle">C₆H₆ : molécule plane, hexagone régulier, C–C = 140 pm</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 290" width="440" height="290" font-family="DejaVu Sans">
+<rect x="1" y="1" width="438" height="288" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="102.0" y="50.0" width="8.0" height="170.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#D7263D"/>
+<rect x="330.0" y="50.0" width="8.0" height="170.0" rx="0" stroke="#221A12" stroke-width="1.5" fill="#3A6FC0"/>
+<text x="92.0" y="67.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="67.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="89.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="89.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="111.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="111.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="133.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="133.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="155.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="155.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="177.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="177.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="199.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="199.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<text x="92.0" y="221.0" font-family="DejaVu Sans" font-size="15" fill="#D23B2F" text-anchor="middle" font-weight="bold">+</text>
+<text x="350.0" y="221.0" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="middle" font-weight="bold">−</text>
+<line x1="116.0" y1="75.0" x2="324.0" y2="75.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="324.0,75.0 314.8,78.9 314.8,71.1" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<line x1="116.0" y1="105.0" x2="324.0" y2="105.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="324.0,105.0 314.8,108.9 314.8,101.1" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<line x1="116.0" y1="135.0" x2="324.0" y2="135.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="324.0,135.0 314.8,138.9 314.8,131.1" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<line x1="116.0" y1="165.0" x2="324.0" y2="165.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="324.0,165.0 314.8,168.9 314.8,161.1" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<line x1="116.0" y1="195.0" x2="324.0" y2="195.0" stroke="#F2790F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="324.0,195.0 314.8,198.9 314.8,191.1" stroke="#F2790F" stroke-width="1" fill="#F2790F" stroke-linejoin="round"/>
+<text x="220.0" y="40.0" font-family="DejaVu Sans" font-size="15" fill="#F2790F" text-anchor="middle" font-weight="bold">E (uniforme)</text>
+<text x="106.0" y="30.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">A (VA)</text>
+<text x="334.0" y="30.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">B (VB)</text>
+<line x1="110.0" y1="228.0" x2="110.0" y2="250.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="330.0" y1="228.0" x2="330.0" y2="250.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="112.0" y1="244.0" x2="328.0" y2="244.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="328.0,244.0 321.6,246.7 321.6,241.3" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<line x1="328.0" y1="244.0" x2="112.0" y2="244.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="112.0,244.0 118.4,241.3 118.4,246.7" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="220.0" y="238.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold" font-style="italic">d</text>
+<text x="220.0" y="278.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">E = U / d   avec   U = VA − VB &gt; 0</text>
+</svg>

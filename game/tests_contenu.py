@@ -116,7 +116,9 @@ class ContenuTests(TestCase):
     def test_contenu_premiere(self):
         self.assertEqual(self._contenu_complet("premiere"), {"1ère A", "1ère C", "1ère D"})
         attendu = {"1ère A": {"Français", "Histoire-Géographie", "Mathématiques", "Physique-Chimie", "SVT"},
-                   "1ère C": {"Français", "Histoire-Géographie"}, "1ère D": {"Français", "Histoire-Géographie"}}
+                   "1ère C": {"Français", "Histoire-Géographie", "Mathématiques", "Physique-Chimie", "Philosophie"},
+                   "1ère D": {"Français", "Histoire-Géographie", "Physique-Chimie", "Philosophie"}}
+        attendu["1ère A"].add("Philosophie")
         for niveau, matieres in attendu.items():
             vues = set(Lesson.objects.filter(space__isnull=True, shared_level_name=niveau)
                        .values_list("shared_subject_name", flat=True))

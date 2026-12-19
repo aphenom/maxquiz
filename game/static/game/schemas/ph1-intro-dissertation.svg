@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 268" width="480" height="268" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="266" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="240.0" y="24.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">Introduction de la dissertation</text>
+<rect x="60.0" y="40.0" width="360.0" height="38.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="40.0" cy="59.0" r="14.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="40.0" y="64.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+<text x="240.0" y="56.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle" font-weight="bold">Entrée en matière</text>
+<text x="240.0" y="71.0" font-family="DejaVu Sans" font-size="10.5" fill="#9A8F84" text-anchor="middle" font-style="italic">constat, situation, citation précise</text>
+<line x1="240.0" y1="78.0" x2="240.0" y2="94.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240.0,94.0 237.7,88.5 242.3,88.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="60.0" y="94.0" width="360.0" height="38.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="40.0" cy="113.0" r="14.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="40.0" y="118.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+<text x="240.0" y="110.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle" font-weight="bold">Position du sujet</text>
+<text x="240.0" y="125.0" font-family="DejaVu Sans" font-size="10.5" fill="#9A8F84" text-anchor="middle" font-style="italic">le sujet et sa tension (pourtant…)</text>
+<line x1="240.0" y1="132.0" x2="240.0" y2="148.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240.0,148.0 237.7,142.5 242.3,142.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="60.0" y="148.0" width="360.0" height="38.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="40.0" cy="167.0" r="14.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="40.0" y="172.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+<text x="240.0" y="164.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle" font-weight="bold">Problème</text>
+<text x="240.0" y="179.0" font-family="DejaVu Sans" font-size="10.5" fill="#9A8F84" text-anchor="middle" font-style="italic">la question centrale</text>
+<line x1="240.0" y1="186.0" x2="240.0" y2="202.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="240.0,202.0 237.7,196.5 242.3,196.5" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<rect x="60.0" y="202.0" width="360.0" height="38.0" rx="8" stroke="#F2790F" stroke-width="2" fill="#FFFFFF"/>
+<circle cx="40.0" cy="221.0" r="14.0" stroke="#F2790F" stroke-width="2" fill="#F2790F"/>
+<text x="40.0" y="226.0" font-family="DejaVu Sans" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+<text x="240.0" y="218.0" font-family="DejaVu Sans" font-size="12.5" fill="#221A12" text-anchor="middle" font-weight="bold">Annonce des axes</text>
+<text x="240.0" y="233.0" font-family="DejaVu Sans" font-size="10.5" fill="#9A8F84" text-anchor="middle" font-style="italic">« Nous verrons d'abord… puis… »</text>
+</svg>

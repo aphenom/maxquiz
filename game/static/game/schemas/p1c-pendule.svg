@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310" width="400" height="310" font-family="DejaVu Sans">
+<rect x="1" y="1" width="398" height="308" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="110.0" y1="30.0" x2="230.0" y2="30.0" stroke="#6E6152" stroke-width="3" stroke-linecap="round"/>
+<line x1="115.0" y1="30.0" x2="123.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="127.0" y1="30.0" x2="135.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="139.0" y1="30.0" x2="147.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="151.0" y1="30.0" x2="159.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="163.0" y1="30.0" x2="171.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="175.0" y1="30.0" x2="183.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="187.0" y1="30.0" x2="195.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="199.0" y1="30.0" x2="207.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="211.0" y1="30.0" x2="219.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="223.0" y1="30.0" x2="231.0" y2="20.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round"/>
+<line x1="170.0" y1="30.0" x2="170.0" y2="260.0" stroke="#9A8F84" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="5,4"/>
+<path d="M35.0,190.9 A210,210 0 0,0 305.0,190.9" stroke="#9A8F84" stroke-width="1.2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4,4"/>
+<line x1="170.0" y1="30.0" x2="305.0" y2="190.9" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<circle cx="305.0" cy="190.9" r="11.0" stroke="#221A12" stroke-width="2" fill="#D7263D"/>
+<circle cx="170.0" cy="240.0" r="11.0" stroke="#9A8F84" stroke-width="1.5" fill="none"/>
+<text x="158.0" y="48.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">O</text>
+<text x="325.0" y="195.9" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="start" font-weight="bold">A</text>
+<text x="152.0" y="262.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<path d="M170.0,85.0 A55,55 0 0,0 205.4,72.1" stroke="#F2790F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="193.3" y="98.9" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">θ</text>
+<text x="251.5" y="108.4" font-family="DejaVu Sans" font-size="17" fill="#221A12" text-anchor="middle" font-weight="bold" font-style="italic">ℓ</text>
+<line x1="305.0" y1="190.9" x2="360.0" y2="190.9" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="170.0" y1="240.0" x2="360.0" y2="240.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="350.0" y1="240.0" x2="350.0" y2="192.9" stroke="#2F6FB5" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="350.0,192.9 352.7,199.3 347.3,199.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="356.0" y="220.4" font-family="DejaVu Sans" font-size="15" fill="#2F6FB5" text-anchor="start" font-weight="bold" font-style="italic">h</text>
+<text x="200.0" y="300.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">h = ℓ (1 − cos θ)</text>
+</svg>

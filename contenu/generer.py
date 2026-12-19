@@ -36,7 +36,7 @@ SETS = {
                   "philo_tle.py", "anglais_tle.py", "francais_tle.py"],
     "4eme": ["maths4.py", "pc4.py", "edhc4.py", "francais4.py", "anglais4.py", "hg4.py", "hg4g.py", "svt4.py"],
     "5eme": ["maths5.py", "pc5.py", "edhc5.py", "edhc5b.py", "francais5.py", "anglais5.py", "hg5.py", "svt5.py"],
-    "premiere": ["maths1_a.py", "pc1_a.py", "svt1_a.py", "francais1.py", "hg1.py"],
+    "premiere": ["maths1_a.py", "pc1_a.py", "svt1_a.py", "francais1.py", "hg1.py", "philo1.py", "maths1_c.py", "pc1_c.py", "pc1_c_chimie.py"],
     "seconde": ["maths2_a.py", "maths2_c.py", "pc2.py", "pc2_c.py", "pc2_suite.py", "francais2.py", "anglais2.py",
                 "hg2.py", "svt2_a.py", "svt2_c.py"],
     "6eme": ["maths6.py", "pc6.py", "edhc6.py", "francais6.py", "anglais6.py", "hg6.py", "hg6g.py", "svt6.py"],

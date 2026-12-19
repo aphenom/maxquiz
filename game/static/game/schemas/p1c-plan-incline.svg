@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<polygon points="40.0,260.0 386.4,260.0 386.4,60.0" stroke="#221A12" stroke-width="2" fill="#EFE7D6" stroke-linejoin="round"/>
+<path d="M88.0,260.0 A48,48 0 0,0 81.6,236.0" stroke="#F2790F" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="98.9" y="249.2" font-family="DejaVu Sans" font-size="14" fill="#F2790F" text-anchor="middle" font-weight="bold">α</text>
+<polygon points="159.5,191.0 197.6,169.0 175.6,130.9 137.5,152.9" stroke="#221A12" stroke-width="2" fill="#F3E2C0" stroke-linejoin="round"/>
+<polygon points="298.1,111.0 336.2,89.0 314.2,50.9 276.1,72.9" stroke="#9A8F84" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="196.6" y="202.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">A</text>
+<text x="335.1" y="122.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">B</text>
+<line x1="167.6" y1="160.9" x2="167.6" y2="240.9" stroke="#D23B2F" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="167.6,240.9 163.7,231.7 171.5,231.7" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<text x="175.6" y="238.9" font-family="DejaVu Sans" font-size="16" fill="#D23B2F" text-anchor="start" font-weight="bold" font-style="italic">P</text>
+<line x1="167.6" y1="160.9" x2="136.6" y2="107.3" stroke="#0B9A5C" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="136.6,107.3 144.5,113.3 137.8,117.2" stroke="#0B9A5C" stroke-width="1" fill="#0B9A5C" stroke-linejoin="round"/>
+<text x="128.6" y="103.3" font-family="DejaVu Sans" font-size="16" fill="#0B9A5C" text-anchor="end" font-weight="bold" font-style="italic">R</text>
+<line x1="178.6" y1="180.0" x2="460.0" y2="180.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="317.1" y1="100.0" x2="460.0" y2="100.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+<line x1="455.0" y1="180.0" x2="455.0" y2="103.0" stroke="#2F6FB5" stroke-width="1.8" stroke-linecap="round"/>
+<polygon points="455.0,103.0 457.7,109.4 452.3,109.4" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="462.0" y="145.0" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="start" font-weight="bold" font-style="italic">h</text>
+<text x="240.0" y="292.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">h = AB × sin α   ;   montée de A vers B : W(P) = − m g h</text>
+</svg>

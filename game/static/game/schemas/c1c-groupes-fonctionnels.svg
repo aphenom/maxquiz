@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<rect x="12.0" y="16.0" width="456.0" height="36.0" rx="6" stroke="#2F6FB5" stroke-width="0" fill="#DCE9F7"/>
+<text x="20.0" y="40.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Famille</text>
+<text x="175.0" y="40.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Groupe</text>
+<text x="260.0" y="40.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Formule</text>
+<text x="360.0" y="40.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Nom</text>
+<text x="20.0" y="86.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">alcool</text>
+<text x="175.0" y="86.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">–OH</text>
+<text x="260.0" y="86.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">CₙH₂ₙ₊₂O</text>
+<text x="360.0" y="86.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">…-ol</text>
+<rect x="12.0" y="108.0" width="456.0" height="36.0" rx="6" stroke="#9A8F84" stroke-width="0" fill="#F5F2EC"/>
+<text x="20.0" y="132.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">aldéhyde</text>
+<text x="175.0" y="132.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">–CHO</text>
+<text x="260.0" y="132.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">CₙH₂ₙO</text>
+<text x="360.0" y="132.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">…-al</text>
+<text x="20.0" y="178.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">cétone</text>
+<text x="175.0" y="178.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">–CO–</text>
+<text x="260.0" y="178.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">CₙH₂ₙO</text>
+<text x="360.0" y="178.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">…-one</text>
+<rect x="12.0" y="200.0" width="456.0" height="36.0" rx="6" stroke="#9A8F84" stroke-width="0" fill="#F5F2EC"/>
+<text x="20.0" y="224.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">acide carboxylique</text>
+<text x="175.0" y="224.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">–COOH</text>
+<text x="260.0" y="224.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">CₙH₂ₙO₂</text>
+<text x="360.0" y="224.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">acide …-oïque</text>
+<text x="20.0" y="270.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">ester</text>
+<text x="175.0" y="270.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="start" font-weight="bold">–COO–</text>
+<text x="260.0" y="270.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">CₙH₂ₙO₂</text>
+<text x="360.0" y="270.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">…-oate de …-yle</text>
+</svg>

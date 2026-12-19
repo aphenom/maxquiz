@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="298" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="20.0" y="34.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="start" font-weight="bold">Exemple : 2-méthylbutane (C₅H₁₂)</text>
+<text x="20.0" y="78.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="start" font-weight="bold">Semi-développée :</text>
+<text x="70.0" y="100.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">CH₃</text>
+<text x="140.0" y="100.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">CH</text>
+<line x1="92.0" y1="95.0" x2="118.0" y2="95.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="210.0" y="100.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">CH₂</text>
+<line x1="162.0" y1="95.0" x2="188.0" y2="95.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="280.0" y="100.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">CH₃</text>
+<line x1="232.0" y1="95.0" x2="258.0" y2="95.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="140.0" y1="106.0" x2="140.0" y2="124.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="140.0" y="144.0" font-family="DejaVu Sans" font-size="15" fill="#221A12" text-anchor="middle" font-weight="bold">CH₃</text>
+<text x="20.0" y="182.0" font-family="DejaVu Sans" font-size="13" fill="#6E6152" text-anchor="start" font-weight="bold">Topologique :</text>
+<polyline points="60.0,260.0 110.0,232.0 160.0,260.0 210.0,232.0" stroke="#221A12" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<line x1="110.0" y1="232.0" x2="110.0" y2="196.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<text x="270.0" y="220.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• chaque sommet ou extrémité</text>
+<text x="270.0" y="238.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">  = un atome de carbone</text>
+<text x="270.0" y="260.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">• les H liés aux C</text>
+<text x="270.0" y="278.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="start">  ne sont pas écrits</text>
+<text x="330.0" y="98.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="start">Formule brute : C₅H₁₂</text>
+</svg>

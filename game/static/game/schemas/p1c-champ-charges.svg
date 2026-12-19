@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="268" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="142.2" y1="110.8" x2="207.8" y2="83.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="169.0" y1="99.7" x2="185.6" y2="92.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="185.6,92.8 179.3,99.2 176.6,92.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="129.2" y1="97.8" x2="156.4" y2="32.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="140.3" y1="71.0" x2="147.2" y2="54.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="147.2,54.4 147.2,63.4 140.8,60.7" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="110.8" y1="97.8" x2="83.6" y2="32.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="99.7" y1="71.0" x2="92.8" y2="54.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="92.8,54.4 99.2,60.7 92.8,63.4" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="97.8" y1="110.8" x2="32.2" y2="83.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="71.0" y1="99.7" x2="54.4" y2="92.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="54.4,92.8 63.4,92.8 60.7,99.2" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="97.8" y1="129.2" x2="32.2" y2="156.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="71.0" y1="140.3" x2="54.4" y2="147.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="54.4,147.2 60.7,140.8 63.4,147.2" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="110.8" y1="142.2" x2="83.6" y2="207.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="99.7" y1="169.0" x2="92.8" y2="185.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="92.8,185.6 92.8,176.6 99.2,179.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="129.2" y1="142.2" x2="156.4" y2="207.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="140.3" y1="169.0" x2="147.2" y2="185.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="147.2,185.6 140.8,179.3 147.2,176.6" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="142.2" y1="129.2" x2="207.8" y2="156.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="169.0" y1="140.3" x2="185.6" y2="147.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="185.6,147.2 176.6,147.2 179.3,140.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<circle cx="120.0" cy="120.0" r="17.0" stroke="#221A12" stroke-width="2" fill="#D7263D"/>
+<text x="120.0" y="126.0" font-family="DejaVu Sans" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">+</text>
+<line x1="382.2" y1="110.8" x2="447.8" y2="83.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="425.6" y1="92.8" x2="409.0" y2="99.7" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="409.0,99.7 415.3,93.3 418.0,99.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="369.2" y1="97.8" x2="396.4" y2="32.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="387.2" y1="54.4" x2="380.3" y2="71.0" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="380.3,71.0 380.2,62.0 386.7,64.7" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="350.8" y1="97.8" x2="323.6" y2="32.2" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="332.8" y1="54.4" x2="339.7" y2="71.0" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="339.7,71.0 333.3,64.7 339.8,62.0" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="337.8" y1="110.8" x2="272.2" y2="83.6" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294.4" y1="92.8" x2="311.0" y2="99.7" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="311.0,99.7 302.0,99.8 304.7,93.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="337.8" y1="129.2" x2="272.2" y2="156.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="294.4" y1="147.2" x2="311.0" y2="140.3" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="311.0,140.3 304.7,146.7 302.0,140.2" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="350.8" y1="142.2" x2="323.6" y2="207.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="332.8" y1="185.6" x2="339.7" y2="169.0" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="339.7,169.0 339.8,178.0 333.3,175.3" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="369.2" y1="142.2" x2="396.4" y2="207.8" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="387.2" y1="185.6" x2="380.3" y2="169.0" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="380.3,169.0 386.7,175.3 380.2,178.0" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<line x1="382.2" y1="129.2" x2="447.8" y2="156.4" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="425.6" y1="147.2" x2="409.0" y2="140.3" stroke="#2F6FB5" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="409.0,140.3 418.0,140.2 415.3,146.7" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<circle cx="360.0" cy="120.0" r="17.0" stroke="#221A12" stroke-width="2" fill="#3A6FC0"/>
+<text x="360.0" y="126.0" font-family="DejaVu Sans" font-size="20" fill="#FFFFFF" text-anchor="middle" font-weight="bold">−</text>
+<text x="120.0" y="245.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Q &gt; 0 : lignes dirigées</text>
+<text x="120.0" y="262.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">vers l'extérieur</text>
+<text x="360.0" y="245.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">Q &lt; 0 : lignes dirigées</text>
+<text x="360.0" y="262.0" font-family="DejaVu Sans" font-size="13" fill="#221A12" text-anchor="middle" font-weight="bold">vers la charge</text>
+</svg>

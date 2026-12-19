@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" width="460" height="400" font-family="DejaVu Sans">
+<rect x="1" y="1" width="458" height="398" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="200.0" y1="375.0" x2="200.0" y2="22.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<polygon points="200.0,22.0 203.5,30.3 196.5,30.3" stroke="#221A12" stroke-width="1" fill="#221A12" stroke-linejoin="round"/>
+<text x="210.0" y="26.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="start" font-weight="bold">E° (V)</text>
+<line x1="195.0" y1="48.0" x2="205.0" y2="48.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="53.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">MnO₄⁻</text>
+<text x="216.0" y="53.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Mn²⁺</text>
+<text x="320.0" y="53.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+1,51</text>
+<line x1="195.0" y1="75.0" x2="205.0" y2="75.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="80.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Cl₂</text>
+<text x="216.0" y="80.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Cl⁻</text>
+<text x="320.0" y="80.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+1,36</text>
+<line x1="195.0" y1="102.0" x2="205.0" y2="102.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="107.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Cr₂O₇²⁻</text>
+<text x="216.0" y="107.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Cr³⁺</text>
+<text x="320.0" y="107.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+1,33</text>
+<line x1="195.0" y1="129.0" x2="205.0" y2="129.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="134.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Ag⁺</text>
+<text x="216.0" y="134.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Ag</text>
+<text x="320.0" y="134.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+0,80</text>
+<line x1="195.0" y1="156.0" x2="205.0" y2="156.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="161.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Fe³⁺</text>
+<text x="216.0" y="161.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Fe²⁺</text>
+<text x="320.0" y="161.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+0,77</text>
+<line x1="195.0" y1="183.0" x2="205.0" y2="183.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="188.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">I₂</text>
+<text x="216.0" y="188.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">I⁻</text>
+<text x="320.0" y="188.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+0,54</text>
+<line x1="195.0" y1="210.0" x2="205.0" y2="210.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="215.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Cu²⁺</text>
+<text x="216.0" y="215.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Cu</text>
+<text x="320.0" y="215.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">+0,34</text>
+<line x1="195.0" y1="237.0" x2="205.0" y2="237.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="242.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">H⁺</text>
+<text x="216.0" y="242.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">H₂</text>
+<text x="320.0" y="242.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">0,00</text>
+<line x1="195.0" y1="264.0" x2="205.0" y2="264.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="269.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Pb²⁺</text>
+<text x="216.0" y="269.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Pb</text>
+<text x="320.0" y="269.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">−0,13</text>
+<line x1="195.0" y1="291.0" x2="205.0" y2="291.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="296.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Fe²⁺</text>
+<text x="216.0" y="296.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Fe</text>
+<text x="320.0" y="296.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">−0,44</text>
+<line x1="195.0" y1="318.0" x2="205.0" y2="318.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="323.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Zn²⁺</text>
+<text x="216.0" y="323.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Zn</text>
+<text x="320.0" y="323.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">−0,76</text>
+<line x1="195.0" y1="345.0" x2="205.0" y2="345.0" stroke="#221A12" stroke-width="1.5" stroke-linecap="round"/>
+<text x="184.0" y="350.0" font-family="DejaVu Sans" font-size="13" fill="#D23B2F" text-anchor="end" font-weight="bold">Al³⁺</text>
+<text x="216.0" y="350.0" font-family="DejaVu Sans" font-size="13" fill="#2F6FB5" text-anchor="start" font-weight="bold">Al</text>
+<text x="320.0" y="350.0" font-family="DejaVu Sans" font-size="12" fill="#0B9A5C" text-anchor="end">−1,66</text>
+<line x1="40.0" y1="360.0" x2="40.0" y2="50.0" stroke="#D23B2F" stroke-width="2" stroke-linecap="round"/>
+<polygon points="40.0,50.0 43.9,59.2 36.1,59.2" stroke="#D23B2F" stroke-width="1" fill="#D23B2F" stroke-linejoin="round"/>
+<text x="50.0" y="190.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="start" font-weight="bold">oxydant</text>
+<text x="50.0" y="206.0" font-family="DejaVu Sans" font-size="12" fill="#D23B2F" text-anchor="start" font-weight="bold">plus fort</text>
+<line x1="350.0" y1="50.0" x2="350.0" y2="360.0" stroke="#2F6FB5" stroke-width="2" stroke-linecap="round"/>
+<polygon points="350.0,360.0 346.1,350.8 353.9,350.8" stroke="#2F6FB5" stroke-width="1" fill="#2F6FB5" stroke-linejoin="round"/>
+<text x="360.0" y="190.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">réducteur</text>
+<text x="360.0" y="206.0" font-family="DejaVu Sans" font-size="12" fill="#2F6FB5" text-anchor="start" font-weight="bold">plus fort</text>
+<text x="230.0" y="394.0" font-family="DejaVu Sans" font-size="12" fill="#221A12" text-anchor="middle" font-weight="bold">Échelle des potentiels standard à 25 °C</text>
+</svg>

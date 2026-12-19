@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" width="480" height="240" font-family="DejaVu Sans">
+<rect x="1" y="1" width="478" height="238" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<line x1="20.0" y1="100.0" x2="75.0" y2="100.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="75.0" y1="82.0" x2="75.0" y2="118.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="85.0" y1="82.0" x2="85.0" y2="118.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<text x="80.0" y="74.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">C1</text>
+<line x1="85.0" y1="100.0" x2="155.0" y2="100.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="155.0" y1="82.0" x2="155.0" y2="118.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="165.0" y1="82.0" x2="165.0" y2="118.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<text x="160.0" y="74.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">C2</text>
+<line x1="165.0" y1="100.0" x2="215.0" y2="100.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="118.0" y="180.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">En série :</text>
+<text x="118.0" y="202.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">1/C = 1/C1 + 1/C2</text>
+<line x1="250.0" y1="100.0" x2="290.0" y2="100.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="290.0" y1="60.0" x2="290.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="290.0" y1="60.0" x2="355.0" y2="60.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="365.0" y1="60.0" x2="420.0" y2="60.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="355.0" y1="42.0" x2="355.0" y2="78.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="365.0" y1="42.0" x2="365.0" y2="78.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<text x="360.0" y="34.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">C1</text>
+<line x1="290.0" y1="140.0" x2="355.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="365.0" y1="140.0" x2="420.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="360.0" y="172.0" font-family="DejaVu Sans" font-size="14" fill="#221A12" text-anchor="middle" font-weight="bold">C2</text>
+<line x1="355.0" y1="122.0" x2="355.0" y2="158.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="365.0" y1="122.0" x2="365.0" y2="158.0" stroke="#221A12" stroke-width="3" stroke-linecap="round"/>
+<line x1="420.0" y1="60.0" x2="420.0" y2="140.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<line x1="420.0" y1="100.0" x2="460.0" y2="100.0" stroke="#221A12" stroke-width="2" stroke-linecap="round"/>
+<text x="365.0" y="202.0" font-family="DejaVu Sans" font-size="14" fill="#2F6FB5" text-anchor="middle" font-weight="bold">En parallèle : C = C1 + C2</text>
+<line x1="240.0" y1="30.0" x2="240.0" y2="220.0" stroke="#9A8F84" stroke-width="1" stroke-linecap="round" stroke-dasharray="4,4"/>
+</svg>

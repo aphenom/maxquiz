@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 275" width="380" height="275" font-family="DejaVu Sans">
+<rect x="1" y="1" width="378" height="273" rx="14" fill="#FFFFFF" stroke="#EADFCE" stroke-width="2"/>
+<text x="210.0" y="40.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="40.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=0</text>
+<text x="185.0" y="76.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="235.0" y="76.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="76.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=1</text>
+<text x="160.0" y="112.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="210.0" y="112.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">2</text>
+<text x="260.0" y="112.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="112.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=2</text>
+<text x="135.0" y="148.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="185.0" y="148.0" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="middle" font-weight="bold">3</text>
+<text x="235.0" y="148.0" font-family="DejaVu Sans" font-size="16" fill="#2F6FB5" text-anchor="middle" font-weight="bold">3</text>
+<text x="285.0" y="148.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="148.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=3</text>
+<text x="110.0" y="184.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="160.0" y="184.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">4</text>
+<text x="210.0" y="184.0" font-family="DejaVu Sans" font-size="16" fill="#F2790F" text-anchor="middle" font-weight="bold">6</text>
+<text x="260.0" y="184.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">4</text>
+<text x="310.0" y="184.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="184.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=4</text>
+<text x="85.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="135.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">5</text>
+<text x="185.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">10</text>
+<text x="235.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">10</text>
+<text x="285.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">5</text>
+<text x="335.0" y="220.0" font-family="DejaVu Sans" font-size="16" fill="#221A12" text-anchor="middle">1</text>
+<text x="22.0" y="220.0" font-family="DejaVu Sans" font-size="12" fill="#9A8F84" text-anchor="start">n=5</text>
+<text x="190.0" y="262.0" font-family="DejaVu Sans" font-size="13" fill="#F2790F" text-anchor="middle" font-weight="bold">C(3,1) + C(3,2) = 3 + 3 = 6 = C(4,2)</text>
+</svg>
