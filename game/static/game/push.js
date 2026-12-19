@@ -27,9 +27,10 @@
       if (!cfg.webpush) return 'unconfigured';
       return Notification.requestPermission().then(function (perm) {
         if (perm !== 'granted') return perm;
-        return swReady.then(function (reg) {
-          reg = reg || navigator.serviceWorker.ready;
-          return Promise.resolve(reg).then(function (r) {
+        // Attendre que le service worker soit ACTIF : juste après l'enregistrement (première visite,
+        // mise à jour), il s'installe encore et pushManager.subscribe échoue (« no active Service Worker »).
+        return swReady.then(function () {
+          return navigator.serviceWorker.ready.then(function (r) {
             return r.pushManager.getSubscription().then(function (sub) {
               return sub || r.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes(cfg.vapidPublicKey) });
             });
@@ -54,7 +55,7 @@
     // 1. Autorisation déjà donnée (application Android jusqu'à Android 12, nouveau compte sur le
     //    même téléphone, réinstallation…) : on abonne l'appareil sans rien demander, une fois par visite.
     if (Notification.permission === 'granted') {
-      if (!ssGet('mq-push-sync')) { ssSet('mq-push-sync', '1'); window.maxquizEnablePush(); }
+      if (!ssGet('mq-push-sync')) { ssSet('mq-push-sync', '1'); window.maxquizEnablePush().catch(function () {}); }
       return;
     }
     if (Notification.permission !== 'default') return;          // refusé : on ne harcèle pas
@@ -67,7 +68,7 @@
       var ask = function () {
         document.removeEventListener('click', ask, true);
         lsSet('mq-push-asked', String(Date.now()));
-        window.maxquizEnablePush();
+        window.maxquizEnablePush().catch(function () {});
       };
       document.addEventListener('click', ask, true);
       return;
@@ -80,7 +81,7 @@
     card.hidden = false;
     card.querySelector('[data-push-yes]').addEventListener('click', function (e) {
       var btn = e.currentTarget; btn.disabled = true;
-      window.maxquizEnablePush().then(function (res) {
+      window.maxquizEnablePush().catch(function () { return 'error'; }).then(function (res) {
         card.classList.add(res === 'granted' ? 'push-ok' : 'push-no');
         card.querySelector('[data-push-msg]').textContent = res === 'granted'
           ? 'C’est activé : tu seras prévenu des nouveaux cours et des séances.'

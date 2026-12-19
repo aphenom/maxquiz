@@ -103,6 +103,8 @@ class IncidentsTests(TestCase):
 
     def test_bruit_et_petites_lenteurs_ignores(self):
         self.envoie({"kind": "erreur", "message": "Script error.", "path": "/"})
+        self.envoie({"kind": "erreur", "path": "/notifications/", "message": "Promesse rejetée : Transition was "
+                     "aborted because of invalid state. Viewport size changed"})
         self.envoie({"kind": "lenteur", "ms": 3000, "path": "/"})
         self.assertFalse(Incident.objects.exists())
         self.envoie({"kind": "lenteur", "ms": 12000, "path": "/e/maxquiz/cours/"})

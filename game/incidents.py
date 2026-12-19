@@ -136,7 +136,9 @@ class IncidentsMiddleware:
 
 # --- Ce que signalent les téléphones et ordinateurs ------------------------------------------
 BRUIT = ("script error", "resizeobserver loop", "chrome-extension://", "moz-extension://", "safari-extension",
-         "webkit-masked-url", "__gcrweb", "instantsearchsdkjsbridge")
+         "webkit-masked-url", "__gcrweb", "instantsearchsdkjsbridge",
+         # Animation de changement de page interrompue (rotation, clavier, changement de taille) : sans effet
+         "transition was aborted", "viewport size changed", "skipped because document visibility state")
 
 
 def depuis_navigateur(request, data):
